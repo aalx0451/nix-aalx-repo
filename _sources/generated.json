@@ -1,4 +1,19 @@
 {
+    "bzip2": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "bzip2",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-q1oDF27hBtPw+pDjgdpHjdrkBZGBU8yiSOaCzQxKImk=",
+            "type": "url",
+            "url": "https://sourceware.org/pub/bzip2/bzip2-1.0.8.tar.gz"
+        },
+        "version": "1.0.8"
+    },
     "tree": {
         "cargoLock": null,
         "date": null,

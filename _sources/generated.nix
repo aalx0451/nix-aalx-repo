@@ -6,6 +6,14 @@
   dockerTools,
 }:
 {
+  bzip2 = {
+    pname = "bzip2";
+    version = "1.0.8";
+    src = fetchurl {
+      url = "https://sourceware.org/pub/bzip2/bzip2-1.0.8.tar.gz";
+      sha256 = "sha256-q1oDF27hBtPw+pDjgdpHjdrkBZGBU8yiSOaCzQxKImk=";
+    };
+  };
   tree = {
     pname = "tree";
     version = "2.3.2";
