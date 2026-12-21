@@ -150,6 +150,14 @@
       sha256 = "sha256-ZBzzCWFSXL47NAzIg0NsiFTp9QMvRZ9ETeR4K2IeZXI=";
     };
   };
+  mpc = {
+    pname = "mpc";
+    version = "1.3.1";
+    src = fetchurl {
+      url = "https://mirrors.kernel.org/gnu/mpc/mpc-1.3.1.tar.gz";
+      sha256 = "sha256-q2QkkvXPiCt0qgy3MM1BCoHtzb7IlRg86TDnBsHHWbg=";
+    };
+  };
   mpfr = {
     pname = "mpfr";
     version = "4.2.2";

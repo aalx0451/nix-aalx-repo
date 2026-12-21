@@ -269,6 +269,21 @@
         },
         "version": "1.26"
     },
+    "mpc": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "mpc",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-q2QkkvXPiCt0qgy3MM1BCoHtzb7IlRg86TDnBsHHWbg=",
+            "type": "url",
+            "url": "https://mirrors.kernel.org/gnu/mpc/mpc-1.3.1.tar.gz"
+        },
+        "version": "1.3.1"
+    },
     "mpfr": {
         "cargoLock": null,
         "date": null,
