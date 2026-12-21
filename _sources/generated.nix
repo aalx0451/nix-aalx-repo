@@ -14,6 +14,14 @@
       sha256 = "sha256-q1oDF27hBtPw+pDjgdpHjdrkBZGBU8yiSOaCzQxKImk=";
     };
   };
+  expat = {
+    pname = "expat";
+    version = "2.11.0";
+    src = fetchurl {
+      url = "https://downloads.sourceforge.net/project/expat/expat/2.11.0/expat-2.11.0.tar.xz";
+      sha256 = "sha256-YedhS2AiAcKKGJ2v7nj1vOruGSu95GqTB1L/Cc9VQvo=";
+    };
+  };
   gettext = {
     pname = "gettext";
     version = "1.0";

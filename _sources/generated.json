@@ -14,6 +14,21 @@
         },
         "version": "1.0.8"
     },
+    "expat": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "expat",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-YedhS2AiAcKKGJ2v7nj1vOruGSu95GqTB1L/Cc9VQvo=",
+            "type": "url",
+            "url": "https://downloads.sourceforge.net/project/expat/expat/2.11.0/expat-2.11.0.tar.xz"
+        },
+        "version": "2.11.0"
+    },
     "gettext": {
         "cargoLock": null,
         "date": null,
