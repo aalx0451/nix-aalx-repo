@@ -103,5 +103,20 @@
             "url": "https://github.com/madler/zlib/releases/download/v1.4/zlib-1.4.tar.gz"
         },
         "version": "1.4"
+    },
+    "zstd": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "zstd",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-K6WZrioleXYnjn5x6ZhDOjh7/Riqe3hngin9XYT16bg=",
+            "type": "url",
+            "url": "https://github.com/facebook/zstd/releases/download/v1.6.0/zstd-1.6.0.tar.gz"
+        },
+        "version": "1.6.0"
     }
 }

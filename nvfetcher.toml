@@ -35,3 +35,7 @@ src.github = "madler/zlib"
 src.prefix = "v"
 fetch.url = "https://github.com/madler/zlib/releases/download/v$ver/zlib-$ver.tar.gz"
 
+[zstd]
+src.github = "facebook/zstd"
+src.prefix = "v"
+fetch.url = "https://github.com/facebook/zstd/releases/download/v$ver/zstd-$ver.tar.gz"

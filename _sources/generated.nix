@@ -62,4 +62,12 @@
       sha256 = "sha256-At0Vl4NnenScBK290CtVuKK8x+BU9Rt2tUkZmpFq1YQ=";
     };
   };
+  zstd = {
+    pname = "zstd";
+    version = "1.6.0";
+    src = fetchurl {
+      url = "https://github.com/facebook/zstd/releases/download/v1.6.0/zstd-1.6.0.tar.gz";
+      sha256 = "sha256-K6WZrioleXYnjn5x6ZhDOjh7/Riqe3hngin9XYT16bg=";
+    };
+  };
 }
