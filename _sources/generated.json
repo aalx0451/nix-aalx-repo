@@ -29,6 +29,21 @@
         },
         "version": "1.15"
     },
+    "lz4": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "lz4",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-aD/tCKhErQEhljgeQLrfgMC75JYpWXYUFtQcnmfXfsc=",
+            "type": "url",
+            "url": "https://github.com/lz4/lz4/archive/refs/tags/v1.11.1.tar.gz"
+        },
+        "version": "1.11.1"
+    },
     "tree": {
         "cargoLock": null,
         "date": null,

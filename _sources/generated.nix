@@ -22,6 +22,14 @@
       sha256 = "sha256-mqDMeA3sFWuCgoRIM7NCq3ywjCXSzZoYac3Q3zHe/0g=";
     };
   };
+  lz4 = {
+    pname = "lz4";
+    version = "1.11.1";
+    src = fetchurl {
+      url = "https://github.com/lz4/lz4/archive/refs/tags/v1.11.1.tar.gz";
+      sha256 = "sha256-aD/tCKhErQEhljgeQLrfgMC75JYpWXYUFtQcnmfXfsc=";
+    };
+  };
   tree = {
     pname = "tree";
     version = "2.3.2";
