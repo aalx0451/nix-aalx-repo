@@ -89,6 +89,21 @@
         },
         "version": "2.82.5"
     },
+    "gmp": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "gmp",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-o8K4AgG4nmhhb0rTC8Zq7kknw85Q4zkpyoGdXENTiJg=",
+            "type": "url",
+            "url": "https://mirrors.kernel.org/gnu/gmp/gmp-6.3.0.tar.xz"
+        },
+        "version": "6.3.0"
+    },
     "gzip": {
         "cargoLock": null,
         "date": null,

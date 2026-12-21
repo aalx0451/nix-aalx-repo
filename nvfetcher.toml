@@ -30,6 +30,11 @@ src.webpage = "https://download.gnome.org/sources/glib/2.82/"
 src.regex = 'glib-([0-9]+\.[0-9]+\.[0-9]+)\.tar\.xz'
 fetch.url = "https://download.gnome.org/sources/glib/2.82/glib-$ver.tar.xz"
 
+[gmp]
+src.webpage = "https://mirrors.kernel.org/gnu/gmp/"
+src.regex = 'gmp-([0-9]+\.[0-9]+\.[0-9]+)\.tar\.xz'
+fetch.url = "https://mirrors.kernel.org/gnu/gmp/gmp-$ver.tar.xz"
+
 [gzip]
 src.webpage = "https://mirrors.kernel.org/gnu/gzip/"
 src.regex = 'gzip-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.xz'

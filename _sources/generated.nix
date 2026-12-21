@@ -54,6 +54,14 @@
       sha256 = "sha256-BcIDH5vfa1q6egbKhPC0rO0osZvxtQxqslzGdSd8vD8=";
     };
   };
+  gmp = {
+    pname = "gmp";
+    version = "6.3.0";
+    src = fetchurl {
+      url = "https://mirrors.kernel.org/gnu/gmp/gmp-6.3.0.tar.xz";
+      sha256 = "sha256-o8K4AgG4nmhhb0rTC8Zq7kknw85Q4zkpyoGdXENTiJg=";
+    };
+  };
   gzip = {
     pname = "gzip";
     version = "1.15";
