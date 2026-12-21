@@ -94,6 +94,14 @@
       sha256 = "sha256-8XptfSZc+EDf2PD0amBtmMa1sm3Hz+JyddFUaiEwhsg=";
     };
   };
+  libassuan = {
+    pname = "libassuan";
+    version = "3.0.2";
+    src = fetchurl {
+      url = "https://www.gnupg.org/ftp/gcrypt/libassuan/libassuan-3.0.2.tar.bz2";
+      sha256 = "sha256-0pMc2tJm5jNRD5lw4aLzRgVeNRuxn5t4kSR1uAdMNvY=";
+    };
+  };
   libedit = {
     pname = "libedit";
     version = "20260512-3.1";
