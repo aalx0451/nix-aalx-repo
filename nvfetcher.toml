@@ -74,6 +74,11 @@ fetch.url = "https://libbsd.freedesktop.org/releases/libmd-$ver.tar.xz"
 src.github = "libimobiledevice/libplist"
 fetch.url = "https://github.com/libimobiledevice/libplist/releases/download/$ver/libplist-$ver.tar.bz2"
 
+[libtasn1]
+src.webpage = "https://mirrors.kernel.org/gnu/libtasn1/"
+src.regex = 'libtasn1-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.gz'
+fetch.url = "https://mirrors.kernel.org/gnu/libtasn1/libtasn1-$ver.tar.gz"
+
 [libunistring]
 src.webpage = "https://mirrors.kernel.org/gnu/libunistring/"
 src.regex = 'libunistring-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.gz'

@@ -126,6 +126,14 @@
       sha256 = "sha256-QxmhwJQdj2YTJG0QeUOhU7VMwM/FWuQKtzWh/iU7kV4=";
     };
   };
+  libtasn1 = {
+    pname = "libtasn1";
+    version = "4.21.0";
+    src = fetchurl {
+      url = "https://mirrors.kernel.org/gnu/libtasn1/libtasn1-4.21.0.tar.gz";
+      sha256 = "sha256-HYpESiI8xUZCQHdzRuEl3lHY5qvwuLrHQqyEYJFn3Ic=";
+    };
+  };
   libunistring = {
     pname = "libunistring";
     version = "1.5";

@@ -224,6 +224,21 @@
         },
         "version": "2.9.0"
     },
+    "libtasn1": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "libtasn1",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-HYpESiI8xUZCQHdzRuEl3lHY5qvwuLrHQqyEYJFn3Ic=",
+            "type": "url",
+            "url": "https://mirrors.kernel.org/gnu/libtasn1/libtasn1-4.21.0.tar.gz"
+        },
+        "version": "4.21.0"
+    },
     "libunistring": {
         "cargoLock": null,
         "date": null,
