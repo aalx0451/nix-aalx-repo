@@ -25,6 +25,11 @@ src.webpage = "https://mirrors.kernel.org/gnu/gettext/"
 src.regex = 'gettext-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.xz'
 fetch.url = "https://mirrors.kernel.org/gnu/gettext/gettext-$ver.tar.xz"
 
+[glib]
+src.webpage = "https://download.gnome.org/sources/glib/2.82/"
+src.regex = 'glib-([0-9]+\.[0-9]+\.[0-9]+)\.tar\.xz'
+fetch.url = "https://download.gnome.org/sources/glib/2.82/glib-$ver.tar.xz"
+
 [gzip]
 src.webpage = "https://mirrors.kernel.org/gnu/gzip/"
 src.regex = 'gzip-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.xz'

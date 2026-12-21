@@ -74,6 +74,21 @@
         },
         "version": "1.0"
     },
+    "glib": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "glib",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-BcIDH5vfa1q6egbKhPC0rO0osZvxtQxqslzGdSd8vD8=",
+            "type": "url",
+            "url": "https://download.gnome.org/sources/glib/2.82/glib-2.82.5.tar.xz"
+        },
+        "version": "2.82.5"
+    },
     "gzip": {
         "cargoLock": null,
         "date": null,

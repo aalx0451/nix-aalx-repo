@@ -46,6 +46,14 @@
       sha256 = "sha256-cRMqP7ceaCRbjyrE6elxN9PlwC9BVjbrUIrmB7wBrdc=";
     };
   };
+  glib = {
+    pname = "glib";
+    version = "2.82.5";
+    src = fetchurl {
+      url = "https://download.gnome.org/sources/glib/2.82/glib-2.82.5.tar.xz";
+      sha256 = "sha256-BcIDH5vfa1q6egbKhPC0rO0osZvxtQxqslzGdSd8vD8=";
+    };
+  };
   gzip = {
     pname = "gzip";
     version = "1.15";
