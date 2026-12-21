@@ -15,6 +15,11 @@ src.webpage = "https://gitlab.com/OldManProgrammer/unix-tree/-/tags"
 src.regex = 'unix-tree-([0-9]+\.[0-9]+\.[0-9]+)\.tar\.bz2'
 fetch.url = "https://gitlab.com/OldManProgrammer/unix-tree/-/archive/$ver/unix-tree-$ver.tar.bz2"
 
+[xz]
+src.github = "tukaani-project/xz"
+src.prefix = "v"
+fetch.url = "https://github.com/tukaani-project/xz/releases/download/v$ver/xz-$ver.tar.xz"
+
 [zlib]
 src.github = "madler/zlib"
 src.prefix = "v"

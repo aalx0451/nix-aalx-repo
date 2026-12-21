@@ -30,6 +30,14 @@
       sha256 = "sha256-fmvRQeibbZUdqM4XV9Frgy+1LvaaclmiNmmYHyKknLs=";
     };
   };
+  xz = {
+    pname = "xz";
+    version = "5.8.5";
+    src = fetchurl {
+      url = "https://github.com/tukaani-project/xz/releases/download/v5.8.5/xz-5.8.5.tar.xz";
+      sha256 = "sha256-dTsz0gNx/Adl4gJ2Pvd3EACyVfywtzlRz4wrqoa+R9I=";
+    };
+  };
   zlib = {
     pname = "zlib";
     version = "1.4";

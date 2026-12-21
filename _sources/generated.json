@@ -44,6 +44,21 @@
         },
         "version": "2.3.2"
     },
+    "xz": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "xz",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-dTsz0gNx/Adl4gJ2Pvd3EACyVfywtzlRz4wrqoa+R9I=",
+            "type": "url",
+            "url": "https://github.com/tukaani-project/xz/releases/download/v5.8.5/xz-5.8.5.tar.xz"
+        },
+        "version": "5.8.5"
+    },
     "zlib": {
         "cargoLock": null,
         "date": null,
