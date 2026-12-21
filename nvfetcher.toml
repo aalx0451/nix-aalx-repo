@@ -134,6 +134,11 @@ src.webpage = "https://mirrors.kernel.org/gnu/nettle/"
 src.regex = 'nettle-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.gz'
 fetch.url = "https://mirrors.kernel.org/gnu/nettle/nettle-$ver.tar.gz"
 
+[npth]
+src.webpage = "https://www.gnupg.org/ftp/gcrypt/npth/"
+src.regex = 'npth-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.bz2'
+fetch.url = "https://www.gnupg.org/ftp/gcrypt/npth/npth-$ver.tar.bz2"
+
 [pcre2]
 src.github = "PCRE2Project/pcre2"
 src.prefix = "pcre2-"

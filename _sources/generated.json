@@ -404,6 +404,21 @@
         },
         "version": "4.0"
     },
+    "npth": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "npth",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-i9JLTyOjBl1uWybpirqc54PqT9eBBpwbNdFJaU6Qyj4=",
+            "type": "url",
+            "url": "https://www.gnupg.org/ftp/gcrypt/npth/npth-1.8.tar.bz2"
+        },
+        "version": "1.8"
+    },
     "pcre2": {
         "cargoLock": null,
         "date": null,

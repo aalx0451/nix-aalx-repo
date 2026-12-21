@@ -222,6 +222,14 @@
       sha256 = "sha256-Ot28ANoBhGsjL7O8RTU46lRo2kMDPyG7NFyx6Qc/UJQ=";
     };
   };
+  npth = {
+    pname = "npth";
+    version = "1.8";
+    src = fetchurl {
+      url = "https://www.gnupg.org/ftp/gcrypt/npth/npth-1.8.tar.bz2";
+      sha256 = "sha256-i9JLTyOjBl1uWybpirqc54PqT9eBBpwbNdFJaU6Qyj4=";
+    };
+  };
   pcre2 = {
     pname = "pcre2";
     version = "10.50";
