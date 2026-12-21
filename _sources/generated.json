@@ -134,6 +134,21 @@
         },
         "version": "2.8"
     },
+    "tar": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "tar",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-TWL/NzQux67XSFNTI5MMfPlKz3HDWRiCsmp+pQ8+3BY=",
+            "type": "url",
+            "url": "https://mirrors.kernel.org/gnu/tar/tar-1.35.tar.xz"
+        },
+        "version": "1.35"
+    },
     "tree": {
         "cargoLock": null,
         "date": null,

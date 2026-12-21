@@ -78,6 +78,14 @@
       sha256 = "sha256-L39qaYaZbSHLhlhTX/+V8ccQfdziK1Mk9LQYkOKQRwY=";
     };
   };
+  tar = {
+    pname = "tar";
+    version = "1.35";
+    src = fetchurl {
+      url = "https://mirrors.kernel.org/gnu/tar/tar-1.35.tar.xz";
+      sha256 = "sha256-TWL/NzQux67XSFNTI5MMfPlKz3HDWRiCsmp+pQ8+3BY=";
+    };
+  };
   tree = {
     pname = "tree";
     version = "2.3.2";
