@@ -193,6 +193,10 @@ src.webpage = "https://www.sqlite.org/download.html"
 src.regex = '([0-9]{4}/sqlite-autoconf-[0-9]+)\.tar\.gz'
 fetch.url = "https://www.sqlite.org/$ver.tar.gz"
 
+[system-cmds]
+src.manual = "433.8"
+fetch.url = "https://github.com/apple-oss-distributions/system_cmds/archive/refs/tags/system_cmds-$ver.tar.gz"
+
 [tar]
 src.webpage = "https://mirrors.kernel.org/gnu/tar/"
 src.regex = 'tar-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.xz'

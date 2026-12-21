@@ -584,6 +584,21 @@
         },
         "version": "2026/sqlite-autoconf-3550000"
     },
+    "system-cmds": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "system-cmds",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-En6JYZd/CvU9YEtld55fgufx5QyMbqvAQsI/ZKooJ5w=",
+            "type": "url",
+            "url": "https://github.com/apple-oss-distributions/system_cmds/archive/refs/tags/system_cmds-433.8.tar.gz"
+        },
+        "version": "433.8"
+    },
     "tar": {
         "cargoLock": null,
         "date": null,

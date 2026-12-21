@@ -319,6 +319,14 @@
       sha256 = "sha256-HZxFaSFcmfjo4cSoqkBaiRBd5FuxzgEKa/up36dASeg=";
     };
   };
+  system-cmds = {
+    pname = "system-cmds";
+    version = "433.8";
+    src = fetchurl {
+      url = "https://github.com/apple-oss-distributions/system_cmds/archive/refs/tags/system_cmds-433.8.tar.gz";
+      sha256 = "sha256-En6JYZd/CvU9YEtld55fgufx5QyMbqvAQsI/ZKooJ5w=";
+    };
+  };
   tar = {
     pname = "tar";
     version = "1.35";
