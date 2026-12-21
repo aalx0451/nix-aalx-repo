@@ -119,6 +119,21 @@
         },
         "version": "5.48"
     },
+    "findutils": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "findutils",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-v9GcsGzHHzNS1WfpAoTYzawCrIl3S76t8LUzsMEUMv0=",
+            "type": "url",
+            "url": "https://mirrors.kernel.org/gnu/findutils/findutils-4.11.0.tar.xz"
+        },
+        "version": "4.11.0"
+    },
     "gettext": {
         "cargoLock": null,
         "date": null,

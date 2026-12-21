@@ -70,6 +70,14 @@
       sha256 = "sha256-7RRlaIOyOjZLQFfAVZXZMlLam8Rz0wEGUZUZ0NoUEoM=";
     };
   };
+  findutils = {
+    pname = "findutils";
+    version = "4.11.0";
+    src = fetchurl {
+      url = "https://mirrors.kernel.org/gnu/findutils/findutils-4.11.0.tar.xz";
+      sha256 = "sha256-v9GcsGzHHzNS1WfpAoTYzawCrIl3S76t8LUzsMEUMv0=";
+    };
+  };
   gettext = {
     pname = "gettext";
     version = "1.0";
