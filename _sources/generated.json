@@ -44,6 +44,21 @@
         },
         "version": "2026-12-03"
     },
+    "coreutils": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "coreutils",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-pIAZhVlzPps9qZnpBUOsb4iKLKpUTY1mTFofF+Uo4hA=",
+            "type": "url",
+            "url": "https://mirrors.kernel.org/gnu/coreutils/coreutils-9.12.tar.xz"
+        },
+        "version": "9.12"
+    },
     "debianutils": {
         "cargoLock": null,
         "date": null,

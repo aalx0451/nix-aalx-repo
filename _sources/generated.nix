@@ -30,6 +30,14 @@
       sha256 = "sha256-41alIZ8jTaZLhYmUfjpvHtn8CQY1jI01TYBL88D/LxI=";
     };
   };
+  coreutils = {
+    pname = "coreutils";
+    version = "9.12";
+    src = fetchurl {
+      url = "https://mirrors.kernel.org/gnu/coreutils/coreutils-9.12.tar.xz";
+      sha256 = "sha256-pIAZhVlzPps9qZnpBUOsb4iKLKpUTY1mTFofF+Uo4hA=";
+    };
+  };
   debianutils = {
     pname = "debianutils";
     version = "5.25";
