@@ -209,6 +209,21 @@
         },
         "version": "3.8.3"
     },
+    "libgcrypt": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "libgcrypt",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-5E8wcb1mtrBreYKvQr7ygAGYT36iQPn6dLV1ICaGy90=",
+            "type": "url",
+            "url": "https://www.gnupg.org/ftp/gcrypt/libgcrypt/libgcrypt-1.12.5.tar.bz2"
+        },
+        "version": "1.12.5"
+    },
     "libgpg-error": {
         "cargoLock": null,
         "date": null,

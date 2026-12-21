@@ -70,6 +70,11 @@ src.github = "libffi/libffi"
 src.prefix = "v"
 fetch.url = "https://github.com/libffi/libffi/releases/download/v$ver/libffi-$ver.tar.gz"
 
+[libgcrypt]
+src.webpage = "https://www.gnupg.org/ftp/gcrypt/libgcrypt/"
+src.regex = 'libgcrypt-([0-9]+\.[0-9]+\.[0-9]+)\.tar\.bz2'
+fetch.url = "https://www.gnupg.org/ftp/gcrypt/libgcrypt/libgcrypt-$ver.tar.bz2"
+
 [libgpg-error]
 src.webpage = "https://www.gnupg.org/ftp/gcrypt/libgpg-error/"
 src.regex = 'libgpg-error-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.bz2'

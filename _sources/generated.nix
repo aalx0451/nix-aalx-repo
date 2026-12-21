@@ -118,6 +118,14 @@
       sha256 = "sha256-7E7O1JYZFlxaGKZrAKClASUOdOsbDntlR8i+q/lamOI=";
     };
   };
+  libgcrypt = {
+    pname = "libgcrypt";
+    version = "1.12.5";
+    src = fetchurl {
+      url = "https://www.gnupg.org/ftp/gcrypt/libgcrypt/libgcrypt-1.12.5.tar.bz2";
+      sha256 = "sha256-5E8wcb1mtrBreYKvQr7ygAGYT36iQPn6dLV1ICaGy90=";
+    };
+  };
   libgpg-error = {
     pname = "libgpg-error";
     version = "1.62";
