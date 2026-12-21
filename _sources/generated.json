@@ -29,6 +29,21 @@
         },
         "version": "1.34.9"
     },
+    "ca-certificates": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "ca-certificates",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-41alIZ8jTaZLhYmUfjpvHtn8CQY1jI01TYBL88D/LxI=",
+            "type": "url",
+            "url": "https://curl.se/ca/cacert-2026-12-03.pem"
+        },
+        "version": "2026-12-03"
+    },
     "expat": {
         "cargoLock": null,
         "date": null,

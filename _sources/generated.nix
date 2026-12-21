@@ -22,6 +22,14 @@
       sha256 = "sha256-k2S3ChLrWaBoMPtIjZNX+QEA3/DZiyPqNZOhg9Q+by8=";
     };
   };
+  ca-certificates = {
+    pname = "ca-certificates";
+    version = "2026-12-03";
+    src = fetchurl {
+      url = "https://curl.se/ca/cacert-2026-12-03.pem";
+      sha256 = "sha256-41alIZ8jTaZLhYmUfjpvHtn8CQY1jI01TYBL88D/LxI=";
+    };
+  };
   expat = {
     pname = "expat";
     version = "2.11.0";
