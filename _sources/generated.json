@@ -59,6 +59,21 @@
         },
         "version": "1.26"
     },
+    "pigz": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "pigz",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-L39qaYaZbSHLhlhTX/+V8ccQfdziK1Mk9LQYkOKQRwY=",
+            "type": "url",
+            "url": "https://github.com/madler/pigz/archive/refs/tags/v2.8.tar.gz"
+        },
+        "version": "2.8"
+    },
     "tree": {
         "cargoLock": null,
         "date": null,

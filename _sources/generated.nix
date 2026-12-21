@@ -38,6 +38,14 @@
       sha256 = "sha256-ZBzzCWFSXL47NAzIg0NsiFTp9QMvRZ9ETeR4K2IeZXI=";
     };
   };
+  pigz = {
+    pname = "pigz";
+    version = "2.8";
+    src = fetchurl {
+      url = "https://github.com/madler/pigz/archive/refs/tags/v2.8.tar.gz";
+      sha256 = "sha256-L39qaYaZbSHLhlhTX/+V8ccQfdziK1Mk9LQYkOKQRwY=";
+    };
+  };
   tree = {
     pname = "tree";
     version = "2.3.2";
