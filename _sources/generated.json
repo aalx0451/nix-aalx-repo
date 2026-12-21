@@ -284,6 +284,21 @@
         },
         "version": "2.3.3"
     },
+    "sqlite3": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "sqlite3",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-HZxFaSFcmfjo4cSoqkBaiRBd5FuxzgEKa/up36dASeg=",
+            "type": "url",
+            "url": "https://www.sqlite.org/2026/sqlite-autoconf-3550000.tar.gz"
+        },
+        "version": "2026/sqlite-autoconf-3550000"
+    },
     "tar": {
         "cargoLock": null,
         "date": null,

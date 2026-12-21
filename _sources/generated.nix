@@ -158,6 +158,14 @@
       sha256 = "sha256-+RRQVK4TGXPGEgjqgkhtXdEOPFza0jt8SgYXdDyPWhg=";
     };
   };
+  sqlite3 = {
+    pname = "sqlite3";
+    version = "2026/sqlite-autoconf-3550000";
+    src = fetchurl {
+      url = "https://www.sqlite.org/2026/sqlite-autoconf-3550000.tar.gz";
+      sha256 = "sha256-HZxFaSFcmfjo4cSoqkBaiRBd5FuxzgEKa/up36dASeg=";
+    };
+  };
   tar = {
     pname = "tar";
     version = "1.35";
