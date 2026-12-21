@@ -54,6 +54,14 @@
       sha256 = "sha256-ZBzzCWFSXL47NAzIg0NsiFTp9QMvRZ9ETeR4K2IeZXI=";
     };
   };
+  ncurses = {
+    pname = "ncurses";
+    version = "6.6";
+    src = fetchurl {
+      url = "https://mirrors.kernel.org/gnu/ncurses/ncurses-6.6.tar.gz";
+      sha256 = "sha256-NVtMu+2ICwOBoExGYXt2VuNiWF1S6c+Epn4gCbdJ/xE=";
+    };
+  };
   pigz = {
     pname = "pigz";
     version = "2.8";

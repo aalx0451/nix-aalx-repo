@@ -30,6 +30,11 @@ src.webpage = "https://download.savannah.gnu.org/releases/lzip/"
 src.regex = 'lzip-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.gz'
 fetch.url = "https://download.savannah.gnu.org/releases/lzip/lzip-$ver.tar.gz"
 
+[ncurses]
+src.webpage = "https://mirrors.kernel.org/gnu/ncurses/"
+src.regex = 'ncurses-([0-9]+\.[0-9]+)\.tar\.gz'
+fetch.url = "https://mirrors.kernel.org/gnu/ncurses/ncurses-$ver.tar.gz"
+
 [pigz]
 src.github = "madler/pigz"
 src.prefix = "v"

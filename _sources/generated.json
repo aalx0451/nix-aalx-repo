@@ -89,6 +89,21 @@
         },
         "version": "1.26"
     },
+    "ncurses": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "ncurses",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-NVtMu+2ICwOBoExGYXt2VuNiWF1S6c+Epn4gCbdJ/xE=",
+            "type": "url",
+            "url": "https://mirrors.kernel.org/gnu/ncurses/ncurses-6.6.tar.gz"
+        },
+        "version": "6.6"
+    },
     "pigz": {
         "cargoLock": null,
         "date": null,
