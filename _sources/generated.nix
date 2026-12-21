@@ -134,6 +134,14 @@
       sha256 = "sha256-mqDMeA3sFWuCgoRIM7NCq3ywjCXSzZoYac3Q3zHe/0g=";
     };
   };
+  jq = {
+    pname = "jq";
+    version = "1.8.2";
+    src = fetchurl {
+      url = "https://github.com/jqlang/jq/releases/download/jq-1.8.2/jq-1.8.2.tar.gz";
+      sha256 = "sha256-cbjW6PX+gfbG0NEQ44kiUfbOdu0JWr0xXibm4Rk6868=";
+    };
+  };
   json-c = {
     pname = "json-c";
     version = "0.19-20260627";

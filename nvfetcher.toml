@@ -80,6 +80,11 @@ src.webpage = "https://mirrors.kernel.org/gnu/gzip/"
 src.regex = 'gzip-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.xz'
 fetch.url = "https://mirrors.kernel.org/gnu/gzip/gzip-$ver.tar.xz"
 
+[jq]
+src.github = "jqlang/jq"
+src.prefix = "jq-"
+fetch.url = "https://github.com/jqlang/jq/releases/download/jq-$ver/jq-$ver.tar.gz"
+
 [json-c]
 src.github = "json-c/json-c"
 src.prefix = "json-c-"

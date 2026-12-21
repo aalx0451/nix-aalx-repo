@@ -239,6 +239,21 @@
         },
         "version": "1.15"
     },
+    "jq": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "jq",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-cbjW6PX+gfbG0NEQ44kiUfbOdu0JWr0xXibm4Rk6868=",
+            "type": "url",
+            "url": "https://github.com/jqlang/jq/releases/download/jq-1.8.2/jq-1.8.2.tar.gz"
+        },
+        "version": "1.8.2"
+    },
     "json-c": {
         "cargoLock": null,
         "date": null,
