@@ -44,6 +44,21 @@
         },
         "version": "1.19.1"
     },
+    "libunistring": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "libunistring",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-Ww7NRsvyJTdfIKtAVhl+ZqesWQ4mhMBpr0B64zg8nYE=",
+            "type": "url",
+            "url": "https://mirrors.kernel.org/gnu/libunistring/libunistring-1.5.tar.gz"
+        },
+        "version": "1.5"
+    },
     "lz4": {
         "cargoLock": null,
         "date": null,

@@ -30,6 +30,14 @@
       sha256 = "sha256-mgaESEbWZNcSIWFwDBCmRIDXx7zq0wkZJaeFs4yR7as=";
     };
   };
+  libunistring = {
+    pname = "libunistring";
+    version = "1.5";
+    src = fetchurl {
+      url = "https://mirrors.kernel.org/gnu/libunistring/libunistring-1.5.tar.gz";
+      sha256 = "sha256-Ww7NRsvyJTdfIKtAVhl+ZqesWQ4mhMBpr0B64zg8nYE=";
+    };
+  };
   lz4 = {
     pname = "lz4";
     version = "1.11.1";

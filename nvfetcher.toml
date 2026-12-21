@@ -15,6 +15,11 @@ src.webpage = "https://mirrors.kernel.org/gnu/libiconv/"
 src.regex = 'libiconv-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.gz'
 fetch.url = "https://mirrors.kernel.org/gnu/libiconv/libiconv-$ver.tar.gz"
 
+[libunistring]
+src.webpage = "https://mirrors.kernel.org/gnu/libunistring/"
+src.regex = 'libunistring-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.gz'
+fetch.url = "https://mirrors.kernel.org/gnu/libunistring/libunistring-$ver.tar.gz"
+
 [lz4]
 src.github = "lz4/lz4"
 src.prefix = "v"
