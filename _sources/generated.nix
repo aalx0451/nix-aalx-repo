@@ -22,6 +22,14 @@
       sha256 = "sha256-mqDMeA3sFWuCgoRIM7NCq3ywjCXSzZoYac3Q3zHe/0g=";
     };
   };
+  libiconv = {
+    pname = "libiconv";
+    version = "1.19.1";
+    src = fetchurl {
+      url = "https://mirrors.kernel.org/gnu/libiconv/libiconv-1.19.1.tar.gz";
+      sha256 = "sha256-mgaESEbWZNcSIWFwDBCmRIDXx7zq0wkZJaeFs4yR7as=";
+    };
+  };
   lz4 = {
     pname = "lz4";
     version = "1.11.1";

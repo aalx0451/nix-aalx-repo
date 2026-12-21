@@ -29,6 +29,21 @@
         },
         "version": "1.15"
     },
+    "libiconv": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "libiconv",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-mgaESEbWZNcSIWFwDBCmRIDXx7zq0wkZJaeFs4yR7as=",
+            "type": "url",
+            "url": "https://mirrors.kernel.org/gnu/libiconv/libiconv-1.19.1.tar.gz"
+        },
+        "version": "1.19.1"
+    },
     "lz4": {
         "cargoLock": null,
         "date": null,
