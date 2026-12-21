@@ -30,6 +30,11 @@ src.webpage = "https://thrysoee.dk/editline/"
 src.regex = 'libedit-([0-9]+-[0-9]+\.[0-9]+)\.tar\.gz'
 fetch.url = "https://thrysoee.dk/editline/libedit-$ver.tar.gz"
 
+[libffi]
+src.github = "libffi/libffi"
+src.prefix = "v"
+fetch.url = "https://github.com/libffi/libffi/releases/download/v$ver/libffi-$ver.tar.gz"
+
 [libiconv]
 src.webpage = "https://mirrors.kernel.org/gnu/libiconv/"
 src.regex = 'libiconv-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.gz'

@@ -89,6 +89,21 @@
         },
         "version": "20260512-3.1"
     },
+    "libffi": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "libffi",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-7E7O1JYZFlxaGKZrAKClASUOdOsbDntlR8i+q/lamOI=",
+            "type": "url",
+            "url": "https://github.com/libffi/libffi/releases/download/v3.8.3/libffi-3.8.3.tar.gz"
+        },
+        "version": "3.8.3"
+    },
     "libiconv": {
         "cargoLock": null,
         "date": null,

@@ -54,6 +54,14 @@
       sha256 = "sha256-Qy1efqiwEW3Tny7Ke8EdDu13+qa3fqUmrOiZB8I+pKA=";
     };
   };
+  libffi = {
+    pname = "libffi";
+    version = "3.8.3";
+    src = fetchurl {
+      url = "https://github.com/libffi/libffi/releases/download/v3.8.3/libffi-3.8.3.tar.gz";
+      sha256 = "sha256-7E7O1JYZFlxaGKZrAKClASUOdOsbDntlR8i+q/lamOI=";
+    };
+  };
   libiconv = {
     pname = "libiconv";
     version = "1.19.1";
