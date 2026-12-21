@@ -30,6 +30,11 @@ src.webpage = "https://mirrors.kernel.org/gnu/libiconv/"
 src.regex = 'libiconv-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.gz'
 fetch.url = "https://mirrors.kernel.org/gnu/libiconv/libiconv-$ver.tar.gz"
 
+[libmd]
+src.webpage = "https://libbsd.freedesktop.org/releases/"
+src.regex = 'libmd-([0-9]+\.[0-9]+\.[0-9]+)\.tar\.xz'
+fetch.url = "https://libbsd.freedesktop.org/releases/libmd-$ver.tar.xz"
+
 [libunistring]
 src.webpage = "https://mirrors.kernel.org/gnu/libunistring/"
 src.regex = 'libunistring-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.gz'

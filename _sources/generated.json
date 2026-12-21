@@ -89,6 +89,21 @@
         },
         "version": "1.19.1"
     },
+    "libmd": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "libmd",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-/A8etrZ2ZHAybywBRpOAkZDmfbqEJ0pvuunUkS0GZwY=",
+            "type": "url",
+            "url": "https://libbsd.freedesktop.org/releases/libmd-1.3.0.tar.xz"
+        },
+        "version": "1.3.0"
+    },
     "libunistring": {
         "cargoLock": null,
         "date": null,

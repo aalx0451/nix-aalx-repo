@@ -54,6 +54,14 @@
       sha256 = "sha256-mgaESEbWZNcSIWFwDBCmRIDXx7zq0wkZJaeFs4yR7as=";
     };
   };
+  libmd = {
+    pname = "libmd";
+    version = "1.3.0";
+    src = fetchurl {
+      url = "https://libbsd.freedesktop.org/releases/libmd-1.3.0.tar.xz";
+      sha256 = "sha256-/A8etrZ2ZHAybywBRpOAkZDmfbqEJ0pvuunUkS0GZwY=";
+    };
+  };
   libunistring = {
     pname = "libunistring";
     version = "1.5";
