@@ -25,6 +25,11 @@ src.github = "json-c/json-c"
 src.prefix = "json-c-"
 fetch.url = "https://github.com/json-c/json-c/archive/refs/tags/json-c-$ver.tar.gz"
 
+[libedit]
+src.webpage = "https://thrysoee.dk/editline/"
+src.regex = 'libedit-([0-9]+-[0-9]+\.[0-9]+)\.tar\.gz'
+fetch.url = "https://thrysoee.dk/editline/libedit-$ver.tar.gz"
+
 [libiconv]
 src.webpage = "https://mirrors.kernel.org/gnu/libiconv/"
 src.regex = 'libiconv-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.gz'

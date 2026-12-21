@@ -74,6 +74,21 @@
         },
         "version": "0.19-20260627"
     },
+    "libedit": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "libedit",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-Qy1efqiwEW3Tny7Ke8EdDu13+qa3fqUmrOiZB8I+pKA=",
+            "type": "url",
+            "url": "https://thrysoee.dk/editline/libedit-20260512-3.1.tar.gz"
+        },
+        "version": "20260512-3.1"
+    },
     "libiconv": {
         "cargoLock": null,
         "date": null,
