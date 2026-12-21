@@ -118,6 +118,14 @@
       sha256 = "sha256-/lODIERngozUle6NHTwDen66E4nCK8agQfYnl2+QYcw=";
     };
   };
+  slang = {
+    pname = "slang";
+    version = "2.3.3";
+    src = fetchurl {
+      url = "https://www.jedsoft.org/releases/slang/slang-2.3.3.tar.bz2";
+      sha256 = "sha256-+RRQVK4TGXPGEgjqgkhtXdEOPFza0jt8SgYXdDyPWhg=";
+    };
+  };
   tar = {
     pname = "tar";
     version = "1.35";

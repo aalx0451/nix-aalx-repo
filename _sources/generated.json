@@ -209,6 +209,21 @@
         },
         "version": "8.3"
     },
+    "slang": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "slang",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-+RRQVK4TGXPGEgjqgkhtXdEOPFza0jt8SgYXdDyPWhg=",
+            "type": "url",
+            "url": "https://www.jedsoft.org/releases/slang/slang-2.3.3.tar.bz2"
+        },
+        "version": "2.3.3"
+    },
     "tar": {
         "cargoLock": null,
         "date": null,
