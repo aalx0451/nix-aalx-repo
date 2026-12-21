@@ -85,6 +85,11 @@ src.webpage = "https://mirrors.kernel.org/gnu/libiconv/"
 src.regex = 'libiconv-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.gz'
 fetch.url = "https://mirrors.kernel.org/gnu/libiconv/libiconv-$ver.tar.gz"
 
+[libksba]
+src.webpage = "https://www.gnupg.org/ftp/gcrypt/libksba/"
+src.regex = 'libksba-([0-9]+\.[0-9]+\.[0-9]+)\.tar\.bz2'
+fetch.url = "https://www.gnupg.org/ftp/gcrypt/libksba/libksba-$ver.tar.bz2"
+
 [libmd]
 src.webpage = "https://libbsd.freedesktop.org/releases/"
 src.regex = 'libmd-([0-9]+\.[0-9]+\.[0-9]+)\.tar\.xz'

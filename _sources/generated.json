@@ -254,6 +254,21 @@
         },
         "version": "1.19.1"
     },
+    "libksba": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "libksba",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-x+fPD6jFVrzYB1i/LchCvAI/0HRh6mhHiQKdtCUsESI=",
+            "type": "url",
+            "url": "https://www.gnupg.org/ftp/gcrypt/libksba/libksba-1.9.2.tar.bz2"
+        },
+        "version": "1.9.2"
+    },
     "libmd": {
         "cargoLock": null,
         "date": null,

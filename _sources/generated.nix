@@ -142,6 +142,14 @@
       sha256 = "sha256-mgaESEbWZNcSIWFwDBCmRIDXx7zq0wkZJaeFs4yR7as=";
     };
   };
+  libksba = {
+    pname = "libksba";
+    version = "1.9.2";
+    src = fetchurl {
+      url = "https://www.gnupg.org/ftp/gcrypt/libksba/libksba-1.9.2.tar.bz2";
+      sha256 = "sha256-x+fPD6jFVrzYB1i/LchCvAI/0HRh6mhHiQKdtCUsESI=";
+    };
+  };
   libmd = {
     pname = "libmd";
     version = "1.3.0";
