@@ -179,6 +179,21 @@
         },
         "version": "6.6"
     },
+    "pcre2": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "pcre2",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-f6sYTRfY8k9S3rTrN4KvdIRUGRPLx1KVxdKSsc+eGh0=",
+            "type": "url",
+            "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.50/pcre2-10.50.tar.bz2"
+        },
+        "version": "10.50"
+    },
     "pigz": {
         "cargoLock": null,
         "date": null,

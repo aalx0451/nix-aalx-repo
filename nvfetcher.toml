@@ -60,6 +60,11 @@ src.webpage = "https://mirrors.kernel.org/gnu/ncurses/"
 src.regex = 'ncurses-([0-9]+\.[0-9]+)\.tar\.gz'
 fetch.url = "https://mirrors.kernel.org/gnu/ncurses/ncurses-$ver.tar.gz"
 
+[pcre2]
+src.github = "PCRE2Project/pcre2"
+src.prefix = "pcre2-"
+fetch.url = "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-$ver/pcre2-$ver.tar.bz2"
+
 [pigz]
 src.github = "madler/pigz"
 src.prefix = "v"

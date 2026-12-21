@@ -102,6 +102,14 @@
       sha256 = "sha256-NVtMu+2ICwOBoExGYXt2VuNiWF1S6c+Epn4gCbdJ/xE=";
     };
   };
+  pcre2 = {
+    pname = "pcre2";
+    version = "10.50";
+    src = fetchurl {
+      url = "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.50/pcre2-10.50.tar.bz2";
+      sha256 = "sha256-f6sYTRfY8k9S3rTrN4KvdIRUGRPLx1KVxdKSsc+eGh0=";
+    };
+  };
   pigz = {
     pname = "pigz";
     version = "2.8";
