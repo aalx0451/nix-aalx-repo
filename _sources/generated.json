@@ -44,6 +44,21 @@
         },
         "version": "1.15"
     },
+    "json-c": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "json-c",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-8XptfSZc+EDf2PD0amBtmMa1sm3Hz+JyddFUaiEwhsg=",
+            "type": "url",
+            "url": "https://github.com/json-c/json-c/archive/refs/tags/json-c-0.19-20260627.tar.gz"
+        },
+        "version": "0.19-20260627"
+    },
     "libiconv": {
         "cargoLock": null,
         "date": null,

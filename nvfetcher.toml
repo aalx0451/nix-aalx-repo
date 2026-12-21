@@ -15,6 +15,11 @@ src.webpage = "https://mirrors.kernel.org/gnu/gzip/"
 src.regex = 'gzip-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.xz'
 fetch.url = "https://mirrors.kernel.org/gnu/gzip/gzip-$ver.tar.xz"
 
+[json-c]
+src.github = "json-c/json-c"
+src.prefix = "json-c-"
+fetch.url = "https://github.com/json-c/json-c/archive/refs/tags/json-c-$ver.tar.gz"
+
 [libiconv]
 src.webpage = "https://mirrors.kernel.org/gnu/libiconv/"
 src.regex = 'libiconv-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.gz'

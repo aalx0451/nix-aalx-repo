@@ -30,6 +30,14 @@
       sha256 = "sha256-mqDMeA3sFWuCgoRIM7NCq3ywjCXSzZoYac3Q3zHe/0g=";
     };
   };
+  json-c = {
+    pname = "json-c";
+    version = "0.19-20260627";
+    src = fetchurl {
+      url = "https://github.com/json-c/json-c/archive/refs/tags/json-c-0.19-20260627.tar.gz";
+      sha256 = "sha256-8XptfSZc+EDf2PD0amBtmMa1sm3Hz+JyddFUaiEwhsg=";
+    };
+  };
   libiconv = {
     pname = "libiconv";
     version = "1.19.1";
