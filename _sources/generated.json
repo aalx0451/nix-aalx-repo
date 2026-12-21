@@ -1,1 +1,17 @@
-{}
+{
+    "tree": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "tree",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-fmvRQeibbZUdqM4XV9Frgy+1LvaaclmiNmmYHyKknLs=",
+            "type": "url",
+            "url": "https://gitlab.com/OldManProgrammer/unix-tree/-/archive/2.3.2/unix-tree-2.3.2.tar.bz2"
+        },
+        "version": "2.3.2"
+    }
+}

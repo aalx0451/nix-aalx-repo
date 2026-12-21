@@ -6,4 +6,12 @@
   dockerTools,
 }:
 {
+  tree = {
+    pname = "tree";
+    version = "2.3.2";
+    src = fetchurl {
+      url = "https://gitlab.com/OldManProgrammer/unix-tree/-/archive/2.3.2/unix-tree-2.3.2.tar.bz2";
+      sha256 = "sha256-fmvRQeibbZUdqM4XV9Frgy+1LvaaclmiNmmYHyKknLs=";
+    };
+  };
 }
