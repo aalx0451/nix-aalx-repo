@@ -110,6 +110,14 @@
       sha256 = "sha256-7E7O1JYZFlxaGKZrAKClASUOdOsbDntlR8i+q/lamOI=";
     };
   };
+  libgpg-error = {
+    pname = "libgpg-error";
+    version = "1.62";
+    src = fetchurl {
+      url = "https://www.gnupg.org/ftp/gcrypt/libgpg-error/libgpg-error-1.62.tar.bz2";
+      sha256 = "sha256-2DNmqLGO15/NgiW/VxG/cJHt3kByi2pJC4rQp8AS79c=";
+    };
+  };
   libiconv = {
     pname = "libiconv";
     version = "1.19.1";

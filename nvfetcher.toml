@@ -65,6 +65,11 @@ src.github = "libffi/libffi"
 src.prefix = "v"
 fetch.url = "https://github.com/libffi/libffi/releases/download/v$ver/libffi-$ver.tar.gz"
 
+[libgpg-error]
+src.webpage = "https://www.gnupg.org/ftp/gcrypt/libgpg-error/"
+src.regex = 'libgpg-error-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.bz2'
+fetch.url = "https://www.gnupg.org/ftp/gcrypt/libgpg-error/libgpg-error-$ver.tar.bz2"
+
 [libiconv]
 src.webpage = "https://mirrors.kernel.org/gnu/libiconv/"
 src.regex = 'libiconv-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.gz'

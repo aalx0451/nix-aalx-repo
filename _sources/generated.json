@@ -194,6 +194,21 @@
         },
         "version": "3.8.3"
     },
+    "libgpg-error": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "libgpg-error",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-2DNmqLGO15/NgiW/VxG/cJHt3kByi2pJC4rQp8AS79c=",
+            "type": "url",
+            "url": "https://www.gnupg.org/ftp/gcrypt/libgpg-error/libgpg-error-1.62.tar.bz2"
+        },
+        "version": "1.62"
+    },
     "libiconv": {
         "cargoLock": null,
         "date": null,
