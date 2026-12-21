@@ -30,6 +30,14 @@
       sha256 = "sha256-aD/tCKhErQEhljgeQLrfgMC75JYpWXYUFtQcnmfXfsc=";
     };
   };
+  lzip = {
+    pname = "lzip";
+    version = "1.26";
+    src = fetchurl {
+      url = "https://download.savannah.gnu.org/releases/lzip/lzip-1.26.tar.gz";
+      sha256 = "sha256-ZBzzCWFSXL47NAzIg0NsiFTp9QMvRZ9ETeR4K2IeZXI=";
+    };
+  };
   tree = {
     pname = "tree";
     version = "2.3.2";

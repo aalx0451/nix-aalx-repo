@@ -44,6 +44,21 @@
         },
         "version": "1.11.1"
     },
+    "lzip": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "lzip",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-ZBzzCWFSXL47NAzIg0NsiFTp9QMvRZ9ETeR4K2IeZXI=",
+            "type": "url",
+            "url": "https://download.savannah.gnu.org/releases/lzip/lzip-1.26.tar.gz"
+        },
+        "version": "1.26"
+    },
     "tree": {
         "cargoLock": null,
         "date": null,
