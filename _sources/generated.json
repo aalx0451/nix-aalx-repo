@@ -179,6 +179,21 @@
         },
         "version": "2.8"
     },
+    "readline": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "readline",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-/lODIERngozUle6NHTwDen66E4nCK8agQfYnl2+QYcw=",
+            "type": "url",
+            "url": "https://mirrors.kernel.org/gnu/readline/readline-8.3.tar.gz"
+        },
+        "version": "8.3"
+    },
     "tar": {
         "cargoLock": null,
         "date": null,

@@ -102,6 +102,14 @@
       sha256 = "sha256-L39qaYaZbSHLhlhTX/+V8ccQfdziK1Mk9LQYkOKQRwY=";
     };
   };
+  readline = {
+    pname = "readline";
+    version = "8.3";
+    src = fetchurl {
+      url = "https://mirrors.kernel.org/gnu/readline/readline-8.3.tar.gz";
+      sha256 = "sha256-/lODIERngozUle6NHTwDen66E4nCK8agQfYnl2+QYcw=";
+    };
+  };
   tar = {
     pname = "tar";
     version = "1.35";
