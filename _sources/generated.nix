@@ -150,6 +150,14 @@
       sha256 = "sha256-ZBzzCWFSXL47NAzIg0NsiFTp9QMvRZ9ETeR4K2IeZXI=";
     };
   };
+  mpfr = {
+    pname = "mpfr";
+    version = "4.2.2";
+    src = fetchurl {
+      url = "https://mirrors.kernel.org/gnu/mpfr/mpfr-4.2.2.tar.xz";
+      sha256 = "sha256-tnugOD736KhWNzTi6InvXsPDuJigHQD6CmhprYHGzgE=";
+    };
+  };
   ncurses = {
     pname = "ncurses";
     version = "6.6";

@@ -269,6 +269,21 @@
         },
         "version": "1.26"
     },
+    "mpfr": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "mpfr",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-tnugOD736KhWNzTi6InvXsPDuJigHQD6CmhprYHGzgE=",
+            "type": "url",
+            "url": "https://mirrors.kernel.org/gnu/mpfr/mpfr-4.2.2.tar.xz"
+        },
+        "version": "4.2.2"
+    },
     "ncurses": {
         "cargoLock": null,
         "date": null,
