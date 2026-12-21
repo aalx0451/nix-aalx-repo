@@ -14,6 +14,21 @@
         },
         "version": "1.0.8"
     },
+    "c-ares": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "c-ares",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-k2S3ChLrWaBoMPtIjZNX+QEA3/DZiyPqNZOhg9Q+by8=",
+            "type": "url",
+            "url": "https://github.com/c-ares/c-ares/releases/download/v1.34.9/c-ares-1.34.9.tar.gz"
+        },
+        "version": "1.34.9"
+    },
     "expat": {
         "cargoLock": null,
         "date": null,

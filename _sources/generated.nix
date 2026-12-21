@@ -14,6 +14,14 @@
       sha256 = "sha256-q1oDF27hBtPw+pDjgdpHjdrkBZGBU8yiSOaCzQxKImk=";
     };
   };
+  c-ares = {
+    pname = "c-ares";
+    version = "1.34.9";
+    src = fetchurl {
+      url = "https://github.com/c-ares/c-ares/releases/download/v1.34.9/c-ares-1.34.9.tar.gz";
+      sha256 = "sha256-k2S3ChLrWaBoMPtIjZNX+QEA3/DZiyPqNZOhg9Q+by8=";
+    };
+  };
   expat = {
     pname = "expat";
     version = "2.11.0";

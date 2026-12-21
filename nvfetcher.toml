@@ -5,6 +5,11 @@ src.webpage = "https://sourceware.org/pub/bzip2/"
 src.regex = 'bzip2-([0-9]+\.[0-9]+\.[0-9]+)\.tar\.gz'
 fetch.url = "https://sourceware.org/pub/bzip2/bzip2-$ver.tar.gz"
 
+[c-ares]
+src.github = "c-ares/c-ares"
+src.prefix = "v"
+fetch.url = "https://github.com/c-ares/c-ares/releases/download/v$ver/c-ares-$ver.tar.gz"
+
 [expat]
 src.webpage = "https://sourceforge.net/projects/expat/files/expat/"
 src.regex = '/projects/expat/files/expat/([0-9]+\.[0-9]+\.[0-9]+)/'
