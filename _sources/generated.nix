@@ -30,6 +30,14 @@
       sha256 = "sha256-41alIZ8jTaZLhYmUfjpvHtn8CQY1jI01TYBL88D/LxI=";
     };
   };
+  debianutils = {
+    pname = "debianutils";
+    version = "5.25";
+    src = fetchurl {
+      url = "https://deb.debian.org/debian/pool/main/d/debianutils/debianutils_5.25.tar.xz";
+      sha256 = "sha256-LLq7+JjSLxGN3Ur9ubOU1w7mbzobJZHNfxJ+TxKwwWc=";
+    };
+  };
   expat = {
     pname = "expat";
     version = "2.11.0";

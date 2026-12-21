@@ -44,6 +44,21 @@
         },
         "version": "2026-12-03"
     },
+    "debianutils": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "debianutils",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-LLq7+JjSLxGN3Ur9ubOU1w7mbzobJZHNfxJ+TxKwwWc=",
+            "type": "url",
+            "url": "https://deb.debian.org/debian/pool/main/d/debianutils/debianutils_5.25.tar.xz"
+        },
+        "version": "5.25"
+    },
     "expat": {
         "cargoLock": null,
         "date": null,
