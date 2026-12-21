@@ -86,6 +86,14 @@
       sha256 = "sha256-Ww7NRsvyJTdfIKtAVhl+ZqesWQ4mhMBpr0B64zg8nYE=";
     };
   };
+  libuuid = {
+    pname = "libuuid";
+    version = "2.40.4";
+    src = fetchurl {
+      url = "https://mirrors.kernel.org/pub/linux/utils/util-linux/v2.40/util-linux-2.40.4.tar.xz";
+      sha256 = "sha256-XB2vczsE6YWa/cO9h8xIEYDuD4i1wJRrFv3skxl1+3k=";
+    };
+  };
   lz4 = {
     pname = "lz4";
     version = "1.11.1";

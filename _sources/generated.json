@@ -149,6 +149,21 @@
         },
         "version": "1.5"
     },
+    "libuuid": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "libuuid",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-XB2vczsE6YWa/cO9h8xIEYDuD4i1wJRrFv3skxl1+3k=",
+            "type": "url",
+            "url": "https://mirrors.kernel.org/pub/linux/utils/util-linux/v2.40/util-linux-2.40.4.tar.xz"
+        },
+        "version": "2.40.4"
+    },
     "lz4": {
         "cargoLock": null,
         "date": null,
