@@ -45,6 +45,10 @@ src.webpage = "https://libbsd.freedesktop.org/releases/"
 src.regex = 'libmd-([0-9]+\.[0-9]+\.[0-9]+)\.tar\.xz'
 fetch.url = "https://libbsd.freedesktop.org/releases/libmd-$ver.tar.xz"
 
+[libplist]
+src.github = "libimobiledevice/libplist"
+fetch.url = "https://github.com/libimobiledevice/libplist/releases/download/$ver/libplist-$ver.tar.bz2"
+
 [libunistring]
 src.webpage = "https://mirrors.kernel.org/gnu/libunistring/"
 src.regex = 'libunistring-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.gz'

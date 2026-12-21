@@ -78,6 +78,14 @@
       sha256 = "sha256-/A8etrZ2ZHAybywBRpOAkZDmfbqEJ0pvuunUkS0GZwY=";
     };
   };
+  libplist = {
+    pname = "libplist";
+    version = "2.9.0";
+    src = fetchurl {
+      url = "https://github.com/libimobiledevice/libplist/releases/download/2.9.0/libplist-2.9.0.tar.bz2";
+      sha256 = "sha256-QxmhwJQdj2YTJG0QeUOhU7VMwM/FWuQKtzWh/iU7kV4=";
+    };
+  };
   libunistring = {
     pname = "libunistring";
     version = "1.5";
