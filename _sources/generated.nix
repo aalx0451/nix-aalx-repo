@@ -254,6 +254,15 @@
       sha256 = "sha256-i9JLTyOjBl1uWybpirqc54PqT9eBBpwbNdFJaU6Qyj4=";
     };
   };
+  openpam = {
+    pname = "openpam";
+    version = "20250531";
+    src = fetchurl {
+      url = "https://sourceforge.net/projects/openpam/files/openpam/Zingiber/openpam-20250531.tar.gz/download";
+      name = "openpam-20250531.tar.gz";
+      sha256 = "sha256-wesvNpiwElgg2Y3b5WmqbUeNeWuLQlkLEa4A8+cgFZU=";
+    };
+  };
   pcre2 = {
     pname = "pcre2";
     version = "10.50";

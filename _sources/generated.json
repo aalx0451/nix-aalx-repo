@@ -464,6 +464,21 @@
         },
         "version": "1.8"
     },
+    "openpam": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "openpam",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": "openpam-20250531.tar.gz",
+            "sha256": "sha256-wesvNpiwElgg2Y3b5WmqbUeNeWuLQlkLEa4A8+cgFZU=",
+            "type": "url",
+            "url": "https://sourceforge.net/projects/openpam/files/openpam/Zingiber/openpam-20250531.tar.gz/download"
+        },
+        "version": "20250531"
+    },
     "pcre2": {
         "cargoLock": null,
         "date": null,
