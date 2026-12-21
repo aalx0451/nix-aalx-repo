@@ -14,6 +14,14 @@
       sha256 = "sha256-q1oDF27hBtPw+pDjgdpHjdrkBZGBU8yiSOaCzQxKImk=";
     };
   };
+  gzip = {
+    pname = "gzip";
+    version = "1.15";
+    src = fetchurl {
+      url = "https://mirrors.kernel.org/gnu/gzip/gzip-1.15.tar.xz";
+      sha256 = "sha256-mqDMeA3sFWuCgoRIM7NCq3ywjCXSzZoYac3Q3zHe/0g=";
+    };
+  };
   tree = {
     pname = "tree";
     version = "2.3.2";

@@ -14,6 +14,21 @@
         },
         "version": "1.0.8"
     },
+    "gzip": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "gzip",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-mqDMeA3sFWuCgoRIM7NCq3ywjCXSzZoYac3Q3zHe/0g=",
+            "type": "url",
+            "url": "https://mirrors.kernel.org/gnu/gzip/gzip-1.15.tar.xz"
+        },
+        "version": "1.15"
+    },
     "tree": {
         "cargoLock": null,
         "date": null,
