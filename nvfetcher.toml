@@ -45,6 +45,11 @@ src.webpage = "https://mirrors.kernel.org/gnu/findutils/"
 src.regex = 'findutils-([0-9]+\.[0-9]+\.[0-9]+)\.tar\.xz'
 fetch.url = "https://mirrors.kernel.org/gnu/findutils/findutils-$ver.tar.xz"
 
+[gawk]
+src.webpage = "https://mirrors.kernel.org/gnu/gawk/"
+src.regex = 'gawk-([0-9]+\.[0-9]+\.[0-9]+)\.tar\.xz'
+fetch.url = "https://mirrors.kernel.org/gnu/gawk/gawk-$ver.tar.xz"
+
 [gettext]
 src.webpage = "https://mirrors.kernel.org/gnu/gettext/"
 src.regex = 'gettext-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.xz'

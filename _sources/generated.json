@@ -134,6 +134,21 @@
         },
         "version": "4.11.0"
     },
+    "gawk": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "gawk",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-uV5JCVM7X5iMa15VObOz3fdufX3wLKLltbfW9i23jmo=",
+            "type": "url",
+            "url": "https://mirrors.kernel.org/gnu/gawk/gawk-5.4.2.tar.xz"
+        },
+        "version": "5.4.2"
+    },
     "gettext": {
         "cargoLock": null,
         "date": null,

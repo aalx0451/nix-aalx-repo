@@ -78,6 +78,14 @@
       sha256 = "sha256-v9GcsGzHHzNS1WfpAoTYzawCrIl3S76t8LUzsMEUMv0=";
     };
   };
+  gawk = {
+    pname = "gawk";
+    version = "5.4.2";
+    src = fetchurl {
+      url = "https://mirrors.kernel.org/gnu/gawk/gawk-5.4.2.tar.xz";
+      sha256 = "sha256-uV5JCVM7X5iMa15VObOz3fdufX3wLKLltbfW9i23jmo=";
+    };
+  };
   gettext = {
     pname = "gettext";
     version = "1.0";
