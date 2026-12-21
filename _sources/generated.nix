@@ -54,6 +54,14 @@
       sha256 = "sha256-fmvRQeibbZUdqM4XV9Frgy+1LvaaclmiNmmYHyKknLs=";
     };
   };
+  xxhash = {
+    pname = "xxhash";
+    version = "0.8.4";
+    src = fetchurl {
+      url = "https://github.com/Cyan4973/xxHash/archive/refs/tags/v0.8.4.tar.gz";
+      sha256 = "sha256-VzgnCTXnw9OKebOt98lpJWbOeJWiX2feQ61Sq1BKzTI=";
+    };
+  };
   xz = {
     pname = "xz";
     version = "5.8.5";

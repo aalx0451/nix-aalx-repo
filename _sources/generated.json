@@ -89,6 +89,21 @@
         },
         "version": "2.3.2"
     },
+    "xxhash": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "xxhash",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-VzgnCTXnw9OKebOt98lpJWbOeJWiX2feQ61Sq1BKzTI=",
+            "type": "url",
+            "url": "https://github.com/Cyan4973/xxHash/archive/refs/tags/v0.8.4.tar.gz"
+        },
+        "version": "0.8.4"
+    },
     "xz": {
         "cargoLock": null,
         "date": null,

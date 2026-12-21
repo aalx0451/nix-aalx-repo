@@ -35,6 +35,11 @@ src.github = "tukaani-project/xz"
 src.prefix = "v"
 fetch.url = "https://github.com/tukaani-project/xz/releases/download/v$ver/xz-$ver.tar.xz"
 
+[xxhash]
+src.github = "Cyan4973/xxHash"
+src.prefix = "v"
+fetch.url = "https://github.com/Cyan4973/xxHash/archive/refs/tags/v$ver.tar.gz"
+
 [zlib]
 src.github = "madler/zlib"
 src.prefix = "v"
