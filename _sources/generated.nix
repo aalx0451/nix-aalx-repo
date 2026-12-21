@@ -182,6 +182,14 @@
       sha256 = "sha256-NVtMu+2ICwOBoExGYXt2VuNiWF1S6c+Epn4gCbdJ/xE=";
     };
   };
+  nettle = {
+    pname = "nettle";
+    version = "4.0";
+    src = fetchurl {
+      url = "https://mirrors.kernel.org/gnu/nettle/nettle-4.0.tar.gz";
+      sha256 = "sha256-Ot28ANoBhGsjL7O8RTU46lRo2kMDPyG7NFyx6Qc/UJQ=";
+    };
+  };
   pcre2 = {
     pname = "pcre2";
     version = "10.50";

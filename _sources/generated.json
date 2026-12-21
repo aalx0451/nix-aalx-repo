@@ -329,6 +329,21 @@
         },
         "version": "6.6"
     },
+    "nettle": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "nettle",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-Ot28ANoBhGsjL7O8RTU46lRo2kMDPyG7NFyx6Qc/UJQ=",
+            "type": "url",
+            "url": "https://mirrors.kernel.org/gnu/nettle/nettle-4.0.tar.gz"
+        },
+        "version": "4.0"
+    },
     "pcre2": {
         "cargoLock": null,
         "date": null,
