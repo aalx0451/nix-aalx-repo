@@ -14,4 +14,12 @@
       sha256 = "sha256-fmvRQeibbZUdqM4XV9Frgy+1LvaaclmiNmmYHyKknLs=";
     };
   };
+  zlib = {
+    pname = "zlib";
+    version = "1.4";
+    src = fetchurl {
+      url = "https://github.com/madler/zlib/releases/download/v1.4/zlib-1.4.tar.gz";
+      sha256 = "sha256-At0Vl4NnenScBK290CtVuKK8x+BU9Rt2tUkZmpFq1YQ=";
+    };
+  };
 }

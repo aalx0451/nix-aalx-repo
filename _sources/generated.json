@@ -13,5 +13,20 @@
             "url": "https://gitlab.com/OldManProgrammer/unix-tree/-/archive/2.3.2/unix-tree-2.3.2.tar.bz2"
         },
         "version": "2.3.2"
+    },
+    "zlib": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "zlib",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-At0Vl4NnenScBK290CtVuKK8x+BU9Rt2tUkZmpFq1YQ=",
+            "type": "url",
+            "url": "https://github.com/madler/zlib/releases/download/v1.4/zlib-1.4.tar.gz"
+        },
+        "version": "1.4"
     }
 }
