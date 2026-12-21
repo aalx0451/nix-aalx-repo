@@ -327,6 +327,14 @@
       sha256 = "sha256-/lODIERngozUle6NHTwDen66E4nCK8agQfYnl2+QYcw=";
     };
   };
+  sed = {
+    pname = "sed";
+    version = "4.10";
+    src = fetchurl {
+      url = "https://mirrors.kernel.org/gnu/sed/sed-4.10.tar.xz";
+      sha256 = "sha256-uOchgrLslqNXTimYxHt6qmTMIM4ADY6awxPMB87PKMc=";
+    };
+  };
   shell-cmds = {
     pname = "shell-cmds";
     version = "118";

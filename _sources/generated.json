@@ -599,6 +599,21 @@
         },
         "version": "8.3"
     },
+    "sed": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "sed",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-uOchgrLslqNXTimYxHt6qmTMIM4ADY6awxPMB87PKMc=",
+            "type": "url",
+            "url": "https://mirrors.kernel.org/gnu/sed/sed-4.10.tar.xz"
+        },
+        "version": "4.10"
+    },
     "shell-cmds": {
         "cargoLock": null,
         "date": null,
