@@ -30,6 +30,14 @@
       sha256 = "sha256-YedhS2AiAcKKGJ2v7nj1vOruGSu95GqTB1L/Cc9VQvo=";
     };
   };
+  file = {
+    pname = "file";
+    version = "5.48";
+    src = fetchurl {
+      url = "https://astron.com/pub/file/file-5.48.tar.gz";
+      sha256 = "sha256-7RRlaIOyOjZLQFfAVZXZMlLam8Rz0wEGUZUZ0NoUEoM=";
+    };
+  };
   gettext = {
     pname = "gettext";
     version = "1.0";

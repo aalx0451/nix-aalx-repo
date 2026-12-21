@@ -44,6 +44,21 @@
         },
         "version": "2.11.0"
     },
+    "file": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "file",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-7RRlaIOyOjZLQFfAVZXZMlLam8Rz0wEGUZUZ0NoUEoM=",
+            "type": "url",
+            "url": "https://astron.com/pub/file/file-5.48.tar.gz"
+        },
+        "version": "5.48"
+    },
     "gettext": {
         "cargoLock": null,
         "date": null,
