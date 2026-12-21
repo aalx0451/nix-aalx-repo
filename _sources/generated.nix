@@ -295,6 +295,14 @@
       sha256 = "sha256-/lODIERngozUle6NHTwDen66E4nCK8agQfYnl2+QYcw=";
     };
   };
+  shell-cmds = {
+    pname = "shell-cmds";
+    version = "118";
+    src = fetchurl {
+      url = "https://github.com/apple-oss-distributions/shell_cmds/archive/refs/tags/shell_cmds-118.tar.gz";
+      sha256 = "sha256-8KUJM4aNZLH1dVeueSeGOhZE+ShBSzeFnDgHC53KNjM=";
+    };
+  };
   slang = {
     pname = "slang";
     version = "2.3.3";

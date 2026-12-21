@@ -539,6 +539,21 @@
         },
         "version": "8.3"
     },
+    "shell-cmds": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "shell-cmds",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-8KUJM4aNZLH1dVeueSeGOhZE+ShBSzeFnDgHC53KNjM=",
+            "type": "url",
+            "url": "https://github.com/apple-oss-distributions/shell_cmds/archive/refs/tags/shell_cmds-118.tar.gz"
+        },
+        "version": "118"
+    },
     "slang": {
         "cargoLock": null,
         "date": null,
