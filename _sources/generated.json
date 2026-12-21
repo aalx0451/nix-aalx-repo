@@ -14,6 +14,21 @@
         },
         "version": "1.0.8"
     },
+    "gettext": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "gettext",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-cRMqP7ceaCRbjyrE6elxN9PlwC9BVjbrUIrmB7wBrdc=",
+            "type": "url",
+            "url": "https://mirrors.kernel.org/gnu/gettext/gettext-1.0.tar.xz"
+        },
+        "version": "1.0"
+    },
     "gzip": {
         "cargoLock": null,
         "date": null,

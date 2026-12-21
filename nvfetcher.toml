@@ -5,6 +5,11 @@ src.webpage = "https://sourceware.org/pub/bzip2/"
 src.regex = 'bzip2-([0-9]+\.[0-9]+\.[0-9]+)\.tar\.gz'
 fetch.url = "https://sourceware.org/pub/bzip2/bzip2-$ver.tar.gz"
 
+[gettext]
+src.webpage = "https://mirrors.kernel.org/gnu/gettext/"
+src.regex = 'gettext-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.xz'
+fetch.url = "https://mirrors.kernel.org/gnu/gettext/gettext-$ver.tar.xz"
+
 [gzip]
 src.webpage = "https://mirrors.kernel.org/gnu/gzip/"
 src.regex = 'gzip-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.xz'

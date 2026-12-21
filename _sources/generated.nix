@@ -14,6 +14,14 @@
       sha256 = "sha256-q1oDF27hBtPw+pDjgdpHjdrkBZGBU8yiSOaCzQxKImk=";
     };
   };
+  gettext = {
+    pname = "gettext";
+    version = "1.0";
+    src = fetchurl {
+      url = "https://mirrors.kernel.org/gnu/gettext/gettext-1.0.tar.xz";
+      sha256 = "sha256-cRMqP7ceaCRbjyrE6elxN9PlwC9BVjbrUIrmB7wBrdc=";
+    };
+  };
   gzip = {
     pname = "gzip";
     version = "1.15";
