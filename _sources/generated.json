@@ -224,6 +224,21 @@
         },
         "version": "2.9.0"
     },
+    "libressl": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "libressl",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-KQzfG1PAhiVdwwLxGLmGAqRE6a5tEem/3YybG2CqOiI=",
+            "type": "url",
+            "url": "https://ftp.openbsd.org/pub/OpenBSD/LibreSSL/libressl-4.4.1.tar.gz"
+        },
+        "version": "4.4.1"
+    },
     "libtasn1": {
         "cargoLock": null,
         "date": null,

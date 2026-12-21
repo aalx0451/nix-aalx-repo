@@ -126,6 +126,14 @@
       sha256 = "sha256-QxmhwJQdj2YTJG0QeUOhU7VMwM/FWuQKtzWh/iU7kV4=";
     };
   };
+  libressl = {
+    pname = "libressl";
+    version = "4.4.1";
+    src = fetchurl {
+      url = "https://ftp.openbsd.org/pub/OpenBSD/LibreSSL/libressl-4.4.1.tar.gz";
+      sha256 = "sha256-KQzfG1PAhiVdwwLxGLmGAqRE6a5tEem/3YybG2CqOiI=";
+    };
+  };
   libtasn1 = {
     pname = "libtasn1";
     version = "4.21.0";

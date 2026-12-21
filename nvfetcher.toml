@@ -74,6 +74,11 @@ fetch.url = "https://libbsd.freedesktop.org/releases/libmd-$ver.tar.xz"
 src.github = "libimobiledevice/libplist"
 fetch.url = "https://github.com/libimobiledevice/libplist/releases/download/$ver/libplist-$ver.tar.bz2"
 
+[libressl]
+src.webpage = "https://ftp.openbsd.org/pub/OpenBSD/LibreSSL/"
+src.regex = 'libressl-([0-9]+\.[0-9]+\.[0-9]+)\.tar\.gz'
+fetch.url = "https://ftp.openbsd.org/pub/OpenBSD/LibreSSL/libressl-$ver.tar.gz"
+
 [libtasn1]
 src.webpage = "https://mirrors.kernel.org/gnu/libtasn1/"
 src.regex = 'libtasn1-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.gz'
