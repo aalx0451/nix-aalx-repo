@@ -110,6 +110,14 @@
       sha256 = "sha256-fi0lgHH125Ygqn/zQlkzHQBPe+r6PrGFYM+vYKz78Co=";
     };
   };
+  grep = {
+    pname = "grep";
+    version = "3.12";
+    src = fetchurl {
+      url = "https://mirrors.kernel.org/gnu/grep/grep-3.12.tar.xz";
+      sha256 = "sha256-JkmyfA6Q5jLq3NdXvgbG6aT0jZQd5R58D4P/dkCKB7k=";
+    };
+  };
   gzip = {
     pname = "gzip";
     version = "1.15";

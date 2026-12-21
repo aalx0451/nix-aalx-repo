@@ -194,6 +194,21 @@
         },
         "version": "3.8.14"
     },
+    "grep": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "grep",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-JkmyfA6Q5jLq3NdXvgbG6aT0jZQd5R58D4P/dkCKB7k=",
+            "type": "url",
+            "url": "https://mirrors.kernel.org/gnu/grep/grep-3.12.tar.xz"
+        },
+        "version": "3.12"
+    },
     "gzip": {
         "cargoLock": null,
         "date": null,
