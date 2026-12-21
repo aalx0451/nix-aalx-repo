@@ -70,6 +70,14 @@
       sha256 = "sha256-o8K4AgG4nmhhb0rTC8Zq7kknw85Q4zkpyoGdXENTiJg=";
     };
   };
+  gnutls = {
+    pname = "gnutls";
+    version = "3.8.14";
+    src = fetchurl {
+      url = "https://www.gnupg.org/ftp/gcrypt/gnutls/v3.8/gnutls-3.8.14.tar.xz";
+      sha256 = "sha256-fi0lgHH125Ygqn/zQlkzHQBPe+r6PrGFYM+vYKz78Co=";
+    };
+  };
   gzip = {
     pname = "gzip";
     version = "1.15";

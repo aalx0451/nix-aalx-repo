@@ -40,6 +40,11 @@ src.webpage = "https://mirrors.kernel.org/gnu/gmp/"
 src.regex = 'gmp-([0-9]+\.[0-9]+\.[0-9]+)\.tar\.xz'
 fetch.url = "https://mirrors.kernel.org/gnu/gmp/gmp-$ver.tar.xz"
 
+[gnutls]
+src.webpage = "https://www.gnupg.org/ftp/gcrypt/gnutls/v3.8/"
+src.regex = 'gnutls-([0-9]+\.[0-9]+\.[0-9]+)\.tar\.xz'
+fetch.url = "https://www.gnupg.org/ftp/gcrypt/gnutls/v3.8/gnutls-$ver.tar.xz"
+
 [gzip]
 src.webpage = "https://mirrors.kernel.org/gnu/gzip/"
 src.regex = 'gzip-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.xz'

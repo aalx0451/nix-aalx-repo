@@ -119,6 +119,21 @@
         },
         "version": "6.3.0"
     },
+    "gnutls": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "gnutls",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-fi0lgHH125Ygqn/zQlkzHQBPe+r6PrGFYM+vYKz78Co=",
+            "type": "url",
+            "url": "https://www.gnupg.org/ftp/gcrypt/gnutls/v3.8/gnutls-3.8.14.tar.xz"
+        },
+        "version": "3.8.14"
+    },
     "gzip": {
         "cargoLock": null,
         "date": null,
