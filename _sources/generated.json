@@ -74,6 +74,21 @@
         },
         "version": "5.25"
     },
+    "diffutils": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "diffutils",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-fIt/n8hgkUH96pzs6FJJ0whiQ5H/Yd7a9Sj8szdyff0=",
+            "type": "url",
+            "url": "https://mirrors.kernel.org/gnu/diffutils/diffutils-3.12.tar.xz"
+        },
+        "version": "3.12"
+    },
     "expat": {
         "cargoLock": null,
         "date": null,

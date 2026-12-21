@@ -25,6 +25,11 @@ src.webpage = "https://deb.debian.org/debian/pool/main/d/debianutils/"
 src.regex = 'debianutils_([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.xz'
 fetch.url = "https://deb.debian.org/debian/pool/main/d/debianutils/debianutils_$ver.tar.xz"
 
+[diffutils]
+src.webpage = "https://mirrors.kernel.org/gnu/diffutils/"
+src.regex = 'diffutils-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.xz'
+fetch.url = "https://mirrors.kernel.org/gnu/diffutils/diffutils-$ver.tar.xz"
+
 [expat]
 src.webpage = "https://sourceforge.net/projects/expat/files/expat/"
 src.regex = '/projects/expat/files/expat/([0-9]+\.[0-9]+\.[0-9]+)/'

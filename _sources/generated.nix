@@ -46,6 +46,14 @@
       sha256 = "sha256-LLq7+JjSLxGN3Ur9ubOU1w7mbzobJZHNfxJ+TxKwwWc=";
     };
   };
+  diffutils = {
+    pname = "diffutils";
+    version = "3.12";
+    src = fetchurl {
+      url = "https://mirrors.kernel.org/gnu/diffutils/diffutils-3.12.tar.xz";
+      sha256 = "sha256-fIt/n8hgkUH96pzs6FJJ0whiQ5H/Yd7a9Sj8szdyff0=";
+    };
+  };
   expat = {
     pname = "expat";
     version = "2.11.0";
