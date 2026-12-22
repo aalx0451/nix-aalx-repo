@@ -1034,6 +1034,21 @@
         },
         "version": "2026/sqlite-autoconf-3550000"
     },
+    "subversion": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "subversion",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-37ex5ScMfe+XHMvVk4sMA7G1vWC2Z0otinSpVgg5+4w=",
+            "type": "url",
+            "url": "https://archive.apache.org/dist/subversion/subversion-1.15.0.tar.bz2"
+        },
+        "version": "1.15.0"
+    },
     "sudo": {
         "cargoLock": null,
         "date": null,

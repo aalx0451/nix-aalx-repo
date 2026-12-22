@@ -344,6 +344,11 @@ src.webpage = "https://www.sqlite.org/download.html"
 src.regex = '([0-9]{4}/sqlite-autoconf-[0-9]+)\.tar\.gz'
 fetch.url = "https://www.sqlite.org/$ver.tar.gz"
 
+[subversion]
+src.webpage = "https://archive.apache.org/dist/subversion/"
+src.regex = 'subversion-([0-9]+\.[0-9]+\.[0-9]+)\.tar\.bz2'
+fetch.url = "https://archive.apache.org/dist/subversion/subversion-$ver.tar.bz2"
+
 [sudo]
 src.webpage = "https://www.sudo.ws/dist/"
 src.regex = 'sudo-([0-9]+\.[0-9]+\.[0-9]+p[0-9]+)\.tar\.gz'

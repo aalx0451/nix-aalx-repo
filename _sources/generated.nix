@@ -559,6 +559,14 @@
       sha256 = "sha256-HZxFaSFcmfjo4cSoqkBaiRBd5FuxzgEKa/up36dASeg=";
     };
   };
+  subversion = {
+    pname = "subversion";
+    version = "1.15.0";
+    src = fetchurl {
+      url = "https://archive.apache.org/dist/subversion/subversion-1.15.0.tar.bz2";
+      sha256 = "sha256-37ex5ScMfe+XHMvVk4sMA7G1vWC2Z0otinSpVgg5+4w=";
+    };
+  };
   sudo = {
     pname = "sudo";
     version = "1.9.17p2";
