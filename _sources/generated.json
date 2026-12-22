@@ -689,6 +689,21 @@
         },
         "version": "5.5.1"
     },
+    "luajit": {
+        "cargoLock": null,
+        "date": "2026-11-28",
+        "extract": null,
+        "name": "luajit",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-89OsJwLo+sXn2zDYrICS5RgBE/dp1vWuCsiNH3nCrp4=",
+            "type": "url",
+            "url": "https://github.com/LuaJIT/LuaJIT/archive/b82d612fe6d4d9901e63cb9fb9d7ddd201b03180.tar.gz"
+        },
+        "version": "b82d612fe6d4d9901e63cb9fb9d7ddd201b03180"
+    },
     "lz4": {
         "cargoLock": null,
         "date": null,

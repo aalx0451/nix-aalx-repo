@@ -374,6 +374,15 @@
       sha256 = "sha256-HEtAaNZwYfKiIxrStUIud6zqFIfqmJD2Mgr2FPQ3Pc4=";
     };
   };
+  luajit = {
+    pname = "luajit";
+    version = "b82d612fe6d4d9901e63cb9fb9d7ddd201b03180";
+    src = fetchurl {
+      url = "https://github.com/LuaJIT/LuaJIT/archive/b82d612fe6d4d9901e63cb9fb9d7ddd201b03180.tar.gz";
+      sha256 = "sha256-89OsJwLo+sXn2zDYrICS5RgBE/dp1vWuCsiNH3nCrp4=";
+    };
+    date = "2026-11-28";
+  };
   lz4 = {
     pname = "lz4";
     version = "1.11.1";

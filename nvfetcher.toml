@@ -229,6 +229,11 @@ src.webpage = "https://www.lua.org/ftp/"
 src.regex = 'lua-([0-9]+\.[0-9]+\.[0-9]+)\.tar\.gz'
 fetch.url = "https://www.lua.org/ftp/lua-$ver.tar.gz"
 
+[luajit]
+src.git = "https://github.com/LuaJIT/LuaJIT.git"
+src.branch = "v2.1"
+fetch.url = "https://github.com/LuaJIT/LuaJIT/archive/$ver.tar.gz"
+
 [lz4]
 src.github = "lz4/lz4"
 src.prefix = "v"
