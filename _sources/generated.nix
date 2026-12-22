@@ -14,6 +14,14 @@
       sha256 = "sha256-n9ZyschCX6wvpn+gR3uZCYcmi5D/NtXwFtrle+DWtS4=";
     };
   };
+  automake = {
+    pname = "automake";
+    version = "1.20";
+    src = fetchurl {
+      url = "https://mirrors.kernel.org/gnu/automake/automake-1.20.tar.xz";
+      sha256 = "sha256-9vNNrUy+OVcVdisHEPfFEeOb1c93fmuVgYzL7PdxQkg=";
+    };
+  };
   bash = {
     pname = "bash";
     version = "5.3";
