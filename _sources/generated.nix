@@ -487,6 +487,14 @@
       sha256 = "sha256-SjihqzrbEZklftwqfEor1xRmXrYFsENohDsG2tos/Ps=";
     };
   };
+  swig = {
+    pname = "swig";
+    version = "4.5.1";
+    src = fetchurl {
+      url = "https://downloads.sourceforge.net/project/swig/swig/swig-4.5.1/swig-4.5.1.tar.gz";
+      sha256 = "sha256-f+xQsn3t2rVFWpYzeAtjQe3fuWIVp2Gek6dusnF49lM=";
+    };
+  };
   system-cmds = {
     pname = "system-cmds";
     version = "433.8";

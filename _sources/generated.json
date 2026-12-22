@@ -899,6 +899,21 @@
         },
         "version": "1.9.17p2"
     },
+    "swig": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "swig",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-f+xQsn3t2rVFWpYzeAtjQe3fuWIVp2Gek6dusnF49lM=",
+            "type": "url",
+            "url": "https://downloads.sourceforge.net/project/swig/swig/swig-4.5.1/swig-4.5.1.tar.gz"
+        },
+        "version": "4.5.1"
+    },
     "system-cmds": {
         "cargoLock": null,
         "date": null,

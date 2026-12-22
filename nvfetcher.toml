@@ -299,6 +299,12 @@ src.webpage = "https://www.sudo.ws/dist/"
 src.regex = 'sudo-([0-9]+\.[0-9]+\.[0-9]+p[0-9]+)\.tar\.gz'
 fetch.url = "https://www.sudo.ws/dist/sudo-$ver.tar.gz"
 
+[swig]
+src.webpage = "https://sourceforge.net/projects/swig/files/swig/"
+src.regex = '/projects/swig/files/swig/swig-([0-9]+\.[0-9]+\.[0-9]+)/'
+fetch.url = "https://downloads.sourceforge.net/project/swig/swig/swig-$ver/swig-$ver.tar.gz"
+
+# Pinned to OS X 10.6/iOS 6 era matching iOS 6 APIs.
 [system-cmds]
 src.manual = "433.8"
 fetch.url = "https://github.com/apple-oss-distributions/system_cmds/archive/refs/tags/system_cmds-$ver.tar.gz"
