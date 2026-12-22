@@ -318,6 +318,14 @@
       sha256 = "sha256-i9JLTyOjBl1uWybpirqc54PqT9eBBpwbNdFJaU6Qyj4=";
     };
   };
+  oksh = {
+    pname = "oksh";
+    version = "7.9";
+    src = fetchurl {
+      url = "https://github.com/ibara/oksh/releases/download/oksh-7.9/oksh-7.9.tar.gz";
+      sha256 = "sha256-UbLZJRWVDJWdvyT2/DMzbbjAUmwqUP7kylmKGKYRSkk=";
+    };
+  };
   openpam = {
     pname = "openpam";
     version = "20250531";

@@ -584,6 +584,21 @@
         },
         "version": "1.8"
     },
+    "oksh": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "oksh",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-UbLZJRWVDJWdvyT2/DMzbbjAUmwqUP7kylmKGKYRSkk=",
+            "type": "url",
+            "url": "https://github.com/ibara/oksh/releases/download/oksh-7.9/oksh-7.9.tar.gz"
+        },
+        "version": "7.9"
+    },
     "openpam": {
         "cargoLock": null,
         "date": null,
