@@ -689,6 +689,21 @@
         },
         "version": "4.0"
     },
+    "nghttp2": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "nghttp2",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-GcDZBlGPW92D0VpoI4DF/q2lGvcZuoAGDQ2Ldw7n724=",
+            "type": "url",
+            "url": "https://github.com/nghttp2/nghttp2/releases/download/v1.72.0/nghttp2-1.72.0.tar.xz"
+        },
+        "version": "1.72.0"
+    },
     "ninja": {
         "cargoLock": null,
         "date": null,

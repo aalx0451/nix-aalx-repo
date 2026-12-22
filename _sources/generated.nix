@@ -374,6 +374,14 @@
       sha256 = "sha256-Ot28ANoBhGsjL7O8RTU46lRo2kMDPyG7NFyx6Qc/UJQ=";
     };
   };
+  nghttp2 = {
+    pname = "nghttp2";
+    version = "1.72.0";
+    src = fetchurl {
+      url = "https://github.com/nghttp2/nghttp2/releases/download/v1.72.0/nghttp2-1.72.0.tar.xz";
+      sha256 = "sha256-GcDZBlGPW92D0VpoI4DF/q2lGvcZuoAGDQ2Ldw7n724=";
+    };
+  };
   ninja = {
     pname = "ninja";
     version = "1.13.2";
