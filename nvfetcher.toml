@@ -254,6 +254,11 @@ src.webpage = "https://mirrors.kernel.org/gnu/ncurses/"
 src.regex = 'ncurses-([0-9]+\.[0-9]+)\.tar\.gz'
 fetch.url = "https://mirrors.kernel.org/gnu/ncurses/ncurses-$ver.tar.gz"
 
+[neon]
+src.webpage = "https://notroj.github.io/neon/"
+src.regex = 'neon-([0-9]+\.[0-9]+\.[0-9]+)\.tar\.gz'
+fetch.url = "https://notroj.github.io/neon/neon-$ver.tar.gz"
+
 [nettle]
 src.webpage = "https://mirrors.kernel.org/gnu/nettle/"
 src.regex = 'nettle-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.gz'

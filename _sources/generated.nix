@@ -414,6 +414,14 @@
       sha256 = "sha256-NVtMu+2ICwOBoExGYXt2VuNiWF1S6c+Epn4gCbdJ/xE=";
     };
   };
+  neon = {
+    pname = "neon";
+    version = "0.37.1";
+    src = fetchurl {
+      url = "https://notroj.github.io/neon/neon-0.37.1.tar.gz";
+      sha256 = "sha256-qZtyYlJaRU0QZc923RckD9gI38TvFWNpkP+DpdDZ50A=";
+    };
+  };
   nettle = {
     pname = "nettle";
     version = "4.0";

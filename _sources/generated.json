@@ -764,6 +764,21 @@
         },
         "version": "6.6"
     },
+    "neon": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "neon",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-qZtyYlJaRU0QZc923RckD9gI38TvFWNpkP+DpdDZ50A=",
+            "type": "url",
+            "url": "https://notroj.github.io/neon/neon-0.37.1.tar.gz"
+        },
+        "version": "0.37.1"
+    },
     "nettle": {
         "cargoLock": null,
         "date": null,
