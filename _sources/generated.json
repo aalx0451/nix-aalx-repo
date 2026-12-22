@@ -929,6 +929,21 @@
         },
         "version": "1.35"
     },
+    "texinfo": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "texinfo",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-UfdOsPUc+phzuFJk391dRuiVfslbiPD7di9j2eFkxy4=",
+            "type": "url",
+            "url": "https://mirrors.kernel.org/gnu/texinfo/texinfo-7.3.tar.xz"
+        },
+        "version": "7.3"
+    },
     "tree": {
         "cargoLock": null,
         "date": null,

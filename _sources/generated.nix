@@ -503,6 +503,14 @@
       sha256 = "sha256-TWL/NzQux67XSFNTI5MMfPlKz3HDWRiCsmp+pQ8+3BY=";
     };
   };
+  texinfo = {
+    pname = "texinfo";
+    version = "7.3";
+    src = fetchurl {
+      url = "https://mirrors.kernel.org/gnu/texinfo/texinfo-7.3.tar.xz";
+      sha256 = "sha256-UfdOsPUc+phzuFJk391dRuiVfslbiPD7di9j2eFkxy4=";
+    };
+  };
   tree = {
     pname = "tree";
     version = "2.3.2";
