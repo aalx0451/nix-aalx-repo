@@ -374,6 +374,14 @@
       sha256 = "sha256-Ot28ANoBhGsjL7O8RTU46lRo2kMDPyG7NFyx6Qc/UJQ=";
     };
   };
+  ninja = {
+    pname = "ninja";
+    version = "1.13.2";
+    src = fetchurl {
+      url = "https://github.com/ninja-build/ninja/archive/refs/tags/v1.13.2.tar.gz";
+      sha256 = "sha256-l01rL07u+iViXTTaPLNr3Ovn+85A9MFqwINf0cDLrhc=";
+    };
+  };
   npth = {
     pname = "npth";
     version = "1.8";

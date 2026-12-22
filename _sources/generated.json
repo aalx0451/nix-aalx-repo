@@ -689,6 +689,21 @@
         },
         "version": "4.0"
     },
+    "ninja": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "ninja",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-l01rL07u+iViXTTaPLNr3Ovn+85A9MFqwINf0cDLrhc=",
+            "type": "url",
+            "url": "https://github.com/ninja-build/ninja/archive/refs/tags/v1.13.2.tar.gz"
+        },
+        "version": "1.13.2"
+    },
     "npth": {
         "cargoLock": null,
         "date": null,
