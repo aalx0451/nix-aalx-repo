@@ -119,6 +119,21 @@
         },
         "version": "9.12"
     },
+    "curl": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "curl",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-/CGGgXo5ZsyZVn2l1yhLzV7QU41lSmNPZm6+7uvksXQ=",
+            "type": "url",
+            "url": "https://curl.se/download/curl-8.24.0.tar.xz"
+        },
+        "version": "8.24.0"
+    },
     "dash": {
         "cargoLock": null,
         "date": null,

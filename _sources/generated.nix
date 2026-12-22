@@ -70,6 +70,14 @@
       sha256 = "sha256-pIAZhVlzPps9qZnpBUOsb4iKLKpUTY1mTFofF+Uo4hA=";
     };
   };
+  curl = {
+    pname = "curl";
+    version = "8.24.0";
+    src = fetchurl {
+      url = "https://curl.se/download/curl-8.24.0.tar.xz";
+      sha256 = "sha256-/CGGgXo5ZsyZVn2l1yhLzV7QU41lSmNPZm6+7uvksXQ=";
+    };
+  };
   dash = {
     pname = "dash";
     version = "0.5.13.6";
