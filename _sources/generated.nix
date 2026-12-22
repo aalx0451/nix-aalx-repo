@@ -423,6 +423,14 @@
       sha256 = "sha256-L39qaYaZbSHLhlhTX/+V8ccQfdziK1Mk9LQYkOKQRwY=";
     };
   };
+  pkg-config = {
+    pname = "pkg-config";
+    version = "0.29.2";
+    src = fetchurl {
+      url = "https://pkgconfig.freedesktop.org/releases/pkg-config-0.29.2.tar.gz";
+      sha256 = "sha256-b8acAWiMlFilfrmhZkyaujcszaQgoCv0Qp/mEOfn1ZE=";
+    };
+  };
   readline = {
     pname = "readline";
     version = "8.3";
