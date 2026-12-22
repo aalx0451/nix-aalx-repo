@@ -30,6 +30,14 @@
       sha256 = "sha256-DVzYaWX4aaJs9k9Lcb57lvkKO6iz104n6OnZ1VUPMbo=";
     };
   };
+  bison = {
+    pname = "bison";
+    version = "3.8.2";
+    src = fetchurl {
+      url = "https://mirrors.kernel.org/gnu/bison/bison-3.8.2.tar.xz";
+      sha256 = "sha256-m7oCFMz38QecXVkhAEUie89hlRmEDr+oDNOEnP9aW/I=";
+    };
+  };
   bzip2 = {
     pname = "bzip2";
     version = "1.0.8";
