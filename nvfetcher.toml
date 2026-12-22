@@ -273,6 +273,12 @@ src.github = "madler/zlib"
 src.prefix = "v"
 fetch.url = "https://github.com/madler/zlib/releases/download/v$ver/zlib-$ver.tar.gz"
 
+[zsh]
+src.webpage = "https://sourceforge.net/projects/zsh/files/zsh/"
+src.regex = '/projects/zsh/files/zsh/([0-9]+\.[0-9]+(?:\.[0-9]+)?)/'
+fetch.url = "https://sourceforge.net/projects/zsh/files/zsh/$ver/zsh-$ver.tar.xz/download"
+url.name = "zsh-$ver.tar.xz"
+
 [zstd]
 src.github = "facebook/zstd"
 src.prefix = "v"

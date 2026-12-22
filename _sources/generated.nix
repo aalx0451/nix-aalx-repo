@@ -447,6 +447,15 @@
       sha256 = "sha256-At0Vl4NnenScBK290CtVuKK8x+BU9Rt2tUkZmpFq1YQ=";
     };
   };
+  zsh = {
+    pname = "zsh";
+    version = "5.9.3";
+    src = fetchurl {
+      url = "https://sourceforge.net/projects/zsh/files/zsh/5.9.3/zsh-5.9.3.tar.xz/download";
+      name = "zsh-5.9.3.tar.xz";
+      sha256 = "sha256-RgoHWRCXqrGW2ovvrWlB6Ulb2EEtFHDi/D+sa3TUDCY=";
+    };
+  };
   zstd = {
     pname = "zstd";
     version = "1.6.0";

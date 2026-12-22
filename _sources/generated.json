@@ -824,6 +824,21 @@
         },
         "version": "1.4"
     },
+    "zsh": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "zsh",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": "zsh-5.9.3.tar.xz",
+            "sha256": "sha256-RgoHWRCXqrGW2ovvrWlB6Ulb2EEtFHDi/D+sa3TUDCY=",
+            "type": "url",
+            "url": "https://sourceforge.net/projects/zsh/files/zsh/5.9.3/zsh-5.9.3.tar.xz/download"
+        },
+        "version": "5.9.3"
+    },
     "zstd": {
         "cargoLock": null,
         "date": null,
