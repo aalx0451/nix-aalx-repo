@@ -118,6 +118,14 @@
       sha256 = "sha256-v9GcsGzHHzNS1WfpAoTYzawCrIl3S76t8LUzsMEUMv0=";
     };
   };
+  flex = {
+    pname = "flex";
+    version = "2.7.24";
+    src = fetchurl {
+      url = "https://github.com/westes/flex/releases/download/v2.7.24/flex-2.7.24.tar.gz";
+      sha256 = "sha256-1oDr/qXZVWk8wKYQdpYsrFR0A9ecBBIIZ3xKmP/udJs=";
+    };
+  };
   gawk = {
     pname = "gawk";
     version = "5.4.2";

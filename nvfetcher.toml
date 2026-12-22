@@ -70,6 +70,11 @@ src.webpage = "https://mirrors.kernel.org/gnu/findutils/"
 src.regex = 'findutils-([0-9]+\.[0-9]+\.[0-9]+)\.tar\.xz'
 fetch.url = "https://mirrors.kernel.org/gnu/findutils/findutils-$ver.tar.xz"
 
+[flex]
+src.github = "westes/flex"
+src.prefix = "v"
+fetch.url = "https://github.com/westes/flex/releases/download/v$ver/flex-$ver.tar.gz"
+
 [gawk]
 src.webpage = "https://mirrors.kernel.org/gnu/gawk/"
 src.regex = 'gawk-([0-9]+\.[0-9]+\.[0-9]+)\.tar\.xz'
