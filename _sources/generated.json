@@ -509,6 +509,21 @@
         },
         "version": "4.4.1"
     },
+    "libssh2": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "libssh2",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-2ex2y+NNuY7sNTn+LImdJrDIN8s+tGalaw8QnKv2WPc=",
+            "type": "url",
+            "url": "https://libssh2.org/download/libssh2-1.11.1.tar.gz"
+        },
+        "version": "1.11.1"
+    },
     "libtasn1": {
         "cargoLock": null,
         "date": null,

@@ -169,6 +169,11 @@ src.webpage = "https://ftp.openbsd.org/pub/OpenBSD/LibreSSL/"
 src.regex = 'libressl-([0-9]+\.[0-9]+\.[0-9]+)\.tar\.gz'
 fetch.url = "https://ftp.openbsd.org/pub/OpenBSD/LibreSSL/libressl-$ver.tar.gz"
 
+[libssh2]
+src.webpage = "https://libssh2.org/download/"
+src.regex = 'libssh2-([0-9]+\.[0-9]+\.[0-9]+)\.tar\.gz'
+fetch.url = "https://libssh2.org/download/libssh2-$ver.tar.gz"
+
 [libtasn1]
 src.webpage = "https://mirrors.kernel.org/gnu/libtasn1/"
 src.regex = 'libtasn1-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.gz'

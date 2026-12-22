@@ -278,6 +278,14 @@
       sha256 = "sha256-KQzfG1PAhiVdwwLxGLmGAqRE6a5tEem/3YybG2CqOiI=";
     };
   };
+  libssh2 = {
+    pname = "libssh2";
+    version = "1.11.1";
+    src = fetchurl {
+      url = "https://libssh2.org/download/libssh2-1.11.1.tar.gz";
+      sha256 = "sha256-2ex2y+NNuY7sNTn+LImdJrDIN8s+tGalaw8QnKv2WPc=";
+    };
+  };
   libtasn1 = {
     pname = "libtasn1";
     version = "4.21.0";
