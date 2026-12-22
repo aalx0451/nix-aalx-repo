@@ -1,4 +1,19 @@
 {
+    "adv-cmds": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "adv-cmds",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-MRxBZNHbv9dbel7AWVADkDWcQn9digCkUGWmcJHCvwA=",
+            "type": "url",
+            "url": "https://github.com/apple-oss-distributions/adv_cmds/archive/refs/tags/adv_cmds-153.tar.gz"
+        },
+        "version": "153"
+    },
     "apr": {
         "cargoLock": null,
         "date": null,

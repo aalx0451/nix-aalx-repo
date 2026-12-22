@@ -6,6 +6,14 @@
   dockerTools,
 }:
 {
+  adv-cmds = {
+    pname = "adv-cmds";
+    version = "153";
+    src = fetchurl {
+      url = "https://github.com/apple-oss-distributions/adv_cmds/archive/refs/tags/adv_cmds-153.tar.gz";
+      sha256 = "sha256-MRxBZNHbv9dbel7AWVADkDWcQn9digCkUGWmcJHCvwA=";
+    };
+  };
   apr = {
     pname = "apr";
     version = "1.7.6";
