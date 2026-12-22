@@ -551,6 +551,14 @@
       sha256 = "sha256-fmvRQeibbZUdqM4XV9Frgy+1LvaaclmiNmmYHyKknLs=";
     };
   };
+  wget = {
+    pname = "wget";
+    version = "1.25.0";
+    src = fetchurl {
+      url = "https://mirrors.kernel.org/gnu/wget/wget-1.25.0.tar.gz";
+      sha256 = "sha256-dm5IQj55NZ6jHkHbnlwolnWUen/PLv3O23JqydDaN4Q=";
+    };
+  };
   xxhash = {
     pname = "xxhash";
     version = "0.8.4";

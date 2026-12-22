@@ -1019,6 +1019,21 @@
         },
         "version": "2.3.2"
     },
+    "wget": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "wget",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-dm5IQj55NZ6jHkHbnlwolnWUen/PLv3O23JqydDaN4Q=",
+            "type": "url",
+            "url": "https://mirrors.kernel.org/gnu/wget/wget-1.25.0.tar.gz"
+        },
+        "version": "1.25.0"
+    },
     "xxhash": {
         "cargoLock": null,
         "date": null,
