@@ -166,6 +166,14 @@
       sha256 = "sha256-cRMqP7ceaCRbjyrE6elxN9PlwC9BVjbrUIrmB7wBrdc=";
     };
   };
+  git = {
+    pname = "git";
+    version = "2.98.0";
+    src = fetchurl {
+      url = "https://mirrors.kernel.org/pub/software/scm/git/git-2.98.0.tar.xz";
+      sha256 = "sha256-5H2KJ7CTp/HDu33QsRr5qfGHsUtiNJAz9F5+PHrRVyU=";
+    };
+  };
   glib = {
     pname = "glib";
     version = "2.82.5";

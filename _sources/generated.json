@@ -299,6 +299,21 @@
         },
         "version": "1.0"
     },
+    "git": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "git",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-5H2KJ7CTp/HDu33QsRr5qfGHsUtiNJAz9F5+PHrRVyU=",
+            "type": "url",
+            "url": "https://mirrors.kernel.org/pub/software/scm/git/git-2.98.0.tar.xz"
+        },
+        "version": "2.98.0"
+    },
     "glib": {
         "cargoLock": null,
         "date": null,

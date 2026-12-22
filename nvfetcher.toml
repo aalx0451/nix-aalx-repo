@@ -100,6 +100,11 @@ src.webpage = "https://mirrors.kernel.org/gnu/gettext/"
 src.regex = 'gettext-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.xz'
 fetch.url = "https://mirrors.kernel.org/gnu/gettext/gettext-$ver.tar.xz"
 
+[git]
+src.webpage = "https://mirrors.kernel.org/pub/software/scm/git/"
+src.regex = 'git-([0-9]+\.[0-9]+\.[0-9]+)\.tar\.xz'
+fetch.url = "https://mirrors.kernel.org/pub/software/scm/git/git-$ver.tar.xz"
+
 [glib]
 src.webpage = "https://download.gnome.org/sources/glib/2.82/"
 src.regex = 'glib-([0-9]+\.[0-9]+\.[0-9]+)\.tar\.xz'
