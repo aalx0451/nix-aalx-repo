@@ -959,6 +959,36 @@
         },
         "version": "10.50"
     },
+    "perl": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "perl",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-UFz0ORLpSASVw0THAmBFLjKqKnPFRqAms/EABTsjzpE=",
+            "type": "url",
+            "url": "https://www.cpan.org/src/5.0/perl-5.44.0.tar.xz"
+        },
+        "version": "5.44.0"
+    },
+    "perl-cross": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "perl-cross",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-gRMM1LjG2esqGVnzfUQ5GkatameU/EH+1UQfdOhePdA=",
+            "type": "url",
+            "url": "https://github.com/arsv/perl-cross/releases/download/1.6.5/perl-cross-1.6.5.tar.gz"
+        },
+        "version": "1.6.5"
+    },
     "pigz": {
         "cargoLock": null,
         "date": null,

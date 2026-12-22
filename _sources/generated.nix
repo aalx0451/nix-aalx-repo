@@ -520,6 +520,22 @@
       sha256 = "sha256-f6sYTRfY8k9S3rTrN4KvdIRUGRPLx1KVxdKSsc+eGh0=";
     };
   };
+  perl = {
+    pname = "perl";
+    version = "5.44.0";
+    src = fetchurl {
+      url = "https://www.cpan.org/src/5.0/perl-5.44.0.tar.xz";
+      sha256 = "sha256-UFz0ORLpSASVw0THAmBFLjKqKnPFRqAms/EABTsjzpE=";
+    };
+  };
+  perl-cross = {
+    pname = "perl-cross";
+    version = "1.6.5";
+    src = fetchurl {
+      url = "https://github.com/arsv/perl-cross/releases/download/1.6.5/perl-cross-1.6.5.tar.gz";
+      sha256 = "sha256-gRMM1LjG2esqGVnzfUQ5GkatameU/EH+1UQfdOhePdA=";
+    };
+  };
   pigz = {
     pname = "pigz";
     version = "2.8";

@@ -319,6 +319,15 @@ src.github = "PCRE2Project/pcre2"
 src.prefix = "pcre2-"
 fetch.url = "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-$ver/pcre2-$ver.tar.bz2"
 
+[perl]
+src.webpage = "https://www.cpan.org/src/5.0/"
+src.regex = 'perl-(5\.(?:[0-9]*[02468])\.[0-9]+)\.tar\.xz'
+fetch.url = "https://www.cpan.org/src/5.0/perl-$ver.tar.xz"
+
+[perl-cross]
+src.github = "arsv/perl-cross"
+fetch.url = "https://github.com/arsv/perl-cross/releases/download/$ver/perl-cross-$ver.tar.gz"
+
 [pigz]
 src.github = "madler/pigz"
 src.prefix = "v"
