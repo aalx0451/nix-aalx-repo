@@ -130,6 +130,11 @@ src.github = "json-c/json-c"
 src.prefix = "json-c-"
 fetch.url = "https://github.com/json-c/json-c/archive/refs/tags/json-c-$ver.tar.gz"
 
+[ldid]
+src.github = "ProcursusTeam/ldid"
+src.prefix = "v"
+fetch.url = "https://github.com/ProcursusTeam/ldid/archive/refs/tags/v$ver.tar.gz"
+
 [libassuan]
 src.webpage = "https://www.gnupg.org/ftp/gcrypt/libassuan/"
 src.regex = 'libassuan-([0-9]+\.[0-9]+\.[0-9]+)\.tar\.bz2'

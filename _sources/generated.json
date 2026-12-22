@@ -389,6 +389,21 @@
         },
         "version": "0.19-20260627"
     },
+    "ldid": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "ldid",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-2ANPTHbB0ELl5phMecXaWg+0wI6NL7ILNpH/o503cAA=",
+            "type": "url",
+            "url": "https://github.com/ProcursusTeam/ldid/archive/refs/tags/v2.1.5-procursus8.tar.gz"
+        },
+        "version": "2.1.5-procursus8"
+    },
     "libassuan": {
         "cargoLock": null,
         "date": null,

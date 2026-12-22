@@ -214,6 +214,14 @@
       sha256 = "sha256-8XptfSZc+EDf2PD0amBtmMa1sm3Hz+JyddFUaiEwhsg=";
     };
   };
+  ldid = {
+    pname = "ldid";
+    version = "2.1.5-procursus8";
+    src = fetchurl {
+      url = "https://github.com/ProcursusTeam/ldid/archive/refs/tags/v2.1.5-procursus8.tar.gz";
+      sha256 = "sha256-2ANPTHbB0ELl5phMecXaWg+0wI6NL7ILNpH/o503cAA=";
+    };
+  };
   libassuan = {
     pname = "libassuan";
     version = "3.0.2";
