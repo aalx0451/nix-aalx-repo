@@ -431,6 +431,14 @@
       sha256 = "sha256-wesvNpiwElgg2Y3b5WmqbUeNeWuLQlkLEa4A8+cgFZU=";
     };
   };
+  openssh = {
+    pname = "openssh";
+    version = "10.6p2";
+    src = fetchurl {
+      url = "https://cdn.openbsd.org/pub/OpenBSD/OpenSSH/portable/openssh-10.6p2.tar.gz";
+      sha256 = "sha256-muRIcgkM8vBrPPn/FH5/FvMJZxNAdj7S+ZJIOYrinVs=";
+    };
+  };
   pcre2 = {
     pname = "pcre2";
     version = "10.50";

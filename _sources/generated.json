@@ -794,6 +794,21 @@
         },
         "version": "20250531"
     },
+    "openssh": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "openssh",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-muRIcgkM8vBrPPn/FH5/FvMJZxNAdj7S+ZJIOYrinVs=",
+            "type": "url",
+            "url": "https://cdn.openbsd.org/pub/OpenBSD/OpenSSH/portable/openssh-10.6p2.tar.gz"
+        },
+        "version": "10.6p2"
+    },
     "pcre2": {
         "cargoLock": null,
         "date": null,
