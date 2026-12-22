@@ -494,6 +494,21 @@
         },
         "version": "4.21.0"
     },
+    "libtool": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "libtool",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-LvEGfBbJfbkw/XQMybw9O6mlg4BK5axCzD6HGeSeGR4=",
+            "type": "url",
+            "url": "https://mirrors.kernel.org/gnu/libtool/libtool-2.6.2.tar.xz"
+        },
+        "version": "2.6.2"
+    },
     "libunistring": {
         "cargoLock": null,
         "date": null,

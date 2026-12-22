@@ -270,6 +270,14 @@
       sha256 = "sha256-HYpESiI8xUZCQHdzRuEl3lHY5qvwuLrHQqyEYJFn3Ic=";
     };
   };
+  libtool = {
+    pname = "libtool";
+    version = "2.6.2";
+    src = fetchurl {
+      url = "https://mirrors.kernel.org/gnu/libtool/libtool-2.6.2.tar.xz";
+      sha256 = "sha256-LvEGfBbJfbkw/XQMybw9O6mlg4BK5axCzD6HGeSeGR4=";
+    };
+  };
   libunistring = {
     pname = "libunistring";
     version = "1.5";
