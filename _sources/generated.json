@@ -974,6 +974,21 @@
         },
         "version": "4.10"
     },
+    "serf": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "serf",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-voHvCLqiUW7Np2p3rffe97wyJ+61eLmjO0X3tB3AZOY=",
+            "type": "url",
+            "url": "https://archive.apache.org/dist/serf/serf-1.3.10.tar.bz2"
+        },
+        "version": "1.3.10"
+    },
     "shell-cmds": {
         "cargoLock": null,
         "date": null,

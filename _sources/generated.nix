@@ -527,6 +527,14 @@
       sha256 = "sha256-uOchgrLslqNXTimYxHt6qmTMIM4ADY6awxPMB87PKMc=";
     };
   };
+  serf = {
+    pname = "serf";
+    version = "1.3.10";
+    src = fetchurl {
+      url = "https://archive.apache.org/dist/serf/serf-1.3.10.tar.bz2";
+      sha256 = "sha256-voHvCLqiUW7Np2p3rffe97wyJ+61eLmjO0X3tB3AZOY=";
+    };
+  };
   shell-cmds = {
     pname = "shell-cmds";
     version = "118";
