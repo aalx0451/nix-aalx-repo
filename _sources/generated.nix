@@ -166,6 +166,14 @@
       sha256 = "sha256-o8K4AgG4nmhhb0rTC8Zq7kknw85Q4zkpyoGdXENTiJg=";
     };
   };
+  gnupg = {
+    pname = "gnupg";
+    version = "2.5.25";
+    src = fetchurl {
+      url = "https://www.gnupg.org/ftp/gcrypt/gnupg/gnupg-2.5.25.tar.bz2";
+      sha256 = "sha256-y5L53UgV0iBmgqDrk+neyITPm86tN0rmp8qR358lAJE=";
+    };
+  };
   gnutls = {
     pname = "gnutls";
     version = "3.8.14";

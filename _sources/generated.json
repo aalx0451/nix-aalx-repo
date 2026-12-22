@@ -299,6 +299,21 @@
         },
         "version": "6.3.0"
     },
+    "gnupg": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "gnupg",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-y5L53UgV0iBmgqDrk+neyITPm86tN0rmp8qR358lAJE=",
+            "type": "url",
+            "url": "https://www.gnupg.org/ftp/gcrypt/gnupg/gnupg-2.5.25.tar.bz2"
+        },
+        "version": "2.5.25"
+    },
     "gnutls": {
         "cargoLock": null,
         "date": null,
