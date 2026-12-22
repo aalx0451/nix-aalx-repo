@@ -560,6 +560,14 @@
       sha256 = "sha256-b8acAWiMlFilfrmhZkyaujcszaQgoCv0Qp/mEOfn1ZE=";
     };
   };
+  python = {
+    pname = "python";
+    version = "2.7.18";
+    src = fetchurl {
+      url = "https://www.python.org/ftp/python/2.7.18/Python-2.7.18.tar.xz";
+      sha256 = "sha256-tiwOeTdVHQzAK4/Vyw9UT5QFuvyaVNOAjtRZSBLt70M=";
+    };
+  };
   readline = {
     pname = "readline";
     version = "8.3";

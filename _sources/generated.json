@@ -1034,6 +1034,21 @@
         },
         "version": "0.29.2"
     },
+    "python": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "python",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-tiwOeTdVHQzAK4/Vyw9UT5QFuvyaVNOAjtRZSBLt70M=",
+            "type": "url",
+            "url": "https://www.python.org/ftp/python/2.7.18/Python-2.7.18.tar.xz"
+        },
+        "version": "2.7.18"
+    },
     "readline": {
         "cargoLock": null,
         "date": null,
