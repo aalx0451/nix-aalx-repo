@@ -1,4 +1,19 @@
 {
+    "apr": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "apr",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-SQMNktJXXac1eRtJbcMi885c/5SUd5uozCjH9Gxd6zI=",
+            "type": "url",
+            "url": "https://archive.apache.org/dist/apr/apr-1.7.6.tar.bz2"
+        },
+        "version": "1.7.6"
+    },
     "autoconf": {
         "cargoLock": null,
         "date": null,

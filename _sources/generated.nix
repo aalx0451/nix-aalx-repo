@@ -6,6 +6,14 @@
   dockerTools,
 }:
 {
+  apr = {
+    pname = "apr";
+    version = "1.7.6";
+    src = fetchurl {
+      url = "https://archive.apache.org/dist/apr/apr-1.7.6.tar.bz2";
+      sha256 = "sha256-SQMNktJXXac1eRtJbcMi885c/5SUd5uozCjH9Gxd6zI=";
+    };
+  };
   autoconf = {
     pname = "autoconf";
     version = "2.73";
