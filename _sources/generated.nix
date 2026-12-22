@@ -14,6 +14,14 @@
       sha256 = "sha256-SQMNktJXXac1eRtJbcMi885c/5SUd5uozCjH9Gxd6zI=";
     };
   };
+  apr-util = {
+    pname = "apr-util";
+    version = "1.6.6";
+    src = fetchurl {
+      url = "https://archive.apache.org/dist/apr/apr-util-1.6.6.tar.bz2";
+      sha256 = "sha256-qnfdJfA2cxtyRqu/vr5syBO0J5m2LIdLyCvU4fkPKRg=";
+    };
+  };
   autoconf = {
     pname = "autoconf";
     version = "2.73";
