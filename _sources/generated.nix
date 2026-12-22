@@ -286,6 +286,14 @@
       sha256 = "sha256-ZBzzCWFSXL47NAzIg0NsiFTp9QMvRZ9ETeR4K2IeZXI=";
     };
   };
+  m4 = {
+    pname = "m4";
+    version = "1.4.21";
+    src = fetchurl {
+      url = "https://mirrors.kernel.org/gnu/m4/m4-1.4.21.tar.xz";
+      sha256 = "sha256-8lxqtRVIpzp1VYdC+wMeBiXWSF/l+RVZSdZIaiQIq2Y=";
+    };
+  };
   mpc = {
     pname = "mpc";
     version = "1.3.1";

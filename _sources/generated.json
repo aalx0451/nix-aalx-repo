@@ -524,6 +524,21 @@
         },
         "version": "1.26"
     },
+    "m4": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "m4",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-8lxqtRVIpzp1VYdC+wMeBiXWSF/l+RVZSdZIaiQIq2Y=",
+            "type": "url",
+            "url": "https://mirrors.kernel.org/gnu/m4/m4-1.4.21.tar.xz"
+        },
+        "version": "1.4.21"
+    },
     "mpc": {
         "cargoLock": null,
         "date": null,
