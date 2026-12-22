@@ -568,6 +568,14 @@
       sha256 = "sha256-tiwOeTdVHQzAK4/Vyw9UT5QFuvyaVNOAjtRZSBLt70M=";
     };
   };
+  python3 = {
+    pname = "python3";
+    version = "3.15.3";
+    src = fetchurl {
+      url = "https://www.python.org/ftp/python/3.15.3/Python-3.15.3.tar.xz";
+      sha256 = "sha256-VmYvmqQQ4Ed5d7IdzaX4GITl4Ag8kV5yWdL0zN5Psag=";
+    };
+  };
   readline = {
     pname = "readline";
     version = "8.3";

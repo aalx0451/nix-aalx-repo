@@ -347,6 +347,11 @@ src.webpage = "https://www.python.org/ftp/python/"
 src.regex = 'href="(2\.7\.[0-9]+)/"'
 fetch.url = "https://www.python.org/ftp/python/$ver/Python-$ver.tar.xz"
 
+[python3]
+src.webpage = "https://www.python.org/downloads/source/"
+src.regex = 'Python-(3\.[0-9]+\.[0-9]+)\.tar\.xz'
+fetch.url = "https://www.python.org/ftp/python/$ver/Python-$ver.tar.xz"
+
 [readline]
 src.webpage = "https://mirrors.kernel.org/gnu/readline/"
 src.regex = 'readline-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.gz'
