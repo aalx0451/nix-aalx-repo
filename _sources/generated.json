@@ -734,6 +734,21 @@
         },
         "version": "2026/sqlite-autoconf-3550000"
     },
+    "sudo": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "sudo",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-SjihqzrbEZklftwqfEor1xRmXrYFsENohDsG2tos/Ps=",
+            "type": "url",
+            "url": "https://www.sudo.ws/dist/sudo-1.9.17p2.tar.gz"
+        },
+        "version": "1.9.17p2"
+    },
     "system-cmds": {
         "cargoLock": null,
         "date": null,

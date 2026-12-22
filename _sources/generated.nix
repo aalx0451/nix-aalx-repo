@@ -399,6 +399,14 @@
       sha256 = "sha256-HZxFaSFcmfjo4cSoqkBaiRBd5FuxzgEKa/up36dASeg=";
     };
   };
+  sudo = {
+    pname = "sudo";
+    version = "1.9.17p2";
+    src = fetchurl {
+      url = "https://www.sudo.ws/dist/sudo-1.9.17p2.tar.gz";
+      sha256 = "sha256-SjihqzrbEZklftwqfEor1xRmXrYFsENohDsG2tos/Ps=";
+    };
+  };
   system-cmds = {
     pname = "system-cmds";
     version = "433.8";

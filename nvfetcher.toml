@@ -244,6 +244,11 @@ src.webpage = "https://www.sqlite.org/download.html"
 src.regex = '([0-9]{4}/sqlite-autoconf-[0-9]+)\.tar\.gz'
 fetch.url = "https://www.sqlite.org/$ver.tar.gz"
 
+[sudo]
+src.webpage = "https://www.sudo.ws/dist/"
+src.regex = 'sudo-([0-9]+\.[0-9]+\.[0-9]+p[0-9]+)\.tar\.gz'
+fetch.url = "https://www.sudo.ws/dist/sudo-$ver.tar.gz"
+
 [system-cmds]
 src.manual = "433.8"
 fetch.url = "https://github.com/apple-oss-distributions/system_cmds/archive/refs/tags/system_cmds-$ver.tar.gz"
