@@ -614,6 +614,21 @@
         },
         "version": "1.4.21"
     },
+    "make": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "make",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-3Rb7HWe/q3mnL16DkHNcSePo5wtJRaFasfgd23hlj7M=",
+            "type": "url",
+            "url": "https://mirrors.kernel.org/gnu/make/make-4.4.1.tar.gz"
+        },
+        "version": "4.4.1"
+    },
     "mpc": {
         "cargoLock": null,
         "date": null,

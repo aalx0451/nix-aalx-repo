@@ -334,6 +334,14 @@
       sha256 = "sha256-8lxqtRVIpzp1VYdC+wMeBiXWSF/l+RVZSdZIaiQIq2Y=";
     };
   };
+  make = {
+    pname = "make";
+    version = "4.4.1";
+    src = fetchurl {
+      url = "https://mirrors.kernel.org/gnu/make/make-4.4.1.tar.gz";
+      sha256 = "sha256-3Rb7HWe/q3mnL16DkHNcSePo5wtJRaFasfgd23hlj7M=";
+    };
+  };
   mpc = {
     pname = "mpc";
     version = "1.3.1";

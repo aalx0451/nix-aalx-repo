@@ -204,6 +204,11 @@ src.webpage = "https://mirrors.kernel.org/gnu/m4/"
 src.regex = 'm4-([0-9]+\.[0-9]+\.[0-9]+)\.tar\.xz'
 fetch.url = "https://mirrors.kernel.org/gnu/m4/m4-$ver.tar.xz"
 
+[make]
+src.webpage = "https://mirrors.kernel.org/gnu/make/"
+src.regex = 'make-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.gz'
+fetch.url = "https://mirrors.kernel.org/gnu/make/make-$ver.tar.gz"
+
 [mpc]
 src.webpage = "https://mirrors.kernel.org/gnu/mpc/"
 src.regex = 'mpc-([0-9]+\.[0-9]+\.[0-9]+)\.tar\.gz'
