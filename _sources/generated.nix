@@ -367,6 +367,14 @@
       sha256 = "sha256-/lODIERngozUle6NHTwDen66E4nCK8agQfYnl2+QYcw=";
     };
   };
+  screen = {
+    pname = "screen";
+    version = "5.0.4";
+    src = fetchurl {
+      url = "https://mirrors.kernel.org/gnu/screen/screen-5.0.4.tar.gz";
+      sha256 = "sha256-ir1GXyDn9eDrUGVXv9uPnepBFmejRAOq0gtjkccYqiE=";
+    };
+  };
   sed = {
     pname = "sed";
     version = "4.10";

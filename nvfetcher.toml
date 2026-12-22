@@ -224,6 +224,11 @@ src.webpage = "https://mirrors.kernel.org/gnu/readline/"
 src.regex = 'readline-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.gz'
 fetch.url = "https://mirrors.kernel.org/gnu/readline/readline-$ver.tar.gz"
 
+[screen]
+src.webpage = "https://mirrors.kernel.org/gnu/screen/"
+src.regex = 'screen-([0-9]+\.[0-9]+\.[0-9]+)\.tar\.gz'
+fetch.url = "https://mirrors.kernel.org/gnu/screen/screen-$ver.tar.gz"
+
 [sed]
 src.webpage = "https://mirrors.kernel.org/gnu/sed/"
 src.regex = 'sed-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.xz'

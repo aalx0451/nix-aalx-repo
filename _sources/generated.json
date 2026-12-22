@@ -674,6 +674,21 @@
         },
         "version": "8.3"
     },
+    "screen": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "screen",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-ir1GXyDn9eDrUGVXv9uPnepBFmejRAOq0gtjkccYqiE=",
+            "type": "url",
+            "url": "https://mirrors.kernel.org/gnu/screen/screen-5.0.4.tar.gz"
+        },
+        "version": "5.0.4"
+    },
     "sed": {
         "cargoLock": null,
         "date": null,
