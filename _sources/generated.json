@@ -134,6 +134,21 @@
         },
         "version": "2026-12-03"
     },
+    "chicken": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "chicken",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-xq7ppTdBAroxjgz65i3tXhglNGV3E3lS1/sVswlNSdg=",
+            "type": "url",
+            "url": "https://code.call-cc.org/releases/6.1.0/chicken-6.1.0.tar.gz"
+        },
+        "version": "6.1.0"
+    },
     "coreutils": {
         "cargoLock": null,
         "date": null,

@@ -78,6 +78,14 @@
       sha256 = "sha256-41alIZ8jTaZLhYmUfjpvHtn8CQY1jI01TYBL88D/LxI=";
     };
   };
+  chicken = {
+    pname = "chicken";
+    version = "6.1.0";
+    src = fetchurl {
+      url = "https://code.call-cc.org/releases/6.1.0/chicken-6.1.0.tar.gz";
+      sha256 = "sha256-xq7ppTdBAroxjgz65i3tXhglNGV3E3lS1/sVswlNSdg=";
+    };
+  };
   coreutils = {
     pname = "coreutils";
     version = "9.12";
