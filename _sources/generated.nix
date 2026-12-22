@@ -366,6 +366,14 @@
       sha256 = "sha256-XB2vczsE6YWa/cO9h8xIEYDuD4i1wJRrFv3skxl1+3k=";
     };
   };
+  lua = {
+    pname = "lua";
+    version = "5.5.1";
+    src = fetchurl {
+      url = "https://www.lua.org/ftp/lua-5.5.1.tar.gz";
+      sha256 = "sha256-HEtAaNZwYfKiIxrStUIud6zqFIfqmJD2Mgr2FPQ3Pc4=";
+    };
+  };
   lz4 = {
     pname = "lz4";
     version = "1.11.1";
