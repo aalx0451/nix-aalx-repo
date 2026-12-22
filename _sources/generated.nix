@@ -38,6 +38,14 @@
       sha256 = "sha256-pIAZhVlzPps9qZnpBUOsb4iKLKpUTY1mTFofF+Uo4hA=";
     };
   };
+  dash = {
+    pname = "dash";
+    version = "0.5.13.6";
+    src = fetchurl {
+      url = "http://gondor.apana.org.au/~herbert/dash/files/dash-0.5.13.6.tar.gz";
+      sha256 = "sha256-JqrEdvR2zvORxgDLBkQX2CpUZdj8fE/VYVjCduhlOME=";
+    };
+  };
   debianutils = {
     pname = "debianutils";
     version = "5.25";

@@ -20,6 +20,11 @@ src.webpage = "https://mirrors.kernel.org/gnu/coreutils/"
 src.regex = 'coreutils-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.xz'
 fetch.url = "https://mirrors.kernel.org/gnu/coreutils/coreutils-$ver.tar.xz"
 
+[dash]
+src.webpage = "http://gondor.apana.org.au/~herbert/dash/files/"
+src.regex = 'dash-([0-9]+\.[0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.gz'
+fetch.url = "http://gondor.apana.org.au/~herbert/dash/files/dash-$ver.tar.gz"
+
 [debianutils]
 src.webpage = "https://deb.debian.org/debian/pool/main/d/debianutils/"
 src.regex = 'debianutils_([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.xz'

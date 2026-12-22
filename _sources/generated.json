@@ -59,6 +59,21 @@
         },
         "version": "9.12"
     },
+    "dash": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "dash",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-JqrEdvR2zvORxgDLBkQX2CpUZdj8fE/VYVjCduhlOME=",
+            "type": "url",
+            "url": "http://gondor.apana.org.au/~herbert/dash/files/dash-0.5.13.6.tar.gz"
+        },
+        "version": "0.5.13.6"
+    },
     "debianutils": {
         "cargoLock": null,
         "date": null,
