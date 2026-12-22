@@ -6,6 +6,14 @@
   dockerTools,
 }:
 {
+  autoconf = {
+    pname = "autoconf";
+    version = "2.73";
+    src = fetchurl {
+      url = "https://mirrors.kernel.org/gnu/autoconf/autoconf-2.73.tar.xz";
+      sha256 = "sha256-n9ZyschCX6wvpn+gR3uZCYcmi5D/NtXwFtrle+DWtS4=";
+    };
+  };
   bash = {
     pname = "bash";
     version = "5.3";

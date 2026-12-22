@@ -1,4 +1,19 @@
 {
+    "autoconf": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "autoconf",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-n9ZyschCX6wvpn+gR3uZCYcmi5D/NtXwFtrle+DWtS4=",
+            "type": "url",
+            "url": "https://mirrors.kernel.org/gnu/autoconf/autoconf-2.73.tar.xz"
+        },
+        "version": "2.73"
+    },
     "bash": {
         "cargoLock": null,
         "date": null,

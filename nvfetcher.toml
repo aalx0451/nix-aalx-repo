@@ -1,5 +1,10 @@
 # Source definitions for nvfetcher.
 
+[autoconf]
+src.webpage = "https://mirrors.kernel.org/gnu/autoconf/"
+src.regex = 'autoconf-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.xz'
+fetch.url = "https://mirrors.kernel.org/gnu/autoconf/autoconf-$ver.tar.xz"
+
 [bash]
 src.webpage = "https://mirrors.kernel.org/gnu/bash/"
 src.regex = 'bash-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.gz'
