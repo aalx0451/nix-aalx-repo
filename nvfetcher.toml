@@ -1,5 +1,10 @@
 # Source definitions for nvfetcher.
 
+[bash]
+src.webpage = "https://mirrors.kernel.org/gnu/bash/"
+src.regex = 'bash-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.gz'
+fetch.url = "https://mirrors.kernel.org/gnu/bash/bash-$ver.tar.gz"
+
 [bzip2]
 src.webpage = "https://sourceware.org/pub/bzip2/"
 src.regex = 'bzip2-([0-9]+\.[0-9]+\.[0-9]+)\.tar\.gz'

@@ -6,6 +6,14 @@
   dockerTools,
 }:
 {
+  bash = {
+    pname = "bash";
+    version = "5.3";
+    src = fetchurl {
+      url = "https://mirrors.kernel.org/gnu/bash/bash-5.3.tar.gz";
+      sha256 = "sha256-DVzYaWX4aaJs9k9Lcb57lvkKO6iz104n6OnZ1VUPMbo=";
+    };
+  };
   bzip2 = {
     pname = "bzip2";
     version = "1.0.8";
