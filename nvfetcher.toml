@@ -79,6 +79,11 @@ src.webpage = "https://mirrors.kernel.org/gnu/diffutils/"
 src.regex = 'diffutils-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.xz'
 fetch.url = "https://mirrors.kernel.org/gnu/diffutils/diffutils-$ver.tar.xz"
 
+[dpkg]
+src.webpage = "https://deb.debian.org/debian/pool/main/d/dpkg/"
+src.regex = 'dpkg_([0-9]+\.[0-9]+\.[0-9]+)\.tar\.xz'
+fetch.url = "https://deb.debian.org/debian/pool/main/d/dpkg/dpkg_$ver.tar.xz"
+
 [expat]
 src.webpage = "https://sourceforge.net/projects/expat/files/expat/"
 src.regex = '/projects/expat/files/expat/([0-9]+\.[0-9]+\.[0-9]+)/'

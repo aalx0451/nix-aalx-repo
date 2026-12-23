@@ -134,6 +134,14 @@
       sha256 = "sha256-fIt/n8hgkUH96pzs6FJJ0whiQ5H/Yd7a9Sj8szdyff0=";
     };
   };
+  dpkg = {
+    pname = "dpkg";
+    version = "1.23.12";
+    src = fetchurl {
+      url = "https://deb.debian.org/debian/pool/main/d/dpkg/dpkg_1.23.12.tar.xz";
+      sha256 = "sha256-gp56RU9hIyszNywVZLgDqxbPyY4IvS7B4rlL2x+5dQI=";
+    };
+  };
   expat = {
     pname = "expat";
     version = "2.11.0";

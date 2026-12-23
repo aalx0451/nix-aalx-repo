@@ -239,6 +239,21 @@
         },
         "version": "3.12"
     },
+    "dpkg": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "dpkg",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-gp56RU9hIyszNywVZLgDqxbPyY4IvS7B4rlL2x+5dQI=",
+            "type": "url",
+            "url": "https://deb.debian.org/debian/pool/main/d/dpkg/dpkg_1.23.12.tar.xz"
+        },
+        "version": "1.23.12"
+    },
     "expat": {
         "cargoLock": null,
         "date": null,
