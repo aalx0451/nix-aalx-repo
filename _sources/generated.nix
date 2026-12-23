@@ -431,6 +431,14 @@
       sha256 = "sha256-3Rb7HWe/q3mnL16DkHNcSePo5wtJRaFasfgd23hlj7M=";
     };
   };
+  mc = {
+    pname = "mc";
+    version = "4.8.33";
+    src = fetchurl {
+      url = "https://ftp.osuosl.org/pub/midnightcommander/mc-4.8.33.tar.xz";
+      sha256 = "sha256-yuFJ1C+ETlGF2MgdfbOROo+iFMZfhSIAqdiWtGivFkw=";
+    };
+  };
   mpc = {
     pname = "mpc";
     version = "1.3.1";

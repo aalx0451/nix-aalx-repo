@@ -794,6 +794,21 @@
         },
         "version": "4.4.1"
     },
+    "mc": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "mc",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-yuFJ1C+ETlGF2MgdfbOROo+iFMZfhSIAqdiWtGivFkw=",
+            "type": "url",
+            "url": "https://ftp.osuosl.org/pub/midnightcommander/mc-4.8.33.tar.xz"
+        },
+        "version": "4.8.33"
+    },
     "mpc": {
         "cargoLock": null,
         "date": null,
