@@ -376,6 +376,10 @@ src.webpage = "https://mirrors.kernel.org/gnu/plotutils/"
 src.regex = 'plotutils-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.gz'
 fetch.url = "https://mirrors.kernel.org/gnu/plotutils/plotutils-$ver.tar.gz"
 
+[power-management]
+src.manual = "321.24.1"
+fetch.url = "https://github.com/apple-oss-distributions/PowerManagement/archive/refs/tags/PowerManagement-$ver.tar.gz"
+
 # EOL Python 2 branch.
 [python]
 src.webpage = "https://www.python.org/ftp/python/"

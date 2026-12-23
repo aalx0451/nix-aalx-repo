@@ -616,6 +616,14 @@
       sha256 = "sha256-T0Iigg+XygjH6nB+TFPlo1Vq9Njxq1Hg2m/xYn/0M6s=";
     };
   };
+  power-management = {
+    pname = "power-management";
+    version = "321.24.1";
+    src = fetchurl {
+      url = "https://github.com/apple-oss-distributions/PowerManagement/archive/refs/tags/PowerManagement-321.24.1.tar.gz";
+      sha256 = "sha256-Oh+nMusRDeJuXbtkQIftq8kHCfaqANvdjjJf5duVMWo=";
+    };
+  };
   python = {
     pname = "python";
     version = "2.7.18";
