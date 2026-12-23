@@ -1079,6 +1079,21 @@
         },
         "version": "0.29.2"
     },
+    "plotutils": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "plotutils",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-T0Iigg+XygjH6nB+TFPlo1Vq9Njxq1Hg2m/xYn/0M6s=",
+            "type": "url",
+            "url": "https://mirrors.kernel.org/gnu/plotutils/plotutils-2.6.tar.gz"
+        },
+        "version": "2.6"
+    },
     "python": {
         "cargoLock": null,
         "date": null,

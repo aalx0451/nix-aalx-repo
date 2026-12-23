@@ -584,6 +584,14 @@
       sha256 = "sha256-b8acAWiMlFilfrmhZkyaujcszaQgoCv0Qp/mEOfn1ZE=";
     };
   };
+  plotutils = {
+    pname = "plotutils";
+    version = "2.6";
+    src = fetchurl {
+      url = "https://mirrors.kernel.org/gnu/plotutils/plotutils-2.6.tar.gz";
+      sha256 = "sha256-T0Iigg+XygjH6nB+TFPlo1Vq9Njxq1Hg2m/xYn/0M6s=";
+    };
+  };
   python = {
     pname = "python";
     version = "2.7.18";
