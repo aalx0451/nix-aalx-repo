@@ -696,6 +696,14 @@
       sha256 = "sha256-fmvRQeibbZUdqM4XV9Frgy+1LvaaclmiNmmYHyKknLs=";
     };
   };
+  vim = {
+    pname = "vim";
+    version = "9.2.1569";
+    src = fetchurl {
+      url = "https://github.com/vim/vim/archive/refs/tags/v9.2.1569.tar.gz";
+      sha256 = "sha256-OmwOgyxoLBACOjg6zC7kjl84wIG+plLw6Qp3sdz9jtI=";
+    };
+  };
   wget = {
     pname = "wget";
     version = "1.25.0";

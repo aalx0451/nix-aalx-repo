@@ -1289,6 +1289,21 @@
         },
         "version": "2.3.2"
     },
+    "vim": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "vim",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-OmwOgyxoLBACOjg6zC7kjl84wIG+plLw6Qp3sdz9jtI=",
+            "type": "url",
+            "url": "https://github.com/vim/vim/archive/refs/tags/v9.2.1569.tar.gz"
+        },
+        "version": "9.2.1569"
+    },
     "wget": {
         "cargoLock": null,
         "date": null,
