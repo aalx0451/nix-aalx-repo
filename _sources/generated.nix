@@ -118,6 +118,14 @@
       sha256 = "sha256-/CGGgXo5ZsyZVn2l1yhLzV7QU41lSmNPZm6+7uvksXQ=";
     };
   };
+  cydia = {
+    pname = "cydia";
+    version = "44b16159740fd565f943f59c2cd5c601226a7ef4";
+    src = fetchurl {
+      url = "https://github.com/aalx0451/cydia/archive/44b16159740fd565f943f59c2cd5c601226a7ef4.tar.gz";
+      sha256 = "sha256-db2tAM0Dx0CZgHF6f+/Ov/Ul11fS+tuHQiLnIW9/X+Y=";
+    };
+  };
   dash = {
     pname = "dash";
     version = "0.5.13.6";

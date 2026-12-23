@@ -69,6 +69,10 @@ src.webpage = "https://curl.se/download/"
 src.regex = 'curl-([0-9]+\.[0-9]+\.[0-9]+)\.tar\.xz'
 fetch.url = "https://curl.se/download/curl-$ver.tar.xz"
 
+[cydia]
+src.manual = "44b16159740fd565f943f59c2cd5c601226a7ef4"
+fetch.url = "https://github.com/aalx0451/cydia/archive/$ver.tar.gz"
+
 [dash]
 src.webpage = "http://gondor.apana.org.au/~herbert/dash/files/"
 src.regex = 'dash-([0-9]+\.[0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.gz'

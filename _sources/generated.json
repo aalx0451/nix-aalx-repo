@@ -209,6 +209,21 @@
         },
         "version": "8.24.0"
     },
+    "cydia": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "cydia",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-db2tAM0Dx0CZgHF6f+/Ov/Ul11fS+tuHQiLnIW9/X+Y=",
+            "type": "url",
+            "url": "https://github.com/aalx0451/cydia/archive/44b16159740fd565f943f59c2cd5c601226a7ef4.tar.gz"
+        },
+        "version": "44b16159740fd565f943f59c2cd5c601226a7ef4"
+    },
     "dash": {
         "cargoLock": null,
         "date": null,
