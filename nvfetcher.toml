@@ -14,6 +14,11 @@ src.webpage = "https://archive.apache.org/dist/apr/"
 src.regex = 'apr-util-([0-9]+\.[0-9]+\.[0-9]+)\.tar\.bz2'
 fetch.url = "https://archive.apache.org/dist/apr/apr-util-$ver.tar.bz2"
 
+[apt]
+src.webpage = "https://deb.debian.org/debian/pool/main/a/apt/"
+src.regex = 'apt_([0-9]+\.[0-9]+\.[0-9]+)\.tar\.xz'
+fetch.url = "https://deb.debian.org/debian/pool/main/a/apt/apt_$ver.tar.xz"
+
 [autoconf]
 src.webpage = "https://mirrors.kernel.org/gnu/autoconf/"
 src.regex = 'autoconf-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.xz'

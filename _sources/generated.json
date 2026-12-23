@@ -44,6 +44,21 @@
         },
         "version": "1.6.6"
     },
+    "apt": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "apt",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-j73UtUi74DZlVmG6Mt2zM4flENEet7dYRmYEiez+Y34=",
+            "type": "url",
+            "url": "https://deb.debian.org/debian/pool/main/a/apt/apt_3.3.9.tar.xz"
+        },
+        "version": "3.3.9"
+    },
     "autoconf": {
         "cargoLock": null,
         "date": null,

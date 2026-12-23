@@ -30,6 +30,14 @@
       sha256 = "sha256-qnfdJfA2cxtyRqu/vr5syBO0J5m2LIdLyCvU4fkPKRg=";
     };
   };
+  apt = {
+    pname = "apt";
+    version = "3.3.9";
+    src = fetchurl {
+      url = "https://deb.debian.org/debian/pool/main/a/apt/apt_3.3.9.tar.xz";
+      sha256 = "sha256-j73UtUi74DZlVmG6Mt2zM4flENEet7dYRmYEiez+Y34=";
+    };
+  };
   autoconf = {
     pname = "autoconf";
     version = "2.73";
