@@ -854,6 +854,21 @@
         },
         "version": "8.7.1"
     },
+    "ncdu": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "ncdu",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-CtbAltwE1RIFgRBHYMAbj06X1BkdbJ73llT6PGkaF2s=",
+            "type": "url",
+            "url": "https://dev.yorhel.nl/download/ncdu-1.22.tar.gz"
+        },
+        "version": "1.22"
+    },
     "ncurses": {
         "cargoLock": null,
         "date": null,

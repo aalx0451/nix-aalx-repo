@@ -463,6 +463,14 @@
       sha256 = "sha256-dvDcskjy4vElHU7NIP0w+0AKNgo6N8bDQOClLC0c3t8=";
     };
   };
+  ncdu = {
+    pname = "ncdu";
+    version = "1.22";
+    src = fetchurl {
+      url = "https://dev.yorhel.nl/download/ncdu-1.22.tar.gz";
+      sha256 = "sha256-CtbAltwE1RIFgRBHYMAbj06X1BkdbJ73llT6PGkaF2s=";
+    };
+  };
   ncurses = {
     pname = "ncurses";
     version = "6.6";

@@ -283,6 +283,11 @@ src.webpage = "https://www.nano-editor.org/dist/v8/"
 src.regex = 'nano-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.xz'
 fetch.url = "https://www.nano-editor.org/dist/v8/nano-$ver.tar.xz"
 
+[ncdu]
+src.webpage = "https://dev.yorhel.nl/download/"
+src.regex = 'ncdu-(1\.[0-9]+(?:\.[0-9]+)?)\.tar\.gz'
+fetch.url = "https://dev.yorhel.nl/download/ncdu-$ver.tar.gz"
+
 [ncurses]
 src.webpage = "https://mirrors.kernel.org/gnu/ncurses/"
 src.regex = 'ncurses-([0-9]+\.[0-9]+)\.tar\.gz'
