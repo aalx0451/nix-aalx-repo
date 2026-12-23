@@ -824,6 +824,21 @@
         },
         "version": "4.2.2"
     },
+    "nano": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "nano",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-dvDcskjy4vElHU7NIP0w+0AKNgo6N8bDQOClLC0c3t8=",
+            "type": "url",
+            "url": "https://www.nano-editor.org/dist/v8/nano-8.7.1.tar.xz"
+        },
+        "version": "8.7.1"
+    },
     "ncurses": {
         "cargoLock": null,
         "date": null,

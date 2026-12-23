@@ -447,6 +447,14 @@
       sha256 = "sha256-tnugOD736KhWNzTi6InvXsPDuJigHQD6CmhprYHGzgE=";
     };
   };
+  nano = {
+    pname = "nano";
+    version = "8.7.1";
+    src = fetchurl {
+      url = "https://www.nano-editor.org/dist/v8/nano-8.7.1.tar.xz";
+      sha256 = "sha256-dvDcskjy4vElHU7NIP0w+0AKNgo6N8bDQOClLC0c3t8=";
+    };
+  };
   ncurses = {
     pname = "ncurses";
     version = "6.6";

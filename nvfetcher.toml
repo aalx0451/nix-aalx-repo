@@ -273,6 +273,11 @@ src.webpage = "https://mirrors.kernel.org/gnu/mpfr/"
 src.regex = 'mpfr-([0-9]+\.[0-9]+\.[0-9]+)\.tar\.xz'
 fetch.url = "https://mirrors.kernel.org/gnu/mpfr/mpfr-$ver.tar.xz"
 
+[nano]
+src.webpage = "https://www.nano-editor.org/dist/v8/"
+src.regex = 'nano-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.xz'
+fetch.url = "https://www.nano-editor.org/dist/v8/nano-$ver.tar.xz"
+
 [ncurses]
 src.webpage = "https://mirrors.kernel.org/gnu/ncurses/"
 src.regex = 'ncurses-([0-9]+\.[0-9]+)\.tar\.gz'
