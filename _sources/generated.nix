@@ -832,6 +832,14 @@
       sha256 = "sha256-fmvRQeibbZUdqM4XV9Frgy+1LvaaclmiNmmYHyKknLs=";
     };
   };
+  universal-ctags = {
+    pname = "universal-ctags";
+    version = "6.2.1";
+    src = fetchurl {
+      url = "https://github.com/universal-ctags/ctags/archive/refs/tags/v6.2.1.tar.gz";
+      sha256 = "sha256-9Wgp6aV2Al6YlVWX7pZwmahxmHs0dvvY27wrnckh+CQ=";
+    };
+  };
   unzip = {
     pname = "unzip";
     version = "6.0";
