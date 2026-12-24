@@ -824,6 +824,14 @@
       sha256 = "sha256-dTsz0gNx/Adl4gJ2Pvd3EACyVfywtzlRz4wrqoa+R9I=";
     };
   };
+  zip = {
+    pname = "zip";
+    version = "3.0";
+    src = fetchurl {
+      url = "https://downloads.sourceforge.net/project/infozip/Zip%203.x%20%28latest%29/3.0/zip30.tar.gz";
+      sha256 = "sha256-8Oi7H5t+sLAShUlaJpnfOkt2Z4TBdlqPGu7fY8CAY2k=";
+    };
+  };
   zlib = {
     pname = "zlib";
     version = "1.4";

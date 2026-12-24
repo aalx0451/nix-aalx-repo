@@ -1529,6 +1529,21 @@
         },
         "version": "5.8.5"
     },
+    "zip": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "zip",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-8Oi7H5t+sLAShUlaJpnfOkt2Z4TBdlqPGu7fY8CAY2k=",
+            "type": "url",
+            "url": "https://downloads.sourceforge.net/project/infozip/Zip%203.x%20%28latest%29/3.0/zip30.tar.gz"
+        },
+        "version": "3.0"
+    },
     "zlib": {
         "cargoLock": null,
         "date": null,
