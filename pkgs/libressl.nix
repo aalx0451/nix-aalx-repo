@@ -8,7 +8,7 @@
 
 mkPackage (finalAttrs: {
   inherit (sources.libressl) pname version src;
-  revision = "4";
+  revision = "5";
   buildSystem = "autotools";
   isLibrary = true;
   splitLib = true;
@@ -42,6 +42,7 @@ mkPackage (finalAttrs: {
     Priority = "standard";
     Section = "Security";
     Provides = [ "openssl" "netcat" "netcat-openbsd" ];
+    Replaces = [ "openssl" ];
   };
 
   meta = {
