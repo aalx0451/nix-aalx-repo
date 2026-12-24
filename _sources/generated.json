@@ -224,6 +224,21 @@
         },
         "version": "9.12"
     },
+    "cronie": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "cronie",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-W2vkbg0ktO+1HS58ldLe05UsvfD0JXoflE3lDyYQshA=",
+            "type": "url",
+            "url": "https://github.com/cronie-crond/cronie/archive/refs/tags/v4.3.tar.gz"
+        },
+        "version": "4.3"
+    },
     "curl": {
         "cargoLock": null,
         "date": null,

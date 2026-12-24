@@ -126,6 +126,14 @@
       sha256 = "sha256-pIAZhVlzPps9qZnpBUOsb4iKLKpUTY1mTFofF+Uo4hA=";
     };
   };
+  cronie = {
+    pname = "cronie";
+    version = "4.3";
+    src = fetchurl {
+      url = "https://github.com/cronie-crond/cronie/archive/refs/tags/v4.3.tar.gz";
+      sha256 = "sha256-W2vkbg0ktO+1HS58ldLe05UsvfD0JXoflE3lDyYQshA=";
+    };
+  };
   curl = {
     pname = "curl";
     version = "8.24.0";
