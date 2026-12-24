@@ -357,6 +357,11 @@ src.webpage = "https://cdn.openbsd.org/pub/OpenBSD/OpenSSH/portable/"
 src.regex = 'openssh-([0-9]+\.[0-9]+p[0-9]+)\.tar\.gz'
 fetch.url = "https://cdn.openbsd.org/pub/OpenBSD/OpenSSH/portable/openssh-$ver.tar.gz"
 
+[patch]
+src.webpage = "https://mirrors.kernel.org/gnu/patch/"
+src.regex = 'patch-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.xz'
+fetch.url = "https://mirrors.kernel.org/gnu/patch/patch-$ver.tar.xz"
+
 [pcre2]
 src.github = "PCRE2Project/pcre2"
 src.prefix = "pcre2-"

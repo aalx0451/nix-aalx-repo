@@ -584,6 +584,14 @@
       sha256 = "sha256-muRIcgkM8vBrPPn/FH5/FvMJZxNAdj7S+ZJIOYrinVs=";
     };
   };
+  patch = {
+    pname = "patch";
+    version = "2.8.1";
+    src = fetchurl {
+      url = "https://mirrors.kernel.org/gnu/patch/patch-2.8.1.tar.xz";
+      sha256 = "sha256-MkDHlZxTR8jtNH48QgHAM3v0JA1c8J1oiJ5Y7qujDhc=";
+    };
+  };
   pcre2 = {
     pname = "pcre2";
     version = "10.50";
