@@ -8,7 +8,7 @@
 
 mkPackage (finalAttrs: {
   inherit (sources.libressl) pname version src;
-  revision = "3";
+  revision = "4";
   buildSystem = "autotools";
   isLibrary = true;
   splitLib = true;
@@ -24,14 +24,12 @@ mkPackage (finalAttrs: {
       --replace-fail \
         'clock_gettime(CLOCK_MONOTONIC, &now);' \
         '{ struct timeval tv; gettimeofday(&tv, NULL); now.tv_sec = tv.tv_sec; now.tv_nsec = tv.tv_usec * 1000L; }'
-    substituteInPlace apps/Makefile.in \
-      --replace-fail "SUBDIRS = ocspcheck openssl nc" "SUBDIRS = ocspcheck openssl"
   '';
 
   configureFlags = [
     "--disable-asm"
     "--disable-tests"
-    "--disable-nc"
+    "--enable-nc"
   ];
 
   postInstall = ''
@@ -43,11 +41,11 @@ mkPackage (finalAttrs: {
     Name = "LibreSSL";
     Priority = "standard";
     Section = "Security";
-    Provides = [ "openssl" ];
+    Provides = [ "openssl" "netcat" "netcat-openbsd" ];
   };
 
   meta = {
-    description = "Open-source TLS and cryptographic tools (openssl, ocspcheck)";
+    description = "Open-source TLS and network tools (openssl, ocspcheck, nc)";
     longDescription = ''
       Command-line utilities from LibreSSL, the OpenBSD fork of OpenSSL. The
       shared runtime libraries live in libssl60.
