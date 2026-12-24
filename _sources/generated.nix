@@ -6,6 +6,14 @@
   dockerTools,
 }:
 {
+  "7zip" = {
+    pname = "7zip";
+    version = "26.06";
+    src = fetchurl {
+      url = "https://github.com/ip7z/7zip/archive/refs/tags/26.06.tar.gz";
+      sha256 = "sha256-Y7vw7eg+QobsiikF7XMqEqzDbdR3GYTYcLBUJAznYfo=";
+    };
+  };
   adv-cmds = {
     pname = "adv-cmds";
     version = "153";

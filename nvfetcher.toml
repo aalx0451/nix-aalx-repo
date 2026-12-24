@@ -1,5 +1,9 @@
 # Source definitions for nvfetcher.
 
+[7zip]
+src.github = "ip7z/7zip"
+fetch.url = "https://github.com/ip7z/7zip/archive/refs/tags/$ver.tar.gz"
+
 [adv-cmds]
 src.manual = "153"
 fetch.url = "https://github.com/apple-oss-distributions/adv_cmds/archive/refs/tags/adv_cmds-$ver.tar.gz"
