@@ -808,6 +808,14 @@
       sha256 = "sha256-UfdOsPUc+phzuFJk391dRuiVfslbiPD7di9j2eFkxy4=";
     };
   };
+  tmux = {
+    pname = "tmux";
+    version = "3.8a";
+    src = fetchurl {
+      url = "https://github.com/tmux/tmux/releases/download/3.8a/tmux-3.8a.tar.gz";
+      sha256 = "sha256-+r8pry1p4nYPPQeu2RLygZBykKJexEWeMeS4z/FU0Mk=";
+    };
+  };
   tree = {
     pname = "tree";
     version = "2.3.2";

@@ -493,6 +493,10 @@ src.webpage = "https://mirrors.kernel.org/gnu/texinfo/"
 src.regex = 'texinfo-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.xz'
 fetch.url = "https://mirrors.kernel.org/gnu/texinfo/texinfo-$ver.tar.xz"
 
+[tmux]
+src.github = "tmux/tmux"
+fetch.url = "https://github.com/tmux/tmux/releases/download/$ver/tmux-$ver.tar.gz"
+
 [tree]
 src.webpage = "https://gitlab.com/OldManProgrammer/unix-tree/-/tags"
 src.regex = 'unix-tree-([0-9]+\.[0-9]+\.[0-9]+)\.tar\.bz2'

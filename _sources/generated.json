@@ -1499,6 +1499,21 @@
         },
         "version": "7.3"
     },
+    "tmux": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "tmux",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-+r8pry1p4nYPPQeu2RLygZBykKJexEWeMeS4z/FU0Mk=",
+            "type": "url",
+            "url": "https://github.com/tmux/tmux/releases/download/3.8a/tmux-3.8a.tar.gz"
+        },
+        "version": "3.8a"
+    },
     "tree": {
         "cargoLock": null,
         "date": null,
