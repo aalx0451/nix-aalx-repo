@@ -70,6 +70,14 @@
       sha256 = "sha256-DVzYaWX4aaJs9k9Lcb57lvkKO6iz104n6OnZ1VUPMbo=";
     };
   };
+  bc = {
+    pname = "bc";
+    version = "1.08.2";
+    src = fetchurl {
+      url = "https://mirrors.kernel.org/gnu/bc/bc-1.08.2.tar.gz";
+      sha256 = "sha256-rkcP7EKXdWU+BCAV7cko0HyMOy/Fl2UXKjMNPYd4X4Y=";
+    };
+  };
   bison = {
     pname = "bison";
     version = "3.8.2";

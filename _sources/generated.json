@@ -119,6 +119,21 @@
         },
         "version": "5.3"
     },
+    "bc": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "bc",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-rkcP7EKXdWU+BCAV7cko0HyMOy/Fl2UXKjMNPYd4X4Y=",
+            "type": "url",
+            "url": "https://mirrors.kernel.org/gnu/bc/bc-1.08.2.tar.gz"
+        },
+        "version": "1.08.2"
+    },
     "bison": {
         "cargoLock": null,
         "date": null,
