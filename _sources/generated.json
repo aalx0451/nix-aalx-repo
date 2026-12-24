@@ -1229,6 +1229,21 @@
         },
         "version": "8.3"
     },
+    "rsync": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "rsync",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-oQ1ZGCUlHgcPdMmN89qtGV3vTtgbSi3hYWkCauoz9sg=",
+            "type": "url",
+            "url": "https://download.samba.org/pub/rsync/src/rsync-3.5.2.tar.gz"
+        },
+        "version": "3.5.2"
+    },
     "screen": {
         "cargoLock": null,
         "date": null,

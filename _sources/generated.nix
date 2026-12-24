@@ -664,6 +664,14 @@
       sha256 = "sha256-/lODIERngozUle6NHTwDen66E4nCK8agQfYnl2+QYcw=";
     };
   };
+  rsync = {
+    pname = "rsync";
+    version = "3.5.2";
+    src = fetchurl {
+      url = "https://download.samba.org/pub/rsync/src/rsync-3.5.2.tar.gz";
+      sha256 = "sha256-oQ1ZGCUlHgcPdMmN89qtGV3vTtgbSi3hYWkCauoz9sg=";
+    };
+  };
   screen = {
     pname = "screen";
     version = "5.0.4";
