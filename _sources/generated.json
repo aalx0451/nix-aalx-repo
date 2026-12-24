@@ -524,6 +524,21 @@
         },
         "version": "2.1.5-procursus8"
     },
+    "less": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "less",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-0QCPt43K4TI92rZkvLNSph8CKxsTG9gBhUjgIdl17Ho=",
+            "type": "url",
+            "url": "https://www.greenwoodsoftware.com/less/less-710.tar.gz"
+        },
+        "version": "710"
+    },
     "libassuan": {
         "cargoLock": null,
         "date": null,

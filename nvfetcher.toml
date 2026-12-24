@@ -173,6 +173,11 @@ src.github = "ProcursusTeam/ldid"
 src.prefix = "v"
 fetch.url = "https://github.com/ProcursusTeam/ldid/archive/refs/tags/v$ver.tar.gz"
 
+[less]
+src.webpage = "https://www.greenwoodsoftware.com/less/download.html"
+src.regex = 'less-([0-9]+)\.tar\.gz'
+fetch.url = "https://www.greenwoodsoftware.com/less/less-$ver.tar.gz"
+
 [libassuan]
 src.webpage = "https://www.gnupg.org/ftp/gcrypt/libassuan/"
 src.regex = 'libassuan-([0-9]+\.[0-9]+\.[0-9]+)\.tar\.bz2'

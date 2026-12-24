@@ -286,6 +286,14 @@
       sha256 = "sha256-2ANPTHbB0ELl5phMecXaWg+0wI6NL7ILNpH/o503cAA=";
     };
   };
+  less = {
+    pname = "less";
+    version = "710";
+    src = fetchurl {
+      url = "https://www.greenwoodsoftware.com/less/less-710.tar.gz";
+      sha256 = "sha256-0QCPt43K4TI92rZkvLNSph8CKxsTG9gBhUjgIdl17Ho=";
+    };
+  };
   libassuan = {
     pname = "libassuan";
     version = "3.0.2";
