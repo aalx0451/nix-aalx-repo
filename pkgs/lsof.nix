@@ -29,8 +29,13 @@ let
 in
 mkPackage (finalAttrs: {
   inherit (sources.lsof) pname version src;
-  revision = "1";
+  revision = "2";
   buildSystem = "autotools";
+  isLibrary = true;
+  splitLib = true;
+  libPackageName = "liblsof0";
+  devPackageName = "liblsof-dev";
+  libReplaces = [ "lsof (<< 4.99.7-2)" ];
 
   nativeBuildInputs = [
     hostPkgs.autoreconfHook
