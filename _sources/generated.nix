@@ -551,6 +551,14 @@
       sha256 = "sha256-Ot28ANoBhGsjL7O8RTU46lRo2kMDPyG7NFyx6Qc/UJQ=";
     };
   };
+  network-cmds = {
+    pname = "network-cmds";
+    version = "396.6";
+    src = fetchurl {
+      url = "https://github.com/apple-oss-distributions/network_cmds/archive/refs/tags/network_cmds-396.6.tar.gz";
+      sha256 = "sha256-u5q4DKtgwHZpC1upRm3grU8NW2aHP2BbcpRIp5UfbDc=";
+    };
+  };
   nghttp2 = {
     pname = "nghttp2";
     version = "1.72.0";

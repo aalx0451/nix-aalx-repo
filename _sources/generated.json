@@ -1019,6 +1019,21 @@
         },
         "version": "4.0"
     },
+    "network-cmds": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "network-cmds",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-u5q4DKtgwHZpC1upRm3grU8NW2aHP2BbcpRIp5UfbDc=",
+            "type": "url",
+            "url": "https://github.com/apple-oss-distributions/network_cmds/archive/refs/tags/network_cmds-396.6.tar.gz"
+        },
+        "version": "396.6"
+    },
     "nghttp2": {
         "cargoLock": null,
         "date": null,

@@ -335,6 +335,10 @@ src.webpage = "https://mirrors.kernel.org/gnu/nettle/"
 src.regex = 'nettle-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.gz'
 fetch.url = "https://mirrors.kernel.org/gnu/nettle/nettle-$ver.tar.gz"
 
+[network-cmds]
+src.manual = "396.6"
+fetch.url = "https://github.com/apple-oss-distributions/network_cmds/archive/refs/tags/network_cmds-$ver.tar.gz"
+
 [nghttp2]
 src.github = "nghttp2/nghttp2"
 src.prefix = "v"
