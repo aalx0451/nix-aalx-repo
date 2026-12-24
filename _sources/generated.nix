@@ -784,6 +784,14 @@
       sha256 = "sha256-fmvRQeibbZUdqM4XV9Frgy+1LvaaclmiNmmYHyKknLs=";
     };
   };
+  unzip = {
+    pname = "unzip";
+    version = "6.0";
+    src = fetchurl {
+      url = "https://downloads.sourceforge.net/project/infozip/UnZip%206.x%20%28latest%29/UnZip%206.0/unzip60.tar.gz";
+      sha256 = "sha256-A22WmRZG0ESe0KqVLk++IbR2zplKvCduSdMOaGcIvTc=";
+    };
+  };
   vim = {
     pname = "vim";
     version = "9.2.1569";
