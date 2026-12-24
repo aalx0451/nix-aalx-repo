@@ -584,6 +584,21 @@
         },
         "version": "20260512-3.1"
     },
+    "libevent": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "libevent",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-9+k4O4wLqoG2h+W17swBvu+vGxm2QVHZXtYWR/56MVw=",
+            "type": "url",
+            "url": "https://github.com/libevent/libevent/releases/download/release-2.1.13-stable/libevent-2.1.13-stable.tar.gz"
+        },
+        "version": "2.1.13-stable"
+    },
     "libffi": {
         "cargoLock": null,
         "date": null,

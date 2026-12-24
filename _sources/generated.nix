@@ -318,6 +318,14 @@
       sha256 = "sha256-Qy1efqiwEW3Tny7Ke8EdDu13+qa3fqUmrOiZB8I+pKA=";
     };
   };
+  libevent = {
+    pname = "libevent";
+    version = "2.1.13-stable";
+    src = fetchurl {
+      url = "https://github.com/libevent/libevent/releases/download/release-2.1.13-stable/libevent-2.1.13-stable.tar.gz";
+      sha256 = "sha256-9+k4O4wLqoG2h+W17swBvu+vGxm2QVHZXtYWR/56MVw=";
+    };
+  };
   libffi = {
     pname = "libffi";
     version = "3.8.3";

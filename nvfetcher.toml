@@ -192,6 +192,11 @@ src.webpage = "https://thrysoee.dk/editline/"
 src.regex = 'libedit-([0-9]+-[0-9]+\.[0-9]+)\.tar\.gz'
 fetch.url = "https://thrysoee.dk/editline/libedit-$ver.tar.gz"
 
+[libevent]
+src.github = "libevent/libevent"
+src.prefix = "release-"
+fetch.url = "https://github.com/libevent/libevent/releases/download/release-$ver/libevent-$ver.tar.gz"
+
 [libffi]
 src.github = "libffi/libffi"
 src.prefix = "v"
