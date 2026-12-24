@@ -854,6 +854,21 @@
         },
         "version": "4.4.1"
     },
+    "mandoc": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "mandoc",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-i/DVcPAecKbhJIhAiIcMvtdTfzYyjVEpCesQzVMXnZw=",
+            "type": "url",
+            "url": "https://mandoc.bsd.lv/snapshots/mandoc-1.14.6.tar.gz"
+        },
+        "version": "1.14.6"
+    },
     "mc": {
         "cargoLock": null,
         "date": null,

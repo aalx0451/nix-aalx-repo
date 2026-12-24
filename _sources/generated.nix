@@ -463,6 +463,14 @@
       sha256 = "sha256-3Rb7HWe/q3mnL16DkHNcSePo5wtJRaFasfgd23hlj7M=";
     };
   };
+  mandoc = {
+    pname = "mandoc";
+    version = "1.14.6";
+    src = fetchurl {
+      url = "https://mandoc.bsd.lv/snapshots/mandoc-1.14.6.tar.gz";
+      sha256 = "sha256-i/DVcPAecKbhJIhAiIcMvtdTfzYyjVEpCesQzVMXnZw=";
+    };
+  };
   mc = {
     pname = "mc";
     version = "4.8.33";

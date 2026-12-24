@@ -282,6 +282,11 @@ src.webpage = "https://mirrors.kernel.org/gnu/make/"
 src.regex = 'make-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.gz'
 fetch.url = "https://mirrors.kernel.org/gnu/make/make-$ver.tar.gz"
 
+[mandoc]
+src.webpage = "https://mandoc.bsd.lv/snapshots/"
+src.regex = 'mandoc-([0-9]+\.[0-9]+\.[0-9]+)\.tar\.gz'
+fetch.url = "https://mandoc.bsd.lv/snapshots/mandoc-$ver.tar.gz"
+
 [mc]
 src.webpage = "https://ftp.osuosl.org/pub/midnightcommander/"
 src.regex = 'mc-([0-9]+\.[0-9]+\.[0-9]+)\.tar\.xz'
