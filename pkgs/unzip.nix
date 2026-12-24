@@ -40,7 +40,6 @@ mkPackage (finalAttrs: {
 
   debian.control = {
     Name = "UnZip";
-    Priority = "standard";
     Section = "Archiving";
   };
 

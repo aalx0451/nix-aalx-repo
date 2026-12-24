@@ -32,8 +32,10 @@ mkPackage (finalAttrs: {
     Priority = "required";
     Section = "Archiving";
     Depends = [
-      "bzip2"
       "gzip"
+    ];
+    Suggests = [
+      "bzip2"
       "lzma"
       "zstd"
     ];

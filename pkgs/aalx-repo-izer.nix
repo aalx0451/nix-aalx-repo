@@ -34,7 +34,6 @@ mkPackage {
   debian = {
     control = {
       Name = "aalx0451's Repo Pin";
-      Priority = "optional";
       Section = "Packaging";
     };
     conffiles = [

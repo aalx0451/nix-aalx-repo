@@ -35,6 +35,7 @@ mkPackage (finalAttrs: {
 
   debian.control = {
     Name = "bzip2";
+    Priority = "standard";
     Section = "Development";
     Provides = "bzip2-dev";
   };

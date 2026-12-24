@@ -202,7 +202,6 @@ mkPackage (finalAttrs: {
   debian = {
     control = {
       Name = "Cydia Installer";
-      Priority = "required";
       Section = "Packaging";
       Author = "Jay Freeman (saurik) <saurik@saurik.com>";
       Depends = [

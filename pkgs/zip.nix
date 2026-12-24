@@ -43,7 +43,6 @@ mkPackage (finalAttrs: {
 
   debian.control = {
     Name = "Zip";
-    Priority = "standard";
     Section = "Archiving";
   };
 

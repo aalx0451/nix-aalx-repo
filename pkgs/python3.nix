@@ -168,7 +168,6 @@ mkPackage {
 
   debian.control = {
     Name = "Python 3";
-    Priority = "optional";
     Section = "Development";
   };
 

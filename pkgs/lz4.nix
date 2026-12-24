@@ -10,6 +10,7 @@ mkPackage (finalAttrs: {
   isLibrary = true;
   splitLib = true;
   libPackageName = "liblz4-1";
+  libPriority = "important";
   libProvides = [ "lz4-lib" ];
   libReplaces = [ "lz4-lib" ];
 

@@ -17,7 +17,6 @@ mkPackage (finalAttrs: {
 
   debian.control = {
     Name = "Expat";
-    Priority = "standard";
     Section = "Development";
   };
 

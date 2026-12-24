@@ -49,7 +49,6 @@ mkPackage (finalAttrs: {
 
   debian.control = {
     Name = "GNU Wget";
-    Priority = "important";
     Section = "Networking";
   };
 

@@ -40,7 +40,7 @@ mkPackage {
 
   debian.control = {
     Name = "file";
-    Priority = "important";
+    Priority = "standard";
     Section = "Utilities";
   };
 

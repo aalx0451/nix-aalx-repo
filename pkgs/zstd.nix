@@ -11,6 +11,7 @@ mkPackage (finalAttrs: {
   isLibrary = true;
   splitLib = true;
   libPackageName = "libzstd1";
+  libPriority = "important";
   libProvides = [ "zstd-lib" ];
   libReplaces = [ "zstd-lib" ];
 
@@ -27,7 +28,6 @@ mkPackage (finalAttrs: {
 
   debian.control = {
     Name = "Zstandard";
-    Priority = "standard";
     Section = "Archiving";
   };
 

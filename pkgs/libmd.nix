@@ -12,6 +12,7 @@ mkPackage (finalAttrs: {
 
   debian.control = {
     Name = "libmd";
+    Priority = "required";
     Section = "Security";
     Package = "libmd0";
     Provides = [ "libmd" ];

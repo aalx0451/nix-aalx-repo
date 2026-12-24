@@ -16,7 +16,6 @@ mkPackage (finalAttrs: {
 
   debian.control = {
     Name = "GNU Libtasn1";
-    Priority = "optional";
     Section = "Security";
     Package = "libtasn1-6";
     Provides = [ "libtasn1" ];

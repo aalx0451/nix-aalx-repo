@@ -147,7 +147,7 @@ mkPackage (finalAttrs: {
   debian.control = {
     Name = "Advanced Commands";
     Section = "Utilities";
-    Priority = "optional";
+    Priority = "standard";
   };
 
   meta = {

@@ -10,6 +10,7 @@ mkPackage (finalAttrs: {
   isLibrary = true;
   splitLib = true;
   libPackageName = "libpcre2-8-0";
+  libPriority = "required";
   libProvides = [ "pcre2-lib" ];
   libReplaces = [ "pcre2-lib" ];
 
@@ -21,7 +22,6 @@ mkPackage (finalAttrs: {
 
   debian.control = {
     Name = "PCRE2";
-    Priority = "required";
     Section = "Development";
   };
 

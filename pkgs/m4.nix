@@ -13,7 +13,6 @@ mkPackage (finalAttrs: {
 
   debian.control = {
     Name = "GNU M4";
-    Priority = "important";
     Section = "Scripting";
   };
 

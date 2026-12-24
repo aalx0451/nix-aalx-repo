@@ -24,7 +24,6 @@ mkPackage (finalAttrs: {
 
   debian.control = {
     Name = "GNU Plotutils";
-    Priority = "standard";
     Section = "Utilities";
   };
 

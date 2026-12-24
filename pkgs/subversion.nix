@@ -74,7 +74,6 @@ mkPackage (finalAttrs: {
 
   debian.control = {
     Name = "Apache Subversion";
-    Priority = "standard";
     Section = "Data_Storage";
   };
 

@@ -39,7 +39,6 @@ mkPackage (finalAttrs: {
 
   debian.control = {
     Name = "pigz";
-    Priority = "required";
     Section = "Utilities";
   };
 

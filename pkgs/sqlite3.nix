@@ -37,7 +37,6 @@ mkPackage (finalAttrs: {
 
   debian.control = {
     Name = "SQLite";
-    Priority = "standard";
     Section = "Data_Storage";
     Provides = "sqlite3-lib";
   };

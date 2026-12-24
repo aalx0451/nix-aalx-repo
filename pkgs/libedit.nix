@@ -20,6 +20,7 @@ mkPackage (finalAttrs: {
 
   debian.control = {
     Name = "libedit";
+    Priority = "standard";
     Section = "System";
     Package = "libedit0";
     Provides = [ "libedit" ];

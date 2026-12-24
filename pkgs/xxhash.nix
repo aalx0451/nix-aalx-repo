@@ -10,6 +10,7 @@ mkPackage (finalAttrs: {
   isLibrary = true;
   splitLib = true;
   libPackageName = "libxxhash0";
+  libPriority = "important";
   libProvides = [ "xxhash-lib" ];
   libReplaces = [ "xxhash-lib" ];
 

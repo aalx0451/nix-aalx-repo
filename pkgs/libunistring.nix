@@ -20,7 +20,6 @@ mkPackage (finalAttrs: {
 
   debian.control = {
     Name = "GNU libunistring";
-    Priority = "important";
     Section = "System";
     Package = "libunistring5";
     Provides = [ "libunistring" ];

@@ -30,6 +30,7 @@ mkPackage (finalAttrs: {
 
   debian.control = {
     Name = "GNU Grep";
+    Priority = "required";
     Section = "Utilities";
   };
 

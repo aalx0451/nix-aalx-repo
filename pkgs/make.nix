@@ -26,7 +26,6 @@ mkPackage (finalAttrs: {
 
   debian.control = {
     Name = "GNU Make";
-    Priority = "important";
     Section = "Development";
   };
 

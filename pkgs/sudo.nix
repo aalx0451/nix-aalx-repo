@@ -53,7 +53,6 @@ mkPackage (finalAttrs: {
   debian = {
     control = {
       Name = "sudo";
-      Priority = "standard";
       Section = "Administration";
       Replaces = [ "pam (<= 32.1-4)" ];
     };

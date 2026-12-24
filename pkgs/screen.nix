@@ -30,7 +30,6 @@ mkPackage (finalAttrs: {
 
   debian.control = {
     Name = "GNU Screen";
-    Priority = "important";
     Section = "Terminal_Support";
   };
 

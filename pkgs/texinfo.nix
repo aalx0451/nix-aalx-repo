@@ -64,7 +64,6 @@ mkPackage {
   debian = {
     control = {
       Name = "GNU Texinfo";
-      Priority = "optional";
       Section = "Development";
     };
     triggers = ''

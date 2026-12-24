@@ -19,6 +19,7 @@ mkPackage (finalAttrs: {
 
   debian.control = {
     Name = "XZ Utils";
+    Priority = "standard";
     Section = "Archiving";
     Provides = [
       "lzma"

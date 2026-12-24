@@ -40,7 +40,6 @@ mkPackage (finalAttrs: {
 
   debian.control = {
     Name = "Universal Ctags";
-    Priority = "optional";
     Section = "Development";
     Provides = [ "ctags" "exuberant-ctags" ];
   };

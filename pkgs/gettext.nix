@@ -37,7 +37,6 @@ mkPackage (finalAttrs: {
 
   debian.control = {
     Name = "GNU Gettext";
-    Priority = "important";
     Section = "System";
   };
 

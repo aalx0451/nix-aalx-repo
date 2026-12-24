@@ -13,7 +13,6 @@ mkPackage (finalAttrs: {
 
   debian.control = {
     Name = "Dash";
-    Priority = "standard";
     Section = "Terminal_Support";
   };
 

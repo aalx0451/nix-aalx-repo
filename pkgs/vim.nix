@@ -40,7 +40,6 @@ mkPackage (finalAttrs: {
 
   debian.control = {
     Name = "Vim";
-    Priority = "standard";
     Section = "Text_Editors";
   };
 

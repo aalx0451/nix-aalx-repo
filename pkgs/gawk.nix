@@ -44,7 +44,6 @@ mkPackage (finalAttrs: {
 
   debian.control = {
     Name = "GNU Awk";
-    Priority = "important";
     Section = "Utilities";
   };
 

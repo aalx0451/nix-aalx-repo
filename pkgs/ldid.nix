@@ -42,7 +42,6 @@ mkPackage (finalAttrs: {
   debian.control = {
     Name = "Link Identity Editor";
     Version = "1:${sources.ldid.version}-1";
-    Priority = "required";
     Section = "Development";
   };
 

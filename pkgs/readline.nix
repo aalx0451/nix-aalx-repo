@@ -25,7 +25,7 @@ mkPackage (finalAttrs: {
 
   debian.control = {
     Name = "GNU Readline";
-    Priority = "required";
+    Priority = "important";
     Section = "Development";
     Package = "libreadline8";
     Provides = [ "libreadline" ];

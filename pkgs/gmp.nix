@@ -22,6 +22,7 @@ mkPackage (finalAttrs: {
 
   debian.control = {
     Name = "GNU MP";
+    Priority = "required";
     Section = "Development";
     Package = "libgmp10";
     Provides = [

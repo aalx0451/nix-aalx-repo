@@ -14,7 +14,7 @@ mkPackage (finalAttrs: {
 
   debian.control = {
     Name = "GNU Sed";
-    Priority = "important";
+    Priority = "required";
     Section = "Utilities";
   };
 

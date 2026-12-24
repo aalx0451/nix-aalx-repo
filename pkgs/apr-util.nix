@@ -46,7 +46,6 @@ mkPackage (finalAttrs: {
 
   debian.control = {
     Name = "APR-util";
-    Priority = "standard";
     Section = "Development";
     Package = "libaprutil1";
     Provides = [

@@ -39,7 +39,7 @@ mkPackage (finalAttrs: {
 
   debian.control = {
     Name = "LibreSSL";
-    Priority = "standard";
+    Priority = "important";
     Section = "Security";
     Provides = [ "openssl" "netcat" "netcat-openbsd" ];
     Replaces = [ "openssl" ];

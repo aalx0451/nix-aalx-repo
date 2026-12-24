@@ -86,7 +86,6 @@ mkPackage {
   debian.control = {
     Package = "python2";
     Name = "Python 2";
-    Priority = "optional";
     Section = "Development";
     Provides = [ "python" ];
     Replaces = [ "python" ];

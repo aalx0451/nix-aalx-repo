@@ -23,7 +23,6 @@ mkPackage (finalAttrs: {
 
   debian.control = {
     Name = "GNU nano";
-    Priority = "standard";
     Section = "Text_Editors";
   };
 

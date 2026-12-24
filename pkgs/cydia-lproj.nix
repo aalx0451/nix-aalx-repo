@@ -23,7 +23,6 @@ mkPackage (finalAttrs: {
 
   debian.control = {
     Name = "Cydia Translations";
-    Priority = "required";
     Section = "Packaging";
     Author = "Jay Freeman (saurik) <saurik@saurik.com>";
     Enhances = [ "cydia" ];

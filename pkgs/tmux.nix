@@ -32,7 +32,6 @@ mkPackage (finalAttrs: {
 
   debian.control = {
     Name = "tmux";
-    Priority = "standard";
     Section = "Terminal_Support";
   };
 

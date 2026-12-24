@@ -50,6 +50,7 @@ pkgs.stdenvNoCC.mkDerivation (
     libPaths = raw.libPaths or [ ];
     libPackageName = raw.libPackageName or null;
     devPackageName = raw.devPackageName or null;
+    libPriority = raw.libPriority or null;
     libProvides = raw.libProvides or [ ];
     libReplaces = raw.libReplaces or [ ];
     defaultOptFlags =
@@ -101,6 +102,7 @@ pkgs.stdenvNoCC.mkDerivation (
       "libPaths"
       "libPackageName"
       "devPackageName"
+      "libPriority"
       "libProvides"
       "libReplaces"
       "cppflags"
@@ -197,7 +199,7 @@ pkgs.stdenvNoCC.mkDerivation (
       Name = "${baseDisplayName} (runtime library)";
       Version = debVersion;
       Section = userControl.Section or "Libraries";
-      Priority = userControl.Priority or "optional";
+      Priority = if libPriority != null then libPriority else userControl.Priority or "optional";
       Description = "Shared runtime library for ${baseDisplayName}\nContains the shared runtime libraries for ${baseDisplayName}.";
     }
     // lib.optionalAttrs (userMeta ? homepage) {

@@ -45,7 +45,6 @@ mkPackage (finalAttrs: {
 
   debian.control = {
     Name = "7-Zip";
-    Priority = "standard";
     Section = "Archiving";
     Provides = [ "7zip" "p7zip" ];
   };

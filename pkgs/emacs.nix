@@ -132,7 +132,6 @@ mkPackage {
 
   debian.control = {
     Name = "GNU Emacs";
-    Priority = "optional";
     Section = "Text_Editors";
     Conflicts = [ "com.mc.emacs" ];
   };

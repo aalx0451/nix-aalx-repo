@@ -72,7 +72,7 @@ mkPackage (finalAttrs: {
   debian = {
     control = {
       Name = "Cronie";
-      Priority = "optional";
+      Priority = "important";
       Section = "Administration";
       Provides = [ "cron" "cron-daemon" ];
     };

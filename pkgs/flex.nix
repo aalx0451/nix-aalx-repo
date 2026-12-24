@@ -21,7 +21,6 @@ mkPackage (finalAttrs: {
 
   debian.control = {
     Name = "Flex";
-    Priority = "standard";
     Section = "Development";
   };
 

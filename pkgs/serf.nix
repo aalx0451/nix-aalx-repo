@@ -68,7 +68,6 @@ mkPackage (finalAttrs: {
 
   debian.control = {
     Name = "Apache Serf";
-    Priority = "optional";
     Section = "Development";
     Package = "libserf-1-1";
     Provides = [

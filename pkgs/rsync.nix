@@ -50,7 +50,6 @@ mkPackage (finalAttrs: {
 
   debian.control = {
     Name = "rsync";
-    Priority = "standard";
     Section = "Networking";
   };
 

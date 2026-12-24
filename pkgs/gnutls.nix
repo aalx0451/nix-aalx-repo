@@ -63,7 +63,6 @@ mkPackage (finalAttrs: {
 
   debian.control = {
     Name = "GnuTLS";
-    Priority = "optional";
     Section = "Security";
   };
 

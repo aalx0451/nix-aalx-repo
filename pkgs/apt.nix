@@ -240,7 +240,7 @@ mkPackage (finalAttrs: {
   debian = {
     control = {
       Name = "APT";
-      Priority = "required";
+      Priority = "important";
       Section = "Packaging";
     };
     scripts.postinst = ''

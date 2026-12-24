@@ -20,6 +20,7 @@ mkPackage (finalAttrs: {
 
   debian.control = {
     Name = "json-c";
+    Priority = "important";
     Section = "Development";
     Package = "libjson-c5";
     Provides = [

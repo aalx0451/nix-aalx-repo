@@ -81,7 +81,6 @@ mkPackage (finalAttrs: {
   debian.control = {
     Name = "PowerManagement";
     Section = "Utilities";
-    Priority = "optional";
     Provides = [ "caffeinate" ];
   };
 

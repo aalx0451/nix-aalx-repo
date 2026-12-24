@@ -58,7 +58,7 @@ mkPackage (finalAttrs: {
 
   debian.control = {
     Name = "lsof";
-    Priority = "important";
+    Priority = "standard";
     Section = "System";
   };
 
