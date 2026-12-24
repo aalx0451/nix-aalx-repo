@@ -779,6 +779,21 @@
         },
         "version": "2.40.4"
     },
+    "lsof": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "lsof",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-usGwrLxQrt5C/Jff+qCwR16Xlz42pjUd5fNJxhVa/Gg=",
+            "type": "url",
+            "url": "https://github.com/lsof-org/lsof/archive/refs/tags/4.99.7.tar.gz"
+        },
+        "version": "4.99.7"
+    },
     "lua": {
         "cargoLock": null,
         "date": null,

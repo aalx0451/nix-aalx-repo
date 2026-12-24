@@ -422,6 +422,14 @@
       sha256 = "sha256-XB2vczsE6YWa/cO9h8xIEYDuD4i1wJRrFv3skxl1+3k=";
     };
   };
+  lsof = {
+    pname = "lsof";
+    version = "4.99.7";
+    src = fetchurl {
+      url = "https://github.com/lsof-org/lsof/archive/refs/tags/4.99.7.tar.gz";
+      sha256 = "sha256-usGwrLxQrt5C/Jff+qCwR16Xlz42pjUd5fNJxhVa/Gg=";
+    };
+  };
   lua = {
     pname = "lua";
     version = "5.5.1";
