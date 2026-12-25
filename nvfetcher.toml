@@ -97,6 +97,10 @@ src.webpage = "https://deb.debian.org/debian/pool/main/d/debianutils/"
 src.regex = 'debianutils_([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.xz'
 fetch.url = "https://deb.debian.org/debian/pool/main/d/debianutils/debianutils_$ver.tar.xz"
 
+[debug-cmds]
+src.manual = "63253fa28ee14e83e23211c5ba6c8333f068d7e0"
+fetch.url = "https://github.com/aalx0451/debug_cmds/archive/$ver.tar.gz"
+
 [diffutils]
 src.webpage = "https://mirrors.kernel.org/gnu/diffutils/"
 src.regex = 'diffutils-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.xz'

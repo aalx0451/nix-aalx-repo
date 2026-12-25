@@ -299,6 +299,21 @@
         },
         "version": "5.25"
     },
+    "debug-cmds": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "debug-cmds",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-PtY+rTv+0EMvho8e2qEvuBvN1xCUWfZV9T8HeOM9cFM=",
+            "type": "url",
+            "url": "https://github.com/aalx0451/debug_cmds/archive/63253fa28ee14e83e23211c5ba6c8333f068d7e0.tar.gz"
+        },
+        "version": "63253fa28ee14e83e23211c5ba6c8333f068d7e0"
+    },
     "diffutils": {
         "cargoLock": null,
         "date": null,

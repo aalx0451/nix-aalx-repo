@@ -166,6 +166,14 @@
       sha256 = "sha256-LLq7+JjSLxGN3Ur9ubOU1w7mbzobJZHNfxJ+TxKwwWc=";
     };
   };
+  debug-cmds = {
+    pname = "debug-cmds";
+    version = "63253fa28ee14e83e23211c5ba6c8333f068d7e0";
+    src = fetchurl {
+      url = "https://github.com/aalx0451/debug_cmds/archive/63253fa28ee14e83e23211c5ba6c8333f068d7e0.tar.gz";
+      sha256 = "sha256-PtY+rTv+0EMvho8e2qEvuBvN1xCUWfZV9T8HeOM9cFM=";
+    };
+  };
   diffutils = {
     pname = "diffutils";
     version = "3.12";
