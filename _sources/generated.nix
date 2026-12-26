@@ -527,6 +527,14 @@
       sha256 = "sha256-yuFJ1C+ETlGF2MgdfbOROo+iFMZfhSIAqdiWtGivFkw=";
     };
   };
+  mobileterminal = {
+    pname = "mobileterminal";
+    version = "6870fa6426bc6e1655adf657b9921bd1df7cedbd";
+    src = fetchurl {
+      url = "https://github.com/aalx0451/mobileterminal/archive/6870fa6426bc6e1655adf657b9921bd1df7cedbd.tar.gz";
+      sha256 = "sha256-Arz6x720eAg/fArQ5DADz+O5f9GTu+D+02vwdqZm+Tk=";
+    };
+  };
   mpc = {
     pname = "mpc";
     version = "1.3.1";
