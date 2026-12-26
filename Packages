@@ -1,0 +1,4002 @@
+Package: 7zz
+Architecture: iphoneos-arm
+Version: 26.06-1
+Priority: optional
+Section: Archiving
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 2128
+Provides: 7zip, p7zip
+Filename: ./debs/7zz_26.06-1_iphoneos-arm.deb
+Size: 1333702
+MD5sum: 7276ea2890fffea36dafdbde92c09179
+SHA1: 950caa40931fbaf766fbbe8195ed2971f5d33fb3
+SHA256: 219ac690739928151cb0a0198b16ea8784b0b70d7b2ffe14b104dac2690d3d4f
+SHA512: 953739a22af83a9ec2dc0bbeadbeccbec3717b61724ccb4a08ebd7c808c32460213451b0204fb079972062a88ec9723f02d4c737fd7eb07df6fcb2e355be2962
+Homepage: https://7-zip.org/
+Description: 7-Zip file archiver with high compression ratio
+ Command-line 7-Zip archiver (7zz) supporting 7z, xz, bzip2, gzip, tar,
+ zip, and many read-only archive formats.
+Name: 7-Zip
+
+Package: aalx-repo-izer
+Architecture: iphoneos-arm
+Version: 1.0-2
+Priority: optional
+Section: Packaging
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 28
+Filename: ./debs/aalx-repo-izer_1.0-2_iphoneos-arm.deb
+Size: 1002
+MD5sum: 0014514b206f69a2ede293a586894a18
+SHA1: 3361137a0ccd086b939413aba8d592b89ef1e685
+SHA256: f88dd2e75e0e491a26e9ae32c0d50855800fc099b51cbc84ac38095026af7dcd
+SHA512: 5173d2d452a184782cfe1de144d2803f928e2bbeae0eb85ae76095d731108dc0a773254b5625dced1e36dccacbca10b6003c55ce3ff16e504637bc3103468347
+Homepage: https://github.com/aalx0451/nix-aalx-repo
+Description: Configure aalx0451's repo source and pin it to maximum APT priority
+ Installs a deb822 APT source list and preferences pin giving
+ aalx0451's repo priority 1001 so its packages are preferred.
+Name: aalx0451's Repo Pin
+
+Package: adv-cmds
+Architecture: iphoneos-arm
+Version: 153-1
+Priority: standard
+Section: Utilities
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 1116
+Depends: perl
+Filename: ./debs/adv-cmds_153-1_iphoneos-arm.deb
+Size: 286546
+MD5sum: b15eaaf28e8548c6854efff91faae9cc
+SHA1: 55f9bda6d61ca44508b9ab777f58ac6ec18fdf76
+SHA256: 4d3b079a50b21083f7261679cb3b406c02c64cd06e159b2d8a4e3dd3bd16de0c
+SHA512: fac5280d786cf4963756c845861234ce3b334c43db6b513d9fc9f648dea0cb1262b96ff4937a837d5478779f47e829db7eef6074b17167bc335ffa2b383c8dde
+Homepage: https://github.com/apple-oss-distributions/adv_cmds
+Description: Apple advanced CLI utilities (locale, localedef, ps, whois)
+ Selected utilities from Apple's adv_cmds distribution: cap_mkdb, colldef,
+ finger, gencat, last, locale, localedef, lsvfs, mklocale, ps, and whois.
+Name: Advanced Commands
+
+Package: apt
+Architecture: iphoneos-arm
+Version: 3.3.9-5
+Priority: important
+Section: Packaging
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 68400
+Depends: libssl60, liblz4-1, libzstd1, libxxhash0, libjson-c5, dpkg
+Filename: ./debs/apt_3.3.9-5_iphoneos-arm.deb
+Size: 38111944
+MD5sum: e98fa82fa364e3097b68cbb2d97fb3c8
+SHA1: cd494e58eb4bf069158388020fcfb0d9054207cc
+SHA256: ef9f1ebed1604a1ef95cf3e43f86c18425f8c42e1440d32871bafc3fbd48f027
+SHA512: d23bcca6fa586e5a159b44faf3886b871a291bbbf424420333a07101fa16beef614d1d14aa4ea7ee1f5ea3314e4af3a6bbb0f9da91c5574378f8f3d47df7c10f
+Homepage: https://salsa.debian.org/apt-team/apt
+Description: Advanced Package Tool for Debian packages
+ Command-line interface for searching, installing, upgrading, and removing
+ Debian packages (apt, apt-get, apt-cache, apt-mark, apt-config).
+Name: APT
+
+Package: autoconf
+Architecture: iphoneos-arm
+Version: 2.73-1
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 3628
+Depends: m4
+Filename: ./debs/autoconf_2.73-1_iphoneos-arm.deb
+Size: 997650
+MD5sum: ff06b8889c06938da7d4dd83d2c34311
+SHA1: 431d8e95075ed44e7665ce7b24bc7c465340103d
+SHA256: f7578d4664f5ccf9aff59468c10e8e9a6f110f6794563555c3a042c34009fdf8
+SHA512: f32dba48553cba05025d037b53f78ac201143143a5a56e671133af89614a6b97050f9d59ae66b0530ca02a33ab5b5a6c3dba617be615b5527f8ec35792e965df
+Homepage: https://www.gnu.org/software/autoconf/
+Description: Automatic configure script generator
+ Generates portable POSIX shell configure scripts from template files to
+ adapt source packages to Unix-like systems without requiring GNU Autoconf.
+Name: Autoconf
+
+Package: automake
+Architecture: iphoneos-arm
+Version: 1.20-1
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 2612
+Depends: autoconf
+Filename: ./debs/automake_1.20-1_iphoneos-arm.deb
+Size: 723556
+MD5sum: bd1e38bd96bb7e373cb56f84e2ec6c1e
+SHA1: 2eb60a961224d10d15f4636070bb2f1c03f98991
+SHA256: 0d5f94cd025bd96f461c502a18f081973f8c25bc53f6a6f7a17231184ce22102
+SHA512: 329bd7a7828bd5cd3e5322881312cb7f264b0f5dd2855c1aa070d12e196ea9d78380c3c4b5184d3b29d8a5c6de929533b2631c063e6bbe8ed519a2121a78c4c4
+Homepage: https://www.gnu.org/software/automake/
+Description: Tool for generating GNU Standards-compliant Makefiles
+ Generates Makefile.in files from concise Makefile.am descriptions for use
+ with Autoconf configure scripts.
+Name: Automake
+
+Package: bash
+Architecture: iphoneos-arm
+Version: 5.3-4
+Priority: required
+Section: Terminal_Support
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 6588
+Depends: ncurses
+Filename: ./debs/bash_5.3-4_iphoneos-arm.deb
+Size: 2261330
+MD5sum: b08a2f485ec37b915f83005ce29ca000
+SHA1: 7b1abf6a072143239a50f949225589233677a264
+SHA256: f75bd3bb23df240bf263fa06bdb294ae45364aaf060c7c9b7b8b6ee5f2ac94bc
+SHA512: 5182c8b5764fb2ff77774b66c2de34a6c449b3b3f6592c190f1d88f584d4ea2ec92d5d57dd8420627275ca31a9bf2342b43f0a89179ec247a9bea0eed00071c8
+Homepage: https://www.gnu.org/software/bash/
+Description: GNU Bourne-Again SHell
+ GNU Bourne-Again SHell providing interactive line editing, job control,
+ shell functions, and POSIX sh compatibility.
+Name: GNU Bash
+
+Package: bc
+Architecture: iphoneos-arm
+Version: 1.08.2-1
+Priority: standard
+Section: Utilities
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 332
+Depends: libreadline8, ncurses
+Filename: ./debs/bc_1.08.2-1_iphoneos-arm.deb
+Size: 99188
+MD5sum: 32f5c1fb1d31d9aa6184adc9f8655e10
+SHA1: 753a1474cbde2e2b9cc9fa5a4c37529c239d2c33
+SHA256: 1795c8d7b9e87dbb2ff0ebfa2cb3a3151206cf5283050f544cb6fd2bda02d474
+SHA512: 8f4bfdd83c10dbb06ebe13dba86a191c153fb7644a4ba38d7f17c20997c9d231a849d903df39193fdd15456fd3295faace52d86c461f0187a080faf5d350ca5a
+Homepage: https://www.gnu.org/software/bc/
+Description: GNU arbitrary-precision calculator language
+ Interactive arbitrary-precision numeric processing language (bc) and
+ reverse-polish desktop calculator (dc) with Readline editing support.
+Name: GNU bc
+
+Package: bison
+Architecture: iphoneos-arm
+Version: 3.8.2-1
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 3676
+Filename: ./debs/bison_3.8.2-1_iphoneos-arm.deb
+Size: 1488456
+MD5sum: c1318698ab45d95195bb73900cea356d
+SHA1: cc4485a5cff3060d17a2d5307aee968d7bfe8160
+SHA256: 3ab13a9c922ce7fecd5e1c076d181e9b5206a94bcea72274025f6cc7754eff75
+SHA512: 636f7776cf9b987665b3349e06e74f33fd139cab62105dae6166985504c4465710aca9f71d86764fbd17c701978b9c1aa6f74c5efe927cf75e361a0f0711a0e9
+Homepage: https://www.gnu.org/software/bison/
+Description: GNU parser generator (yacc replacement)
+ General-purpose LALR(1), IELR(1), and GLR parser generator compatible with
+ traditional yacc grammars.
+Name: GNU Bison
+
+Package: bzip2-dev
+Architecture: iphoneos-arm
+Version: 1.0.8-1
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 84
+Depends: bzip2
+Filename: ./debs/bzip2-dev_1.0.8-1_iphoneos-arm.deb
+Size: 35958
+MD5sum: 2fef78a1725d73d95f8c196b9ee08108
+SHA1: b79746944c1af884252db30fdb7c6ff19db64f79
+SHA256: 173405a8e1d9217e263585d3b8a218cb3ecc48e78d167607c25926eb5c037bc0
+SHA512: c60b643e82ba3e446cdca19c8f3697273a9c7fba40bf66b8d19024831bd3fdcaef12a93fb8d9473a239a55bde6237422acbd3fb4b5cbb7b6a474e554c74baa4a
+Homepage: https://sourceware.org/bzip2/
+Description: Development files for bzip2
+ Contains headers, static libraries, and development files for building
+ software against bzip2.
+Name: bzip2 (development files)
+
+Package: bzip2
+Architecture: iphoneos-arm
+Version: 1.0.8-1
+Priority: standard
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 496
+Provides: bzip2-dev
+Filename: ./debs/bzip2_1.0.8-1_iphoneos-arm.deb
+Size: 150896
+MD5sum: f9a181d6ca85cfc98eed7fbc02db65c7
+SHA1: 8823d40c2301fc62cd51bc21e0ddab8e9583a5b7
+SHA256: 92e1a4dfe994cd7cb43fa05b8c53d96fdc356348dcc610ce1a7b3fd02dcd9835
+SHA512: 679ac360167e4d2442e304327632b4578a6a558bc3ff4394319a41b51e111753cbdff12e5ca3ef859854155e44044be855e6a310fe5d5edb44a937e775d9b351
+Homepage: https://sourceware.org/bzip2/
+Description: Block-sorting file compressor and decompression tools
+ High-quality lossless compressor based on the Burrows-Wheeler transform.
+ Includes bzip2, bunzip2, bzcat, and helper scripts for compressed archives.
+Name: bzip2
+
+Package: ca-certificates
+Architecture: iphoneos-arm
+Version: 20261203-1
+Priority: important
+Section: Security
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 408
+Filename: ./debs/ca-certificates_20261203-1_iphoneos-arm.deb
+Size: 218442
+MD5sum: 9376be6bf3956ab8f48706af8c8e1c36
+SHA1: 919bc51bd2c4ea8340b5f141d3be1d41ff38da35
+SHA256: 34f543ab8a888b5d4584e0ea574c9c632d94c2964d2bb4ac4424297f1aa1a55b
+SHA512: 95e67f308b81ea1a8e744bc325168c6d5541497019505ec128db92d04e5fe445e518dc362e3fcd7b7ddac0eaba01f7b3360e2cfddb425bd8cfd2ad601d3f558f
+Homepage: https://curl.se/docs/caextract.html
+Description: Common Mozilla root CA certificates bundle
+ Mozilla root CA certificate bundle extracted from NSS and installed under
+ /etc/ssl/certs/ca-certificates.crt for TLS clients and libraries.
+Name: CA Certificates
+
+Package: chicken-dev
+Architecture: iphoneos-arm
+Version: 6.1.0-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 5440
+Depends: libchicken
+Filename: ./debs/chicken-dev_6.1.0-2_iphoneos-arm.deb
+Size: 2373760
+MD5sum: f3f7ef42ef83197bd985094dffe2dce3
+SHA1: a0017cc1463391cfe16ff9eb969a8a3475b3482c
+SHA256: 91ba5d2ac5ae05d093debcf56beed56ed6b06f23437ab61a545305a01b619ad1
+SHA512: 0066f38dc6673d246a96de2dca069fee05f1a029acf3f83abc238f39b7c91068e90221cbaea100af74a46a825a2da12ce00b5f8cce1b614038b3f808d7e9380a
+Homepage: https://call-cc.org/
+Description: Development files for CHICKEN Scheme
+ Contains headers, static libraries, and development files for building
+ software against CHICKEN Scheme.
+Name: CHICKEN Scheme (development files)
+
+Package: chicken
+Architecture: iphoneos-arm
+Version: 6.1.0-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 6596
+Depends: libchicken
+Filename: ./debs/chicken_6.1.0-2_iphoneos-arm.deb
+Size: 1627546
+MD5sum: c2e9090234afedb7369b90b98fc57cbd
+SHA1: 143e12f07c931de47701df1d67c4732c3a2ae1a6
+SHA256: 046f3d7cb6fc9c5054a63000fb4d99e5ff149ff27d7d992913e176b974fecf14
+SHA512: 147022ca1aeee401676ab8171116ce1c7d1a097c3f7264b4d12761af2d294068c2c1ef436acbd41c7f7027d6da61b1bafd804acec2c6f84943b3257a23d35d0f
+Homepage: https://call-cc.org/
+Description: Scheme compiler targeting C
+ R5RS/R7RS Scheme compiler and interpreter that translates Scheme code into
+ portable C, including the csi REPL and csc compiler driver.
+Name: CHICKEN Scheme
+
+Package: coreutils
+Architecture: iphoneos-arm
+Version: 9.13-3
+Priority: required
+Section: Utilities
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 13436
+Provides: coreutils-bin
+Depends: libgmp10
+Replaces: coreutils-bin
+Filename: ./debs/coreutils_9.13-3_iphoneos-arm.deb
+Size: 5186992
+MD5sum: 9cd8bb66bb454b4c411507f25c16b041
+SHA1: 129d96de59b83528b96966808c9d949133cb136e
+SHA256: aab1b070cd1343c9b1ed7d8f05f17a0d88f85bf7795aeb14cb9aacaec4175ee2
+SHA512: 338cdf81b491c333ebd51cbd7d9563ce087edc7231c544033860e652269ace95de9063dcd028e4dcc0cd759c5cd19027d0140f81b209e9f8369d227c9294619e
+Homepage: https://www.gnu.org/software/coreutils/
+Description: GNU core file, shell, and text utilities
+ Essential GNU command-line utilities for file, shell, and text manipulation.
+Name: GNU Core Utilities
+
+Package: cronie
+Architecture: iphoneos-arm
+Version: 1:1.8.0-1
+Priority: important
+Section: Administration
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 348
+Provides: cron, cron-daemon
+Depends: libpam2
+Filename: ./debs/cronie_1:1.8.0-1_iphoneos-arm.deb
+Size: 74426
+MD5sum: ca58247b81f9a8c3229379f7f7261b58
+SHA1: 60c260784ddb5be6c270a49f782b1b3626b5f05c
+SHA256: d20b387e16bc8673a6e0446ffcc792a329ca23346e07b317d5c3b301d121457c
+SHA512: 179afacebdd973c6ea5aa34b98c6c95e703d27d7f74563c8b19c2cf8602dcb56d71fcca4aaf1db85f7735cc151ee23b4471e3c049280e68bb943b38b89b315e5
+Homepage: https://github.com/cronie-crond/cronie
+Description: Cron daemon and crontab utility
+ Schedules recurring commands using standard crontab syntax with crond and
+ crontab utilities.
+Name: Cronie
+
+Package: curl-dev
+Architecture: iphoneos-arm
+Version: 8.24.0-4
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 1540
+Depends: libcurl4
+Filename: ./debs/curl-dev_8.24.0-4_iphoneos-arm.deb
+Size: 685016
+MD5sum: 1d38725fa8b5afb4a45f2417fe84a315
+SHA1: 829dc15367822dbebe22fe99c9d4b0b07ac85712
+SHA256: 40d8917bd7198a7995b4892db4ca5857d8d9e2bc614c8f2498b1810e2b596e38
+SHA512: 5a861f12e9066e0c02bbd2a8867ebaf8d0a6e85f347047e82e000ca54bd9120b8536925c2da6e0123c47eec63b5546f1e87d090b0af420917cd74e603118eef6
+Homepage: https://curl.se/
+Description: Development files for cURL
+ Contains headers, static libraries, and development files for building
+ software against cURL.
+Name: cURL (development files)
+
+Package: curl
+Architecture: iphoneos-arm
+Version: 8.24.0-4
+Priority: optional
+Section: Networking
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 232
+Depends: libssl60, libssh2-1, libnghttp2-14, libzstd1, libcurl4
+Filename: ./debs/curl_8.24.0-4_iphoneos-arm.deb
+Size: 98418
+MD5sum: 96ef41cdc031078bd0a4d79be2ff4042
+SHA1: 052ddee0fe29e9966ec9614bc1e27ddf76dc5ade
+SHA256: a90257bb5c563c85d09ed8198032e44966c2db77d72007b598ab772f8e46d83f
+SHA512: b910b4d9943a5e76df0969add2451979adc8784193d81f94627ce0870f18e862dc8138b1ed4c8ead0c2126add8c53b25b700c405f32d4bc46cbee1c9ab81fbff
+Homepage: https://curl.se/
+Description: Command-line tool for transferring data with URLs
+ Supports HTTP/HTTPS (with HTTP/2 via nghttp2), FTP, SFTP/SCP (via libssh2),
+ and more using LibreSSL for TLS. The shared library lives in libcurl4.
+Name: cURL
+
+Package: cydia-lproj
+Architecture: iphoneos-arm
+Version: 1.2.0-2
+Priority: optional
+Section: Packaging
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 448
+Provides: org.thebigboss.russiancydia
+Conflicts: org.thebigboss.russiancydia
+Replaces: cydia, org.thebigboss.russiancydia
+Enhances: cydia
+Filename: ./debs/cydia-lproj_1.2.0-2_iphoneos-arm.deb
+Size: 76314
+MD5sum: 94298ea897e8ecc89ba8a088743fa83a
+SHA1: b781c4d3c0ba0f7e12c96baf4184c48913d90164
+SHA256: cc8daf281594553cd60a82592c66ef2083e145e05a4feb362c0ac1fadbc2fc8d
+SHA512: ec1a2a2c937d88ea15c376a86fbd207da8e6af70d490884fa49846326ba50a1c149c8d532b082c10d18307bb417fb90ca17b15303d328125c78e1a61fb225a49
+Homepage: https://github.com/aalx0451/cydia
+Description: Languages and translations for Cydia
+ Localization resource bundles (.lproj) for the Cydia package manager UI.
+Tag: purpose::uikit, cydia::essential, role::enduser
+Name: Cydia Translations
+Author: Jay Freeman (saurik) <saurik@saurik.com>
+
+Package: cydia
+Architecture: iphoneos-arm
+Version: 1.2.0-2
+Priority: optional
+Section: Packaging
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 5780
+Provides: bigbossbetarepo, cydia-sources
+Depends: cydia-lproj (>= 1.1.10), uikittools (>= 1.1.4), apt, ca-certificates, darwintools, debianutils, dpkg, libssl60, liblz4-1, sed, shell-cmds, system-cmds, libxxhash0, libzstd1
+Conflicts: bigboss, bigbossbetarepo, com.sosiphone.addcydia, cydia-sources, ispazio.net, modmyifone, ste, yellowsn0w.com, zodttd
+Replaces: bigboss, bigbossbetarepo, com.sosiphone.addcydia, cydia-sources, ispazio.net, modmyifone, saurik, ste, yellowsn0w.com, zodttd
+Filename: ./debs/cydia_1.2.0-2_iphoneos-arm.deb
+Size: 2729742
+MD5sum: 1badeec69a987bee392d55285f07f7cf
+SHA1: 27049d2d9ddcd9372665bafcacbfa1f648de9464
+SHA256: 2fc13714ac7f899a929baf1921a81a2f32b9c121fcf3d714ec3f0c557e55258d
+SHA512: 05807795c5241e0ae688017d0fbc57e591ef4caa07c50dbd82cd79020c3c6a34abae5805beed2c5dae9245707a6ae78ef9a8de68dab6e45307387a2765d56a49
+Homepage: https://github.com/aalx0451/cydia
+Description: Graphical front-end for APT on iOS
+ Graphical package manager for browsing, installing, and managing APT
+ packages and repositories on iOS.
+Tag: purpose::uikit, cydia::essential, role::enduser
+Name: Cydia Installer
+Author: Jay Freeman (saurik) <saurik@saurik.com>
+
+Package: darwintools
+Architecture: iphoneos-arm
+Version: 1.0-1
+Priority: required
+Section: Administration
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 64
+Filename: ./debs/darwintools_1.0-1_iphoneos-arm.deb
+Size: 2840
+MD5sum: c735683a532ab11a67b22b99b8e5bbe6
+SHA1: 2ce12932cec65c8132f51cca7cf31a1c79cf587b
+SHA256: 809bd2d194ca0bf5019d735b95ce85f96add532067670391bfdaae7d80f5404b
+SHA512: fba4f3b7ec5e7848bc0e3976bf4e05f538ab569de5ac639205c1cc947dcf348077a5fb35db831e7d72b2e41997c0b3bfb0fcb1cdd4d4334ae5050b1768bb483d
+Description: Darwin system version utility (sw_vers)
+ Provides sw_vers to print Darwin/iOS product name, version, and build
+ identifier.
+Name: Darwin Tools
+
+Package: dash
+Architecture: iphoneos-arm
+Version: 0.5.13.6-1
+Priority: optional
+Section: Terminal_Support
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 244
+Filename: ./debs/dash_0.5.13.6-1_iphoneos-arm.deb
+Size: 92316
+MD5sum: 20b15b43a127caddf635b7159ee49929
+SHA1: d10ff7910dbba073e826cf5280dae8e8dea9caf7
+SHA256: f590d53bf18183f3778bb8f69f4ab35fdb0232feb340ba9b96df1f1bc21acd67
+SHA512: afd0dbb5c1ddac8e2b870df801d22a79850178e5f6dd4959b8b287fd2ac324a74a2301b4ddee775df8037b24a06393457a5cecf354e0168fdf0b612e8c1f38bb
+Homepage: http://gondor.apana.org.au/~herbert/dash/
+Description: POSIX-compliant Almquist shell
+ Minimal, fast POSIX-compliant shell derived from the NetBSD Almquist shell
+ (ash), suited for running system and build scripts with low overhead.
+Name: Dash
+
+Package: debianutils
+Architecture: iphoneos-arm
+Version: 5.25-1
+Priority: required
+Section: Utilities
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 244
+Filename: ./debs/debianutils_5.25-1_iphoneos-arm.deb
+Size: 25580
+MD5sum: 1fe3af0ff2feacf4290bc3e650b6ecd6
+SHA1: b3a9351fd0e9b8f0d2d40a80b9bd2d4f0a526f7c
+SHA256: 2aaec5a98e9b15f13f87057af7728c41c68c6f48ad41aabcc64463252374f1ed
+SHA512: 0eb9f4c03e672e9acbb9191a6733b1e80353b1506c9f95b3984c56c11d53a05414d23499b92de3ced5b5bc5151a64cdee3c45a7eb006b1c9572d7f53f9c8fe39
+Homepage: https://tracker.debian.org/pkg/debianutils
+Description: Miscellaneous utilities specific to Debian
+ Small utilities primarily used by Debian packaging and maintainer scripts,
+ including run-parts, tempfile, savelog, and ischroot.
+Name: Debian Utilities
+
+Package: debug-cmds
+Architecture: iphoneos-arm
+Version: 29.1-1
+Priority: optional
+Section: Utilities
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 516
+Filename: ./debs/debug-cmds_29.1-1_iphoneos-arm.deb
+Size: 61734
+MD5sum: cec15fff56f6d57421dfbdd75c6a620f
+SHA1: f861f9822b1da4b74e261fb0c40870d62a1082a6
+SHA256: fe1a214439b7d64cd1bbb332c723a126460b39d16af788a8e506544c87d7a77e
+SHA512: bf7b2c053ad3c5af84d1d74207f75b9694aa86a0a71f798daedfb67f6089d28d5d31c76acd09f708d22ae016ebe05aa37d01f5d97947ae04b68104d31ebfca95
+Homepage: https://github.com/aalx0451/debug_cmds
+Description: Reimplemented Apple internal iOS utilities
+ Collection of reimplemented Apple internal command-line utilities for iOS:
+ LaunchApp, MobileActivationTool, lwvm, mean, mobile_install, setbright,
+ timetool, and uialert.
+Name: Debug Commands
+Author: Polina Sireneva <aalx2176@gmail.com>
+
+Package: diffutils
+Architecture: iphoneos-arm
+Version: 3.12-1
+Priority: required
+Section: Utilities
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 712
+Filename: ./debs/diffutils_3.12-1_iphoneos-arm.deb
+Size: 233224
+MD5sum: 4eeefa48c4aeb9c602c8dec0b19b717f
+SHA1: a64724bc8e5a5f48bea23f997be2882b1152ed5c
+SHA256: 870c087630a1e20a59ef087d87f4944872e4ba78f50a0eb45862d5aa97eb77f9
+SHA512: 4c2979bd80b0711965ff42e8f41d5e73b0cc47836418def308898b79e0fa56b97c013f8ed3cfdf0929c00e7ce9c04999ffd7b51d5ef817c3de6ba73ede611423
+Homepage: https://www.gnu.org/software/diffutils/
+Description: File comparison utilities
+ Tools for comparing files and directories: diff, diff3, sdiff, and cmp.
+Name: GNU Diffutils
+
+Package: dpkg
+Architecture: iphoneos-arm
+Version: 1.23.12-3
+Priority: required
+Section: Packaging
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 17824
+Depends: diffutils, gzip, libmd0, tar
+Filename: ./debs/dpkg_1.23.12-3_iphoneos-arm.deb
+Size: 8597754
+MD5sum: b0148a160a56a792ecfdb57e88dccc7f
+SHA1: 788b71eb1539d171dc57ae8e22d59c308d145786
+SHA256: e60a01fa9721a8986e1d5e24ca3eb34d1f7309e3ee27c6ee28363e5622c681d3
+SHA512: 851467f56d4f9cfa881e634122b6ee81caf757990b09a0f171513b931f01b5181780b6d111c292d65c0c5ffc63b83a1cadb4cf39dfc7e246ea57707f1c02e68c
+Homepage: https://wiki.debian.org/Teams/Dpkg
+Description: Debian package management system
+ Core Debian package manager providing dpkg, dpkg-deb, dpkg-query,
+ dpkg-split, and dpkg-trigger for installing and inspecting .deb archives.
+Name: dpkg
+
+Package: ecl-dev
+Architecture: iphoneos-arm
+Version: 26.5.5-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 1100
+Depends: libecl26
+Filename: ./debs/ecl-dev_26.5.5-2_iphoneos-arm.deb
+Size: 209806
+MD5sum: 88ea488547b13944734db20887ee1f43
+SHA1: 7a4dd28748fe7594620ff6b3dd339c946b8d82c2
+SHA256: 28d4fd38f77d10937109d8376f26b3ede9ce2df2b286cc6ebe46b14bd943083d
+SHA512: e5464d23e3e9bb0d514d3d3f5d565de6ea16b7b6bbf62c7be6985cf480177676709ef17b1f9658be647b3b7134082a28638a1b9571c0d933efdb9a97b8351cf3
+Homepage: https://ecl.common-lisp.dev/
+Description: Development files for ECL
+ Contains headers, static libraries, and development files for building
+ software against ECL.
+Name: ECL (development files)
+
+Package: ecl
+Architecture: iphoneos-arm
+Version: 26.5.5-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 6356
+Depends: libffi8, libgmp10, libecl26
+Filename: ./debs/ecl_26.5.5-2_iphoneos-arm.deb
+Size: 2196232
+MD5sum: aff0778d5df1144bc5e090209958474f
+SHA1: c90eb6ceb5b141d7e8e16f914ca341f22c008bcf
+SHA256: 68789cd48ad0d1671bc67f46de25455f5baf3b14751ac543543ac19c0b2074ce
+SHA512: 906895e449d0d2c7927405a218699688d468be915e693eebd2c42985de851a062789a0597e4dca6df22ce4b93783a4835e75907341c8fa049931f053e3e7a069
+Homepage: https://ecl.common-lisp.dev/
+Description: Embeddable Common Lisp compiler and runtime
+ ANSI Common Lisp implementation designed to be embedded in C applications
+ or used standalone as an interpreter and C-based native compiler.
+Name: ECL
+
+Package: emacs
+Architecture: iphoneos-arm
+Version: 31.1-1
+Priority: optional
+Section: Text_Editors
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 97716
+Depends: ncurses, libgnutls30, libgmp10
+Conflicts: com.mc.emacs
+Filename: ./debs/emacs_31.1-1_iphoneos-arm.deb
+Size: 31822038
+MD5sum: 84dd40b7305f83b2ccb9a338b6f25a81
+SHA1: cb68b28d17af82af98a6e7df31b7becb09c98426
+SHA256: 0e34fde811341848b7984d8b7c5764c2fec7f1ca0f31966d22d71868e67b2794
+SHA512: ea4c732ec1d76099cdf7357a6d1bb483cbbcda70fa84153596cdd1468c3657bbc929817c4db16cc202e1230fa99fe05372eb0d64a34a66055156f90368b55fa6
+Homepage: https://www.gnu.org/software/emacs/
+Description: Extensible, customizable Lisp-based text editor
+ Powerful, self-documenting, extensible text editor and Lisp environment
+ configured for terminal use with byte-compiled Lisp libraries.
+Name: GNU Emacs
+
+Package: expat-dev
+Architecture: iphoneos-arm
+Version: 2.11.0-1
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 292
+Depends: expat
+Filename: ./debs/expat-dev_2.11.0-1_iphoneos-arm.deb
+Size: 115166
+MD5sum: 45a078eb4fe93e6511c8a41958668e58
+SHA1: bbd985ced35b1d2127376071a49faee1fea79391
+SHA256: 6e75c4fd7ee6422d38f81943a63303aad47d9f2f7350f938fee7fde0631f53f8
+SHA512: e2fb4aa70ad2b56d45de80e78e398bb8479725a3b620518165e75b7474ba73263c3e14febec138f9e644669e5490141bc2815d50f657762846a4aac69650aac9
+Homepage: https://libexpat.github.io/
+Description: Development files for Expat
+ Contains headers, static libraries, and development files for building
+ software against Expat.
+Name: Expat (development files)
+
+Package: expat
+Architecture: iphoneos-arm
+Version: 2.11.0-1
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 396
+Filename: ./debs/expat_2.11.0-1_iphoneos-arm.deb
+Size: 130610
+MD5sum: 0f9e7b4fff78edd9f969fc19ef4762d4
+SHA1: 471ba5d1487eab72978db5c2221016162e8b02a0
+SHA256: 6dfdffdd3040c05284547a4aaaa8b7893f3835262803ab9118de354943db0b41
+SHA512: 416ed0a568b7b56c44fe977c0fda8000c708a665628fd1d7a82a7c72f4bf3d056aab948373a785e71c4c7400f9a5633f070bebc4814b979658401769376f70f3
+Homepage: https://libexpat.github.io/
+Description: Stream-oriented XML parser library and xmlwf tool
+ Fast, non-validating C XML parser that notifies applications of document
+ structure via callbacks. Includes the xmlwf well-formedness checker.
+Name: Expat
+
+Package: file-dev
+Architecture: iphoneos-arm
+Version: 5.48-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 60
+Depends: libmagic1
+Filename: ./debs/file-dev_5.48-2_iphoneos-arm.deb
+Size: 6596
+MD5sum: 920e7504040465cbb1a8445c6e054718
+SHA1: cf161b7312eeb3331041acaf417d925dfdf84de3
+SHA256: 56105b42130164ebc3add5821091826dbdfeb404edaeac2a8dc4dc67cc05746a
+SHA512: f2ab7374f93a7f7e113c153f7dacd23557ba9e0e8a894ccda87080bad9b76d163e905485393adb9b1449dd9f80aeb609c4eda53183da44d8df299496ac36777d
+Homepage: https://www.darwinsys.com/file/
+Description: Development files for file
+ Contains headers, static libraries, and development files for building
+ software against file.
+Name: file (development files)
+
+Package: file
+Architecture: iphoneos-arm
+Version: 5.48-2
+Priority: standard
+Section: Utilities
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 10680
+Depends: libmagic1
+Filename: ./debs/file_5.48-2_iphoneos-arm.deb
+Size: 487328
+MD5sum: b45646b93ea32f66f0739dfcc2efe3f3
+SHA1: 175a76ec1c4d026c5d3d49ee54378325318e8138
+SHA256: c0fcaf76b793a0242f1a19831fcf232897c2530d4b9322755fe1f9a682f5d27e
+SHA512: eeaf638b6e2c717b27ec815ffb468c766fc561037efd8955550b02f9cd4a6be3eed99654ddcf0aae81cbef59043cb37aeb0bb5b2f90d862f84dda1fe4763cd88
+Homepage: https://www.darwinsys.com/file/
+Description: Utility for identifying file types by content
+ Determines file formats using magic tests and language heuristics rather
+ than filename extensions. The libmagic shared library lives in libmagic1.
+Name: file
+
+Package: findutils
+Architecture: iphoneos-arm
+Version: 4.11.0-1
+Priority: required
+Section: Utilities
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 7240
+Filename: ./debs/findutils_4.11.0-1_iphoneos-arm.deb
+Size: 3945216
+MD5sum: 8b2173961c122660045d1348ae12412a
+SHA1: 4eebe259eb766ee51befd4dbaa25ab2eb74aae70
+SHA256: e37aa80efef0ff950900c15bdc702d9f7325c068d2235325c678efb0faa6d683
+SHA512: 61242778621ad999f05a52d83331a24d0fa02fc19bae48462f81f0c1253aae009497ca9e7ced747cf6e888829c2b6668a1f10a1fa45cde7f07772b6b970b8084
+Homepage: https://www.gnu.org/software/findutils/
+Description: File search and locate utilities
+ Utilities for searching directory hierarchies and running commands over
+ matching paths: find, xargs, locate, and updatedb.
+Name: GNU Findutils
+
+Package: flex
+Architecture: iphoneos-arm
+Version: 2.7.26-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 1048
+Depends: m4
+Filename: ./debs/flex_2.7.26-2_iphoneos-arm.deb
+Size: 316310
+MD5sum: 01af86abb698ee2ddfa653f426678901
+SHA1: aff73647f20bbb2634f7563f15445bfc7b75ac8b
+SHA256: 217a071fd384c4fa30ca88d4d13c687addea40002ebf95dd5484ccbbce49a580
+SHA512: e6e7554b2d7673697511899b80b491a9ccfaba298e15f8f69e1016a60f3e30082ca648b08d3996d32e0406e38ab97e33bcabb8a0c97cc9c2f3222fb6c22ea539
+Homepage: https://github.com/westes/flex
+Description: Fast lexical analyzer generator
+ Tool for generating C/C++ lexical analyzers (scanners) from pattern rules
+ and associated actions.
+Name: Flex
+
+Package: gawk
+Architecture: iphoneos-arm
+Version: 5.4.2-1
+Priority: optional
+Section: Utilities
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 5200
+Depends: libgmp10, libmpfr6, libreadline8
+Filename: ./debs/gawk_5.4.2-1_iphoneos-arm.deb
+Size: 1660098
+MD5sum: 557c6712929657b80cb8ea7577c9f798
+SHA1: 453b68eff7596654c2c896bd37bc22b589957590
+SHA256: ae3e4181e155c5590de8dcb496a9e4280cadd56ac04ee07f1ca93edaf74665fc
+SHA512: 282d0985f30a3fbd1827791cdb45868236994771e6b37e65770a9ca37555d0cd59384cb3c96368351f456b4d49b5bbc5aed0f4b24bbedf898a0fe24fb63ce801
+Homepage: https://www.gnu.org/software/gawk/
+Description: GNU implementation of the AWK text-processing language
+ GNU AWK interpreter with POSIX compatibility and extensions for structured
+ text processing and field-based reporting.
+Name: GNU Awk
+
+Package: gettext-dev
+Architecture: iphoneos-arm
+Version: 1.0-4
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 1868
+Depends: gettext
+Filename: ./debs/gettext-dev_1.0-4_iphoneos-arm.deb
+Size: 703050
+MD5sum: ccd91cf60b6fc1f56d55e9b2cbe78806
+SHA1: b1b8c36660d6d876c09935749cdf282ab027143a
+SHA256: 6f153a967e8c5354e2a70af67d7cc587a465ca05081b5b48a1db2ffe100ae2bc
+SHA512: bd7c0df17b6395cc1621a3b04764e93a0ace35fea683c61fc013ffe530bb2666caea375a193881472c6a5ae811b752da92ed9193186371f1fb8ab6c8c8eb70b1
+Homepage: https://www.gnu.org/software/gettext/
+Description: Development files for GNU Gettext
+ Contains headers, static libraries, and development files for building
+ software against GNU Gettext.
+Name: GNU Gettext (development files)
+
+Package: gettext
+Architecture: iphoneos-arm
+Version: 1.0-4
+Priority: optional
+Section: System
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 57840
+Depends: libunistring5, ncurses
+Filename: ./debs/gettext_1.0-4_iphoneos-arm.deb
+Size: 19106674
+MD5sum: 16a904d01ba591d22cd34ed0527f697b
+SHA1: 5d22c8f81ed39f61e14dcdff9d0946e2db33c926
+SHA256: 58aed3524d92ed817d34a89965eae2a4b2b70e66c72a883fdaecc0ce9f5c881f
+SHA512: b21e65cb80d7e505d198a3df1db3d049fc7be708263696314b23598102b3f70231155efcd89abba1f518a669caad440e667b0c70e8327c0b1a2b51c83c10aacc
+Homepage: https://www.gnu.org/software/gettext/
+Description: Internationalization and localization utilities and library
+ GNU internationalization tools for extracting, merging, compiling, and
+ applying translated message catalogs.
+Name: GNU Gettext
+
+Package: git
+Architecture: iphoneos-arm
+Version: 2.98.0-1
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 37736
+Depends: libcurl4, libssl60, expat, libpcre2-8-0
+Filename: ./debs/git_2.98.0-1_iphoneos-arm.deb
+Size: 19503676
+MD5sum: 86d08bb20e08de429c40d97005f92624
+SHA1: dcbb259fb31260d659fd26f45e26909e871eb002
+SHA256: 4790b2162d330f543303eda4b8fad45943a52a01857bdd1ed51fd53790430857
+SHA512: 07635e8e050447f3e08800d8d79ff3a8aa5932045b5052a2d71041b38aa7dbe6ff5737f424691f9d80aba2e7a709b1a7ecf52e384e981fc8c440192b2bed8b68
+Homepage: https://git-scm.com/
+Description: Distributed version control system
+ Fast, scalable distributed version control system with HTTPS support via
+ libcurl and LibreSSL.
+Name: Git
+
+Package: glib-dev
+Architecture: iphoneos-arm
+Version: 2.82.5-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 3300
+Depends: libglib2.0-0
+Filename: ./debs/glib-dev_2.82.5-2_iphoneos-arm.deb
+Size: 389522
+MD5sum: 98e429de646473b536f054314a0daf76
+SHA1: b7b638697429a459e2825f918905a9954297a8f4
+SHA256: 1e8ae8791fee213b3d7c67ee991a82c7ad3e4bf2891646446158374e9cb145b9
+SHA512: 9949b2945c0e2b89ac5e78496f217201b628c7a1c1524556dcf7000f1af8d4d932505f92cd809d97453e5589bd3bb89e7acc70ac08d0a10df6bbae7bf0cbee26
+Homepage: https://gitlab.gnome.org/GNOME/glib
+Description: Development files for GLib
+ Contains headers, static libraries, and development files for building
+ software against GLib.
+Name: GLib (development files)
+
+Package: glib
+Architecture: iphoneos-arm
+Version: 2.82.5-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 1824
+Depends: libffi8, libpcre2-8-0, libglib2.0-0
+Filename: ./debs/glib_2.82.5-2_iphoneos-arm.deb
+Size: 298198
+MD5sum: ecb4d800e8b9495ae875e5e62e560693
+SHA1: 51a56df23655a7c1f00c121b8a2d11d29ad59579
+SHA256: dff20fd787fea933ac89327d33e9880aca750369cbf8f5765e817a004513fe53
+SHA512: 7aec7999d9cec162f6091a9d5d5d6ef94f1c75c1c01f33dc41e32cdb96e43abf4c2fa5d4875f29ce6e5c1af65e7f42270c92f18c4bb150eb4602596290070121
+Homepage: https://gitlab.gnome.org/GNOME/glib
+Description: Low-level core library for C applications
+ Portable C utility library providing data structures, event loops, threads,
+ and object system foundations (GObject, GModule).
+Name: GLib
+
+Package: gnupg
+Architecture: iphoneos-arm
+Version: 2.5.25-1
+Priority: optional
+Section: Security
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 27164
+Provides: gpgv
+Depends: libgpg-error0, libgcrypt20, libassuan9, libksba8, libnpth0, libreadline8, libgnutls30
+Filename: ./debs/gnupg_2.5.25-1_iphoneos-arm.deb
+Size: 18368964
+MD5sum: cdeaa344af3ac80002574d4a26a69293
+SHA1: 929cca011042bffd2bdca6d441f782145f9bfac9
+SHA256: eb86092a65c3ff15489b6d7b1b20f0635824d81690c0c4aea00a7ba4d9cf8e51
+SHA512: 4f79af8d39fbc730213fe17e4fe2757c7d861e4b0e902636a3cdff8080d31186bf7e47f8fe4bd768e7e1f9a870cfa536c1667fe28c13aca5864d89522db1caa4
+Homepage: https://www.gnupg.org/
+Description: GNU Privacy Guard for OpenPGP encryption and signing
+ Complete OpenPGP implementation for encrypting, decrypting, signing, and
+ verifying data and managing keys, including gpg, gpgv, and gpg-agent.
+Name: GnuPG
+
+Package: gnutls-dev
+Architecture: iphoneos-arm
+Version: 3.8.14-4
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 404
+Depends: libgnutls30
+Filename: ./debs/gnutls-dev_3.8.14-4_iphoneos-arm.deb
+Size: 66418
+MD5sum: ed35901ab0d767716891321bed810d65
+SHA1: a9018238c392f28a3522fca1b3de78b816a45c8f
+SHA256: 8a263783b40ffb7f92c8a9265c25c169c124287897c27d5d31f76c5137a94311
+SHA512: cb89750af1a446e079c3b13524c0b2d221e72d27663cbd2989c9d3814664d5fa167d09d8d3abce80aed38ab3f60886a832426bd63cea9fdfcb566e8683c62c0d
+Homepage: https://www.gnutls.org/
+Description: Development files for GnuTLS
+ Contains headers, static libraries, and development files for building
+ software against GnuTLS.
+Name: GnuTLS (development files)
+
+Package: gnutls
+Architecture: iphoneos-arm
+Version: 3.8.14-4
+Priority: optional
+Section: Security
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 1900
+Depends: libgmp10, libtasn1-6, libunistring5, libnettle9, libzstd1, libgnutls30
+Filename: ./debs/gnutls_3.8.14-4_iphoneos-arm.deb
+Size: 625468
+MD5sum: 29cc9dd17451aa5265465f45c14d5b16
+SHA1: 7968e656878de5a125fbe6280dcf94f39ac596a4
+SHA256: 6a9dda2513893b73e7c55c1ff1542bc517ef91ccd55d3911c991dc071c2471e4
+SHA512: 679fe50988b984a510435c368dbbc3312385842a3022aec97bd3a1378652bee0b513fe520fcafee836fcf177ba734ff9b65196843f2b3d87493d7c180adf2965
+Homepage: https://www.gnutls.org/
+Description: Transport Layer Security (TLS) command-line tools
+ Command-line utilities such as gnutls-cli, certtool, and psktool for TLS
+ and X.509 certificate inspection. The shared library lives in libgnutls30.
+Name: GnuTLS
+
+Package: grep
+Architecture: iphoneos-arm
+Version: 3.12-1
+Priority: required
+Section: Utilities
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 444
+Depends: libpcre2-8-0
+Filename: ./debs/grep_3.12-1_iphoneos-arm.deb
+Size: 172834
+MD5sum: 5076859fe88bbed2f54f60c1f1d13bba
+SHA1: f1675586abb2f74e72c46e73bcda0565a0cbc609
+SHA256: 0e68926b8e4cbb66f7dc6dfc87705f15ac9dce17dfd0ecab568985d3b1a76fbe
+SHA512: e7e15c4926f48a8c8fd1f222d4ada709ca4dfe9cfa2f4c1a1c96f89791fcebb38fe15f1563390b567760c3d7cdffa5e5039f7f090558cdf4359c11d5af005936
+Homepage: https://www.gnu.org/software/grep/
+Description: Search files for lines matching regular expressions
+ GNU grep, egrep, and fgrep utilities supporting basic, extended, fixed, and
+ Perl-compatible (PCRE2) regular expressions.
+Name: GNU Grep
+
+Package: gzip
+Architecture: iphoneos-arm
+Version: 1.15-1
+Priority: required
+Section: Archiving
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 316
+Filename: ./debs/gzip_1.15-1_iphoneos-arm.deb
+Size: 92412
+MD5sum: 2d8594d7c2b2af9ba0df57291beee91c
+SHA1: 6b1b5a203ffd145c2cf8fb1d04d5d43022320784
+SHA256: 003175a095e21a03b032b5838925bc9af334b27ae73ff2bbdb21cfc1fefc9891
+SHA512: e368a245f8237b1b41a5b6a4c0663c09060c857e77ae3ae7c16637fa336a985f013c7f6d353e272dce21d8cf28e6235244f90fb17a195d5e76289ee44afbdb90
+Homepage: https://www.gnu.org/software/gzip/
+Description: GNU file compression utility
+ Standard Unix lossless compression utility (gzip, gunzip, zcat) and
+ companion scripts for working with .gz files.
+Name: GNU Gzip
+
+Package: jq-dev
+Architecture: iphoneos-arm
+Version: 1.8.2-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 1216
+Depends: libjq1
+Filename: ./debs/jq-dev_1.8.2-2_iphoneos-arm.deb
+Size: 492360
+MD5sum: 91c02139e98555cd68ce003f18472d3e
+SHA1: 57a3a96e0092d96d6bc9ecd780a7e987dcf757c5
+SHA256: 67df82adfbc091a9e67cdd71c6bbd1b9f75e8f8c0e25eb1d1a44c63ae75551c4
+SHA512: 984ce3a35ed8b7765adf08530d2fdfc96754760b272f8d77ee1c0fa4ce635d3a9d3a562b1b6dcd2be705657bb0ac3b29d794ec6c7a76e397ecd40f7eb798bc72
+Homepage: https://jqlang.github.io/jq/
+Description: Development files for jq
+ Contains headers, static libraries, and development files for building
+ software against jq.
+Name: jq (development files)
+
+Package: jq
+Architecture: iphoneos-arm
+Version: 1.8.2-2
+Priority: optional
+Section: Utilities
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 268
+Depends: libjq1
+Filename: ./debs/jq_1.8.2-2_iphoneos-arm.deb
+Size: 69816
+MD5sum: 14791e315667391f8693a736c8e81741
+SHA1: d2309e112e30666867b957603ba4bcbfd27d354f
+SHA256: 3a733a7d2dc5fde9c1b8d44ad50ee66e0c1efb01c9453ec980b76607a7b977cb
+SHA512: 63935cd7a99f800ddc2042c22bb5f502f39bf942e99e1f6ef716e188685ee989e8477a43ed5064616cf7d81068515d4fbdc85dadfa3fdf456313f298b434c093
+Homepage: https://jqlang.github.io/jq/
+Description: Command-line JSON processor
+ Slices, filters, maps, and transforms structured JSON data with a concise
+ expression language. The shared library lives in libjq1.
+Name: jq
+Author: Stephen Dolan
+
+Package: ldid
+Architecture: iphoneos-arm
+Version: 1:2.1.5-procursus8-1
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 612
+Depends: libplist-2.0-12, libssl60
+Filename: ./debs/ldid_1:2.1.5-procursus8-1_iphoneos-arm.deb
+Size: 237018
+MD5sum: b997a20a7a08a69d5a8ada7c5f18f614
+SHA1: 9ea26468b5e94df785eefbe76d413c41fdc1b72d
+SHA256: 75d7cfbfab32e4b3aadcc408700dc7883b291c8b6b9d16bf6fd6109700d1ca37
+SHA512: 8bc28a845b0b1ac147889da12060f1bb921cb7e33d84e976b8e2a5aedcfcb47d3efacf3ec755dad0a51b086305c52bce2025d79f7465ab5ca6cdaa04d656461f
+Homepage: https://github.com/ProcursusTeam/ldid
+Description: Pseudo-codesign and manage entitlements in Mach-O binaries
+ Saurik/Procursus tool for inspecting and applying ad-hoc code signatures
+ and XML entitlements to Mach-O binaries on iOS.
+Name: Link Identity Editor
+
+Package: less
+Architecture: iphoneos-arm
+Version: 710-1
+Priority: important
+Section: Utilities
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 544
+Depends: ncurses, libpcre2-8-0
+Filename: ./debs/less_710-1_iphoneos-arm.deb
+Size: 217306
+MD5sum: ad984254eb0acd2fed1cc7365d708c42
+SHA1: 54faee5f9c108963d7488c2c2782cd81c6b0123c
+SHA256: aa861255f178f801fbc07f827adbd634df9a1731dd54c64f80186c85486d92c1
+SHA512: ca027defbb90d51186c483c4141a947526eead74ca6a73d4ebc68812507c7706475975db9f228d3b621e10b791ebc597d4e1fd64db1efa98d7bcecd56e857546
+Homepage: https://www.greenwoodsoftware.com/less/
+Description: Pager program similar to more
+ Terminal pager for viewing files and command output with forward and
+ backward scrolling, search, and regular-expression matching via PCRE2.
+Name: less
+
+Package: libapr-dev
+Architecture: iphoneos-arm
+Version: 1.7.6-3
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 892
+Depends: libapr1
+Filename: ./debs/libapr-dev_1.7.6-3_iphoneos-arm.deb
+Size: 220466
+MD5sum: 9df605d9798bda2e73234350ca6eecf9
+SHA1: 2b4a82f1cc193b3d44d70d38ed8bdebd9a03c1f7
+SHA256: e6ae3b51238392edc23b35722f038a38c12ced02053ec9eca1a0eee6e4ff05ca
+SHA512: 0dc9e45ad8d2e64bc14e1690b29dc5d7e200c47e0abc247f835b024563aea21c879256a5fb9582bda2d898a3113aacc63f38ce1d44d1947efeabc2102982704f
+Homepage: https://apr.apache.org/
+Description: Development files for Apache Portable Runtime
+ Contains headers, static libraries, and development files for building
+ software against Apache Portable Runtime.
+Name: Apache Portable Runtime (development files)
+
+Package: libapr-util-dev
+Architecture: iphoneos-arm
+Version: 1.6.6-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 588
+Depends: libaprutil1
+Filename: ./debs/libapr-util-dev_1.6.6-2_iphoneos-arm.deb
+Size: 155276
+MD5sum: e1e86e9bce1c03ca90fa77ebeb744b58
+SHA1: 70e9ffb454319e26cac3c50b9a3494eda0b3a389
+SHA256: 76a43db86f3364284fe33c0ef6eb7511227d8f1e1b03ebad163832585bca0be7
+SHA512: 2e9cef4fb82d6d05990926076452dda604bf01a028930085a4d0fce72859a66d64a3d62ecdf0b6619725cdd8017afba20b6015cce8025cd69edad14ec6a4970e
+Homepage: https://apr.apache.org/
+Description: Development files for APR-util
+ Contains headers, static libraries, and development files for building
+ software against APR-util.
+Name: APR-util (development files)
+
+Package: libapr1
+Architecture: iphoneos-arm
+Version: 1.7.6-3
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 568
+Provides: libapr, apr, apr-lib
+Replaces: libapr, apr, apr-lib
+Filename: ./debs/libapr1_1.7.6-3_iphoneos-arm.deb
+Size: 190150
+MD5sum: b23751ecd849490163562ff34472e677
+SHA1: cc1e9ab2f2872b9aeb90d5ef1091062cda65ec13
+SHA256: e2368588bf56af92df00ae443f92b1027f877a60a656f6892c77236114aeca93
+SHA512: df1b18d30fd4b635aaa9a0f60752d13b034134234d31b9ee9547525fb08b33728447a9ad9db3116b43d7a628368694e3d8e0e1b1bb29f4977aeaf6393ac65a01
+Homepage: https://apr.apache.org/
+Description: Platform abstraction library for Apache projects
+ Provides a consistent, platform-independent interface to OS services such as
+ files, networking, threads, memory pools, and process management.
+Name: Apache Portable Runtime
+
+Package: libaprutil1
+Architecture: iphoneos-arm
+Version: 1.6.6-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 2172
+Provides: libapr-util, apr-util
+Depends: libapr1, expat
+Replaces: libapr-util, apr-util
+Filename: ./debs/libaprutil1_1.6.6-2_iphoneos-arm.deb
+Size: 1449770
+MD5sum: bda8e701d321360dfb42ecefec914e65
+SHA1: f3912f14885f2eb9088f4f3080351c7a651cb687
+SHA256: dd97438dbdb8864f06663fa542d58c7c75d9befb7e91705e1a248584d86b8f65
+SHA512: 865c23d87b2b27b1da56e196d999c1e090dc7684ec3d301ad8fcc495c84b79248f4c97fa8520fc228bd723235de001c092a1e98b22a80888e4d6803966d18420
+Homepage: https://apr.apache.org/
+Description: Utility and data structure library for Apache Portable Runtime
+ Companion utility library for APR providing database, XML (Expat), crypto,
+ URI, and data-structure abstractions used by Subversion and Serf.
+Name: APR-util
+
+Package: libassuan-dev
+Architecture: iphoneos-arm
+Version: 3.0.2-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 76
+Depends: libassuan9
+Filename: ./debs/libassuan-dev_3.0.2-2_iphoneos-arm.deb
+Size: 10670
+MD5sum: b3e0262d0a9a8c6f943b29ba40c66156
+SHA1: 53c9da8265e79a4341499f5487fe1d5458f84b7a
+SHA256: d2ab855c406f6c006c030cf5deb6064930d9c2f479ae0939a4839c8192d03bd8
+SHA512: 4cc74a8d53785606e2e87b82ec4122747f0be10560dfbe124eb314c6ac4c95e147fbe2aebf1097322ae5317d5f4b67dbdea2758a160cf5e5c184940e758bfbc2
+Homepage: https://www.gnupg.org/software/libassuan/
+Description: Development files for libassuan
+ Contains headers, static libraries, and development files for building
+ software against libassuan.
+Name: libassuan (development files)
+
+Package: libassuan9
+Architecture: iphoneos-arm
+Version: 3.0.2-2
+Priority: optional
+Section: Security
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 92
+Provides: libassuan
+Depends: libgpg-error0
+Replaces: libassuan
+Filename: ./debs/libassuan9_3.0.2-2_iphoneos-arm.deb
+Size: 30824
+MD5sum: 34d705facac92ad8b977dd08782b455e
+SHA1: 345507a885ca3004b99ac07981809fbe64f20324
+SHA256: 4b0c596c93b8cf0760b284a77e9c9bd55eaf9a68ffee709ad73b69f5750dd32d
+SHA512: 7cf6dd8d296e223545513d3ab9188d7635abd849fb1f80097d757c411d6f32c2724bf7b95027c83d610792a480b231cff919731de865f73565dfec59e3b5bbe5
+Homepage: https://www.gnupg.org/software/libassuan/
+Description: IPC library used by GnuPG components
+ Small IPC library implementing the Assuan protocol used by GnuPG and its
+ helper daemons such as gpg-agent and dirmngr.
+Name: libassuan
+
+Package: libc-ares-dev
+Architecture: iphoneos-arm
+Version: 1.34.9-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 1160
+Depends: libcares2
+Filename: ./debs/libc-ares-dev_1.34.9-2_iphoneos-arm.deb
+Size: 206514
+MD5sum: bfa8b08d046ff1cba092b61b5222488c
+SHA1: 5f4c1902c872a1f125a881cfd2b233efaecaba6d
+SHA256: 049b33d4f893ec2bff85857bb1b8b5b133b5e0afbc5b624337e7f4cc22dea264
+SHA512: f8925e2921d6c51e96765e53a4f0e382bcb6b8f63e34ff643c7dd5ce1da9e992b985d7e3aff04adead896510309c80290ccb4caf6f3866577924354a43a15583
+Homepage: https://c-ares.org/
+Description: Development files for c-ares
+ Contains headers, static libraries, and development files for building
+ software against c-ares.
+Name: c-ares (development files)
+
+Package: libcares2
+Architecture: iphoneos-arm
+Version: 1.34.9-2
+Priority: optional
+Section: Libraries
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 168
+Provides: libc-ares, c-ares
+Replaces: libc-ares, c-ares
+Filename: ./debs/libcares2_1.34.9-2_iphoneos-arm.deb
+Size: 84992
+MD5sum: 19adaa36c50644eadd58c3cea33d53ca
+SHA1: 39a72f67b6d08701dc29f9140c517823b969e6d2
+SHA256: cf28ccb4f63669ff4fc444fb93bebcd500950b2e8effe9852d55005783eab665
+SHA512: b270af85dc3755946d77cf11e37a2fe55efa246800247ef7d26a5550482e1b7ebd9a98c542960926e6d1e83eff1914c1bac7dca6fdf268ab52a9983b85575ebe
+Homepage: https://c-ares.org/
+Description: C library for asynchronous DNS resolution
+ Lightweight C library for performing DNS requests and hostname lookups
+ asynchronously without blocking.
+Name: c-ares
+
+Package: libchicken
+Architecture: iphoneos-arm
+Version: 6.1.0-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 2844
+Provides: chicken-lib
+Replaces: chicken-lib
+Filename: ./debs/libchicken_6.1.0-2_iphoneos-arm.deb
+Size: 1283906
+MD5sum: b637277200e17059d4887bfa6162dd7c
+SHA1: 73598cb7b2e70106250b7bfb08dd09f57914023d
+SHA256: 965f5c9937dbe586b37e5fa33061689b3e85c5354602221e68200562d7f19ed0
+SHA512: b6bd3d72021f44709d28bd7cfcbf2264291eb2b758385043861058b2208821cc8fb76571c18914c56cf38228cb34a949e216310f94b661f81a06e110688ee43f
+Homepage: https://call-cc.org/
+Description: Shared runtime library for CHICKEN Scheme
+ Contains the shared runtime libraries for CHICKEN Scheme.
+Name: CHICKEN Scheme (runtime library)
+
+Package: libcurl4
+Architecture: iphoneos-arm
+Version: 8.24.0-4
+Priority: optional
+Section: Networking
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 692
+Provides: curl-lib
+Depends: libssl60, libssh2-1, libnghttp2-14, libzstd1
+Replaces: curl-lib
+Filename: ./debs/libcurl4_8.24.0-4_iphoneos-arm.deb
+Size: 413586
+MD5sum: 3104daffd4bfc8d348fe5ac087fe9419
+SHA1: cbc89584b425aa3bab9d35c578ec0fd2d9c1ff72
+SHA256: f1c8d699ed48ab205ad47baf4083207906c6a0dbd70222132c3b25de5758381e
+SHA512: 0c243a91357e0c47aa66374d0fb60598d5b55a90b14809708372a8ea5523d84bdd37bee7ccd80364c2f4eb4383b2a27ca06c07a9968ebc20fd78e835f162dc50
+Homepage: https://curl.se/
+Description: Shared runtime library for cURL
+ Contains the shared runtime libraries for cURL.
+Name: cURL (runtime library)
+
+Package: libecl26
+Architecture: iphoneos-arm
+Version: 26.5.5-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 2472
+Provides: ecl-lib
+Depends: libffi8, libgmp10
+Replaces: ecl-lib
+Filename: ./debs/libecl26_26.5.5-2_iphoneos-arm.deb
+Size: 1201002
+MD5sum: e13691433779aa2befe5d7b39f7d65f5
+SHA1: b26f092f9a7d8c0d8472ea77285d44ac57ab2f95
+SHA256: 52b05a3d4191bec3f92e584a11cc5ea12a8e0209adda9f7a829e0efa28bb3fb0
+SHA512: 466fa6c1ae63ed312b26e4ffd9fef0ebe381aef642fd0c53db6648bc3ccaca4194caff660edd68cd357fb444f1828bd8583eb26b54a4a3f726a262b8b96f8da8
+Homepage: https://ecl.common-lisp.dev/
+Description: Shared runtime library for ECL
+ Contains the shared runtime libraries for ECL.
+Name: ECL (runtime library)
+
+Package: libedit-dev
+Architecture: iphoneos-arm
+Version: 3.1-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 312
+Depends: libedit0
+Filename: ./debs/libedit-dev_3.1-2_iphoneos-arm.deb
+Size: 116762
+MD5sum: 64824ee21b65f1ef1db4fed49afe4744
+SHA1: 84b1edcae4d7c9d5d032a5cc0f84e62b3b68a5da
+SHA256: 289c77fb616a76573840af9ce6ecf73f5e06c35fccbd125cb9d6562319ae18d8
+SHA512: 92c4dd00285c336ecd7edf479258f40518652bfcc241e51a0b0040b11799e98944f1a4401cae75dfe2c4d6f44eb7f2cd75ae95fa1c921affeced62fccecef16e
+Homepage: https://thrysoee.dk/editline/
+Description: Development files for libedit
+ Contains headers, static libraries, and development files for building
+ software against libedit.
+Name: libedit (development files)
+
+Package: libedit0
+Architecture: iphoneos-arm
+Version: 3.1-2
+Priority: standard
+Section: System
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 312
+Provides: libedit
+Replaces: libedit
+Filename: ./debs/libedit0_3.1-2_iphoneos-arm.deb
+Size: 124284
+MD5sum: 4818ff3363ab32ee96578cf7d80cdf13
+SHA1: b6f908876632de9236f596fbf7a1b8ad5f9c453d
+SHA256: d20b792afaf4c1bb94fbc916c5550ffa35bb97b861f22e23b0183a68aad7a3f0
+SHA512: 5930a176dfa51d12518e47cb137eb35673d58d479e8f06f16b8d14b9bc42b4ea7f4144334a2fc124cf682ce58ca0c9510ecb4f414aadcb2cd5a696f8e1d5c30e
+Homepage: https://thrysoee.dk/editline/
+Description: BSD-licensed command-line editing library
+ NetBSD editline library providing generic line editing, history, and
+ tokenization functions compatible with Readline applications.
+Name: libedit
+
+Package: libevent-2.1-7
+Architecture: iphoneos-arm
+Version: 2.1.13-stable-1
+Priority: optional
+Section: Libraries
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 652
+Provides: libevent
+Replaces: libevent
+Filename: ./debs/libevent-2.1-7_2.1.13-stable-1_iphoneos-arm.deb
+Size: 271818
+MD5sum: 1d13c9571b8c5701af49d91284ab4d4e
+SHA1: 0c35fffad0f65ed22231d33fe3e10cce3c33ee26
+SHA256: ddb9169930bfde8ddcf481922ee929cfcc16a94c7be6b5c9f0a76ae7b3a040dd
+SHA512: 0a01c342f7194aa5555c407e1896afbde31e923ed1ec7612f5f3d44968dbcdfab3efc5b7b1fb1b2953b48cd1ba026806e53c6de78da505fa57ca00c7fb91c16b
+Homepage: https://libevent.org/
+Description: Asynchronous event notification library
+ Provides a mechanism to execute callback functions when a specific event
+ occurs on a file descriptor or after a timeout has been reached.
+Name: libevent
+
+Package: libevent-dev
+Architecture: iphoneos-arm
+Version: 2.1.13-stable-1
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 1248
+Depends: libevent-2.1-7
+Filename: ./debs/libevent-dev_2.1.13-stable-1_iphoneos-arm.deb
+Size: 469746
+MD5sum: 940664441ee972ee56c4f5d3298817ed
+SHA1: 099efa80f1c1ddb18348a729130a7b5a26e2bbdb
+SHA256: 8bea66917e74f3a0ad9bd3d4f46985b242467b0820e9e515619925ab889cbc7f
+SHA512: 69c6c2a0ba399016e12c34f2c7700a360107f2f29d2c0ee589a534ec9a6c531bd7650dfcd0a2f718fdc52ad9a27958d7af3aa2564e1ae5b0bfac4d3972151c90
+Homepage: https://libevent.org/
+Description: Development files for libevent
+ Contains headers, static libraries, and development files for building
+ software against libevent.
+Name: libevent (development files)
+
+Package: libffi-dev
+Architecture: iphoneos-arm
+Version: 3.8.3-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 100
+Depends: libffi8
+Filename: ./debs/libffi-dev_3.8.3-2_iphoneos-arm.deb
+Size: 17654
+MD5sum: 99cb4228935950dcff4c830b17c7244b
+SHA1: 8df70cd4d65f960b3e30897c2415ab3cab0e6935
+SHA256: 148550428111571e43a9d268d3588d9b69381bd3f6abcd41863f68dc6dd6da42
+SHA512: cdfcfce670441f1982ecd4046d1c639da830e55cbe2a1e72859044ccf11a0afb170fc4d73424cf5bdc7cb8af76bcdc61d4b2728560029ef0ab0969aae680ac87
+Homepage: https://sourceware.org/libffi/
+Description: Development files for libffi
+ Contains headers, static libraries, and development files for building
+ software against libffi.
+Name: libffi (development files)
+
+Package: libffi8
+Architecture: iphoneos-arm
+Version: 3.8.3-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 128
+Provides: libffi
+Replaces: libffi
+Filename: ./debs/libffi8_3.8.3-2_iphoneos-arm.deb
+Size: 24316
+MD5sum: a5e978ec62db816664019df7d3366d68
+SHA1: d04d96cf79f66d60d27550d12bcb87f80ed1139b
+SHA256: 8db04d366361319e8befac4541a5d5e3938e5cceae4f37cc70c62e7b7492d807
+SHA512: a301710b5ed91b48caf11546ebef2c867cd93d67ad8251d351c2e4eeb0b0e961645e4a797acd0901b6bf5f5b3a5403978d229622227b68f2f20f61dbae92ce8c
+Homepage: https://sourceware.org/libffi/
+Description: Portable foreign function interface library
+ Provides a portable interface allowing compiled code and interpreters to
+ call functions whose signatures are only known at runtime.
+Name: libffi
+
+Package: libgcrypt-dev
+Architecture: iphoneos-arm
+Version: 1.12.5-3
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 144
+Depends: libgcrypt20
+Filename: ./debs/libgcrypt-dev_1.12.5-3_iphoneos-arm.deb
+Size: 27260
+MD5sum: dde5a308fe9cc1af6d83605c967a7bd1
+SHA1: 8641b9ce324200017271431584994a4427150bee
+SHA256: 65b9074b2c044df4817c2f18848c73ff4eb235d0755f6adbea51367742f6890b
+SHA512: 2cf6aa4570c69abd5bb2ad3619239e90f004029e8656dd520efffc70cad56cf945c81e0df388ae2723a9336cd592aafcfe7e4e21b498f0c304d414262e60eb92
+Homepage: https://www.gnupg.org/software/libgcrypt/
+Description: Development files for Libgcrypt
+ Contains headers, static libraries, and development files for building
+ software against Libgcrypt.
+Name: Libgcrypt (development files)
+
+Package: libgcrypt20
+Architecture: iphoneos-arm
+Version: 1.12.5-3
+Priority: optional
+Section: Security
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 1184
+Provides: libgcrypt, gcrypt
+Depends: libgpg-error0
+Replaces: libgcrypt, gcrypt
+Filename: ./debs/libgcrypt20_1.12.5-3_iphoneos-arm.deb
+Size: 588802
+MD5sum: d99b08ae5cb433cbdd189420226a9edf
+SHA1: 37b81264d1bfc11d35a295b032bd994b520fa642
+SHA256: 6fba827e56e80c73a4786b8b06448a676e2f0dd0d89d862963e2ac3b029de32e
+SHA512: ac8ebded5af863993c67d14aa078380292c2d3b20bc27095976a3edd8ea5029f44d1f366273b81c95f6ce21f09d8055e61a8be7a2209175b641308745d67dbac
+Homepage: https://www.gnupg.org/software/libgcrypt/
+Description: General-purpose cryptographic library based on GnuPG
+ Cryptographic library providing symmetric ciphers, hashes, MACs, and public
+ key primitives for GnuPG. Includes dumpsexp, hmac256, and mpicalc.
+Name: Libgcrypt
+
+Package: libglib2.0-0
+Architecture: iphoneos-arm
+Version: 2.82.5-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 4228
+Provides: glib-lib
+Depends: libffi8, libpcre2-8-0
+Replaces: glib-lib
+Filename: ./debs/libglib2.0-0_2.82.5-2_iphoneos-arm.deb
+Size: 2163900
+MD5sum: def84d0da0b5545085012dffc6740b06
+SHA1: 1cefb9b9b4ec5546a75080946ec4dd027ba09290
+SHA256: 7990b9071f280b1a4dc24a05301d612991bd07b5cc1d3d350fcffdec768d4268
+SHA512: 0b07eb24a19b97943d70615add104f6dfe30cf2cf442d2cae162447bd66b21c531b08152443d9cd10f4e627dd2d0ad91d9433a1ad4c9568d167c7e11dd6dd46b
+Homepage: https://gitlab.gnome.org/GNOME/glib
+Description: Shared runtime library for GLib
+ Contains the shared runtime libraries for GLib.
+Name: GLib (runtime library)
+
+Package: libgmp-dev
+Architecture: iphoneos-arm
+Version: 6.3.0-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 764
+Depends: libgmp10
+Filename: ./debs/libgmp-dev_6.3.0-2_iphoneos-arm.deb
+Size: 312392
+MD5sum: e0322a69a8e0468fe3ddede833b467fe
+SHA1: 9fc4444cddd50b4f5c7f471d5f79bc784287350b
+SHA256: 6523270037e073717264bc541efe53a88eb55f31e78600db87fd5eee2532fd00
+SHA512: 4d83d271e2ad5b098370d1290abb6d43d771d64f1cd2cd527e742614cbe22265529a7c17c239ab6ed12bc6b45ed5f1586fc036e767ffd4d147c2f283e291be0a
+Homepage: https://gmplib.org/
+Description: Development files for GNU MP
+ Contains headers, static libraries, and development files for building
+ software against GNU MP.
+Name: GNU MP (development files)
+
+Package: libgmp10
+Architecture: iphoneos-arm
+Version: 6.3.0-2
+Priority: required
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 904
+Provides: libgmp, gmp
+Replaces: libgmp, gmp
+Filename: ./debs/libgmp10_6.3.0-2_iphoneos-arm.deb
+Size: 369356
+MD5sum: 4d43871fa3c9e9b41f2a990090463206
+SHA1: c4056833a8604310aa0c36e44160d512bad9d4cf
+SHA256: 08444b3936291fa5a57d5738fd0ac75c45a3b65dc68fb47ac673adf370e05302
+SHA512: a854775c006172b587d23c5fe347f1ba6e645e9e5e4bda0ada452901845b160f09d79d42830868cd272b7431caa0b3b472fce6f6d914a87f7d1a7905b15ff081
+Homepage: https://gmplib.org/
+Description: Arbitrary-precision arithmetic library
+ GNU Multiple Precision Arithmetic Library for fast arbitrary-precision
+ integer, rational, and floating-point arithmetic.
+Name: GNU MP
+
+Package: libgnutls30
+Architecture: iphoneos-arm
+Version: 3.8.14-4
+Priority: optional
+Section: Security
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 2788
+Provides: gnutls-lib
+Depends: libgmp10, libtasn1-6, libunistring5, libnettle9, libzstd1
+Replaces: gnutls-lib
+Filename: ./debs/libgnutls30_3.8.14-4_iphoneos-arm.deb
+Size: 1710052
+MD5sum: 7f5449d1eb15d2179fdd54384798bd67
+SHA1: 7dd10487650bb979633c5add53d1b5e1f4c709ec
+SHA256: 2200600cd1f7662d51c3b94f86c4279000799aae73d1f539808487b8e1ac43db
+SHA512: c5cdd7cf6647d5c0d0d04b7e67592214c5ea7f41301e7fe274361edf48e163f04b6cd2bc5b5b3f2b748c8a2763d14a924b3860ca8cf0861926e820d56a96d64a
+Homepage: https://www.gnutls.org/
+Description: Shared runtime library for GnuTLS
+ Contains the shared runtime libraries for GnuTLS.
+Name: GnuTLS (runtime library)
+
+Package: libgpg-error-dev
+Architecture: iphoneos-arm
+Version: 1.62-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 240
+Depends: libgpg-error0
+Filename: ./debs/libgpg-error-dev_1.62-2_iphoneos-arm.deb
+Size: 49710
+MD5sum: 83543400a426217b60a8d58ad1a90899
+SHA1: a791c10756a82360ad90df4173b213474f15f244
+SHA256: c94153af5d1ed99dff889806ff1fd83921a810f333dd95a76e4260aeeb377af9
+SHA512: ff45f1ca1c8138962df5cc75f437e33a5dc8ec8f2368a5a35da0565043af9445e43135de6a15ee1a3d44325b5cec41e88c57223928b26e0bba0159708b210af3
+Homepage: https://www.gnupg.org/software/libgpg-error/
+Description: Development files for libgpg-error
+ Contains headers, static libraries, and development files for building
+ software against libgpg-error.
+Name: libgpg-error (development files)
+
+Package: libgpg-error0
+Architecture: iphoneos-arm
+Version: 1.62-2
+Priority: optional
+Section: Security
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 284
+Provides: libgpg-error
+Replaces: libgpg-error
+Filename: ./debs/libgpg-error0_1.62-2_iphoneos-arm.deb
+Size: 87084
+MD5sum: e5795b58b46aad74453385e571d41e6c
+SHA1: b46ccd79ebc0c247458d8f916801808b27c0e34a
+SHA256: a00213a8172ed6955d6d0a465c1bafcd283160d87680f1970bbd04768887bf66
+SHA512: 920178f67ffb2b5fa5666b4aeb5aba44e4f72e4c32b6139b156e9376e12b0d0cfd68a4dd8ef3c3818fc7537cfd64c6d56a7da016137cc00a7324188beb3980a9
+Homepage: https://www.gnupg.org/software/libgpg-error/
+Description: Common error values library for GnuPG components
+ Shared error codes, helper functions, and portability primitives for all
+ GnuPG libraries. Includes the gpg-error lookup utility.
+Name: libgpg-error
+
+Package: libiconv-dev
+Architecture: iphoneos-arm
+Version: 1.19.1-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 1204
+Depends: libiconv
+Filename: ./debs/libiconv-dev_1.19.1-2_iphoneos-arm.deb
+Size: 782448
+MD5sum: 99c06d9a76edfad534ed94677590cd35
+SHA1: 0520ae2d1d3f581d953fee2763322b1c276faa1c
+SHA256: 6bdaae76e7c4e7b36556af9f5ac85a1309d0befdcad63c5df3bd9ebe9e17e59d
+SHA512: 4648c2b367e1e68728724958dcf4df4e1bf8793ee79ac8dad150da274519630e1f4e0fb7174de111d17ca13b8f3937cafc94927e564dc5b790140009c47c2474
+Homepage: https://www.gnu.org/software/libiconv/
+Description: Development files for GNU libiconv
+ Contains headers, static libraries, and development files for building
+ software against GNU libiconv.
+Name: GNU libiconv (development files)
+
+Package: libiconv
+Architecture: iphoneos-arm
+Version: 1.19.1-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 1176
+Filename: ./debs/libiconv_1.19.1-2_iphoneos-arm.deb
+Size: 769018
+MD5sum: 3720d9805f044a7c3b32ce8f7522588f
+SHA1: ae6374dcd80fb8bbdb5e0b39ba019191cd33a5f2
+SHA256: a23c2b1517e05026d1e646f0408758973b6dce6a8c09733d39b14087b4c9ff40
+SHA512: 3e9148a3ab4d5d7175de2f0ebc1b17e1fe45c894ed8c6fd89088a95e9a80232e771e6ec35985dd2cd15481bbcaf801eb014fe7d13e1d138e031a191da52204d4
+Homepage: https://www.gnu.org/software/libiconv/
+Description: Character encoding conversion library and utility
+ GNU library and iconv command-line tool for converting text between legacy
+ and Unicode character encodings.
+Name: GNU libiconv
+
+Package: libjq1
+Architecture: iphoneos-arm
+Version: 1.8.2-2
+Priority: optional
+Section: Utilities
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 852
+Provides: jq-lib
+Replaces: jq-lib
+Filename: ./debs/libjq1_1.8.2-2_iphoneos-arm.deb
+Size: 370088
+MD5sum: 78df8982563f946099e793de2cf78441
+SHA1: f5e8a5b7f98615dcf740af3cb6734ab45d900493
+SHA256: 90b4402bc2ca81bc52778456910317cf0b3aca2e970bb6cd634979a76eeb9216
+SHA512: 7869ecba7fb7fd97624993c100725c613d2a108da6e62f2339774f1c5ffb398830887259e1adf33eefc256b694d3f2375a929b7ce4a68e538c37c02b1deb7602
+Homepage: https://jqlang.github.io/jq/
+Description: Shared runtime library for jq
+ Contains the shared runtime libraries for jq.
+Name: jq (runtime library)
+
+Package: libjson-c-dev
+Architecture: iphoneos-arm
+Version: 0.19-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 264
+Depends: libjson-c5
+Filename: ./debs/libjson-c-dev_0.19-2_iphoneos-arm.deb
+Size: 61194
+MD5sum: ddf877d1ff144762af8584a90deab938
+SHA1: 30e865d3d2da428af1d13c322802cba94c588824
+SHA256: 90f8e14646ef7736ef30dd4d323853fbe14c0d4272d526b64847e1b80ad266d0
+SHA512: 47f366784ecc072582e21ed8f0d35cdb550ae977683b1b8e6155debcc0487e8e123a596f3a17831fbf5ec10afa156df0722ac86ed90ca5e6308c2e24237b2705
+Homepage: https://github.com/json-c/json-c
+Description: Development files for json-c
+ Contains headers, static libraries, and development files for building
+ software against json-c.
+Name: json-c (development files)
+
+Package: libjson-c5
+Architecture: iphoneos-arm
+Version: 0.19-2
+Priority: important
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 92
+Provides: libjson-c, json-c
+Replaces: libjson-c, json-c
+Filename: ./debs/libjson-c5_0.19-2_iphoneos-arm.deb
+Size: 25720
+MD5sum: f98fd1a963f1933ba980d65cb16c8d3d
+SHA1: f8d34259d6950ff446e59b2397131e443abeffa0
+SHA256: 03a706fa195bd7fe9b623e7c6273bf81f281b0100bb816d36d400a3691815e2b
+SHA512: 9a07029b2520623975ca8b98c0757720032d42d2907e71cebc8a4b9c775bbf73b188f3b4649263d63d1dc22a368aa7df4c0c075d855f66d5a7a06b8344d5c01c
+Homepage: https://github.com/json-c/json-c
+Description: JSON implementation in C
+ Lightweight reference-counted C library for parsing, constructing, and
+ serializing JSON data, used by APT.
+Name: json-c
+
+Package: libksba-dev
+Architecture: iphoneos-arm
+Version: 1.9.2-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 84
+Depends: libksba8
+Filename: ./debs/libksba-dev_1.9.2-2_iphoneos-arm.deb
+Size: 11636
+MD5sum: be92c1892ea32d907160c4a171546f84
+SHA1: 5029fc6b875b308a4031e4fccbd67484579fcb63
+SHA256: 81db96ddcdfa865262a71febe01eb289c187c3d6be65dca5458f8a69c707674c
+SHA512: 65643c9658c64f632a8c9e8e4771ffbd5617348040e6427902270e88e74338b6eeba88e171596b525cc3b27bf8e61e2bc9042e8b355c381e469cf8f3138d4f83
+Homepage: https://www.gnupg.org/software/libksba/
+Description: Development files for libksba
+ Contains headers, static libraries, and development files for building
+ software against libksba.
+Name: libksba (development files)
+
+Package: libksba8
+Architecture: iphoneos-arm
+Version: 1.9.2-2
+Priority: optional
+Section: Security
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 320
+Provides: libksba
+Depends: libgpg-error0
+Replaces: libksba
+Filename: ./debs/libksba8_1.9.2-2_iphoneos-arm.deb
+Size: 135474
+MD5sum: 0696ff9ca084aa04d5ee3b421258b048
+SHA1: e2e006470655ecacf9eb1d0abfcc84c4fd74cf6b
+SHA256: 954d4e227a0d27f7298d72f2df6b0f947b2b34c3f88ef528a157b43c750086bc
+SHA512: d3feb902f8899f164e61136875ed26daf9a5256477a9d55395500930c398771357248fc9ff0e1438b6a3c993a6e344bb25db755e70c0e9007affea49a60a05d3
+Homepage: https://www.gnupg.org/software/libksba/
+Description: X.509 and CMS library for GnuPG
+ Library making X.509 certificates, CRLs, and CMS cryptographic messages
+ accessible to GnuPG and gpgsm.
+Name: libksba
+
+Package: liblsof-dev
+Architecture: iphoneos-arm
+Version: 4.99.7-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 136
+Depends: liblsof0
+Filename: ./debs/liblsof-dev_4.99.7-2_iphoneos-arm.deb
+Size: 51034
+MD5sum: 06ddfcb19a53c4c216175f7e2b180a04
+SHA1: a5988dd7a38e2f5c97bfc54993d705917d307ea1
+SHA256: fe2badd467fb69db6ecc38d46fe8b14de3763fd5eda39d57e323d7afd5e7fb71
+SHA512: f3f1744f4d1b8236a98a3fecd043f4e1a5c87744432378460635158626564a575498ce643d7cc7a5b3c0fa614ac93f669cee794164934412785596c922f05a24
+Homepage: https://github.com/lsof-org/lsof
+Description: Development files for lsof
+ Contains headers, static libraries, and development files for building
+ software against lsof.
+Name: lsof (development files)
+
+Package: liblsof0
+Architecture: iphoneos-arm
+Version: 4.99.7-2
+Priority: standard
+Section: System
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 84
+Replaces: lsof (<< 4.99.7-2)
+Filename: ./debs/liblsof0_4.99.7-2_iphoneos-arm.deb
+Size: 28294
+MD5sum: fdb288f7e29c57e8a1f970a46ea4d5e3
+SHA1: 8692c520f77dd752a98b03ca4dd6ef4334d0764f
+SHA256: c36e7ea2a52ca6f5acbe61d81c98e4b04139feb2f090d3a7f26a89db693d0c40
+SHA512: e88c8a52a99b6248f67c9b20022388033ed3c987e7c51881ef7b904def00f03b1a0d820fac5285cf2b0d94ccf9a5f3172a6e00270c6c68248216540d78d622d1
+Homepage: https://github.com/lsof-org/lsof
+Description: Shared runtime library for lsof
+ Contains the shared runtime libraries for lsof.
+Name: lsof (runtime library)
+
+Package: libltdl7
+Architecture: iphoneos-arm
+Version: 2.6.2-3
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 68
+Provides: libtool-lib
+Depends: m4
+Replaces: libtool-lib
+Filename: ./debs/libltdl7_2.6.2-3_iphoneos-arm.deb
+Size: 14746
+MD5sum: aec3c005ed7848f33c9f31faed1be085
+SHA1: 4929be0144d73fda37e23c82616ee07b38cb45b8
+SHA256: 0a8158350d95514554c2e2327c5cb3e70a44f9fc0d76491c00726b47bd659b96
+SHA512: 1a4935ca9c1ba2923006ad62ba67ce70338c466dcfe31c45feafecb837ac873cea46d3ffe26d826352716c266f4bec087ecbba9788c226bb1e975b2afdcd23f9
+Homepage: https://www.gnu.org/software/libtool/
+Description: Shared runtime library for GNU Libtool
+ Contains the shared runtime libraries for GNU Libtool.
+Name: GNU Libtool (runtime library)
+
+Package: libluajit-5.1-2
+Architecture: iphoneos-arm
+Version: 2.1.1764341850-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 516
+Provides: luajit-lib
+Replaces: luajit-lib
+Filename: ./debs/libluajit-5.1-2_2.1.1764341850-2_iphoneos-arm.deb
+Size: 315290
+MD5sum: 56c98ea7231c4277a00f95c8b41ee0ed
+SHA1: d005e6cd2c4b655bb8aa173b30d10e8e1ac131f9
+SHA256: 4a12ca7b5eb1d4c304a3c39ce0c9da312d1265f60af742f5268ddf80dcf69890
+SHA512: 9fe048a7579fdef024b6b217104ff668807389fcb17d0a43a766ff2a65d96490cdabc6355a67fdc625065804ddf522b60a1171c70b6e730df1de277ddf679956
+Homepage: https://luajit.org/
+Description: Shared runtime library for LuaJIT
+ Contains the shared runtime libraries for LuaJIT.
+Name: LuaJIT (runtime library)
+
+Package: liblz4-1
+Architecture: iphoneos-arm
+Version: 1.12.0-2
+Priority: important
+Section: Archiving
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 168
+Provides: lz4-lib
+Replaces: lz4-lib
+Filename: ./debs/liblz4-1_1.12.0-2_iphoneos-arm.deb
+Size: 87488
+MD5sum: 4cd180e38c1359c86046088534a98fb1
+SHA1: d018c787bcdcc231ce0218bd82be1846cdc2e2ae
+SHA256: 71582d2c8862090e92c6660e414ed4cb01e69c4d6bfbca30914a8f8f6a47f860
+SHA512: 6cc99009825aa7ad1be582dfadc2c55f77a903d4d35f9a88654eacc1a5d0a5f89e797959a389387b62147d21ba5595f412e6f1d9e8926ee733e69cbf0e9c5083
+Homepage: https://github.com/lz4/lz4
+Description: Shared runtime library for LZ4
+ Contains the shared runtime libraries for LZ4.
+Name: LZ4 (runtime library)
+
+Package: libmagic1
+Architecture: iphoneos-arm
+Version: 5.48-2
+Priority: standard
+Section: Utilities
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 272
+Provides: file-lib
+Replaces: file-lib
+Filename: ./debs/libmagic1_5.48-2_iphoneos-arm.deb
+Size: 163394
+MD5sum: 8001397db42da1a609b1e604da820a42
+SHA1: fea8e85b958987f4eabff3961f9697b56fe3d98a
+SHA256: fc8f9c1152a53310913bf624f6b1ce3ef707eb9506dbffcd90d637e1dcbbcc15
+SHA512: 253965862424fd183996de6035579377da55f101f520c34936faa5ba5ef0af4a4b72dad83a12ad64263135d13921723b5e391327e5615771d0971fba3b8dfb3d
+Homepage: https://www.darwinsys.com/file/
+Description: Shared runtime library for file
+ Contains the shared runtime libraries for file.
+Name: file (runtime library)
+
+Package: libmd-dev
+Architecture: iphoneos-arm
+Version: 1.3.0-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 216
+Depends: libmd0
+Filename: ./debs/libmd-dev_1.3.0-2_iphoneos-arm.deb
+Size: 46380
+MD5sum: dd4c4b7f4bfae77d5d06515ad05ae723
+SHA1: bbfe3d0b860b75ef6038bf7ccdf35a208aa135d3
+SHA256: 5fb184287f5e641025a5b665eea8b5bd1ba8c010037f1c69fbdf288d2771eaae
+SHA512: c660ed37b165ca36b747b6a14099ad99475f9451d2a6d50ba21db3768d5de485249d0abdcaf7b37df7d9050a58bf0395cd610468d82fc87b7d0549f493c03282
+Homepage: https://www.hadrons.org/software/libmd/
+Description: Development files for libmd
+ Contains headers, static libraries, and development files for building
+ software against libmd.
+Name: libmd (development files)
+
+Package: libmd0
+Architecture: iphoneos-arm
+Version: 1.3.0-2
+Priority: required
+Section: Security
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 100
+Provides: libmd
+Replaces: libmd
+Filename: ./debs/libmd0_1.3.0-2_iphoneos-arm.deb
+Size: 29800
+MD5sum: 20b2af1248769ad63f1f6575a1909694
+SHA1: c74abf13c3bd76ef6f799a7719503cd44b5c9438
+SHA256: 0fc8e577c79cb01224eaf3f9fb39a437a7d6eee1976f35b31b70d3d7ccaaf955
+SHA512: 2a6f476579e9d15a700bbdeaf0e6e3d8f4061f32539715efcd6a06c88f3aa3fbf4f449439650e7557119c9fff040c172b690f55bec6e4e6b428a65f4cd1cc2fa
+Homepage: https://www.hadrons.org/software/libmd/
+Description: Message Digest functions from BSD systems
+ Provides BSD message digest functions (MD2, MD4, MD5, RIPEMD160, SHA-1,
+ SHA-2) used by dpkg and other portable software.
+Name: libmd
+
+Package: libmpc-dev
+Architecture: iphoneos-arm
+Version: 1.3.1-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 184
+Depends: libmpc3
+Filename: ./debs/libmpc-dev_1.3.1-2_iphoneos-arm.deb
+Size: 65368
+MD5sum: cb4c75f585d3ec12be22b772e01c46f5
+SHA1: 958239126f650b14a7e572bdc5d7bc79424a5a0c
+SHA256: 467f522947ce8a4d816713a0efd59c1c5653eb237dbaf72c634fc6a4c27c6be2
+SHA512: 7bed3c1bdc627a05d1b6339f83aae6b1f06a9163dc428a45667c583f6d42ab9ea93db76b6d479e34b861284928fb7064e309203d800dbcbfe500ecad4bf960d8
+Homepage: https://www.gnu.org/software/mpc/
+Description: Development files for GNU MPC
+ Contains headers, static libraries, and development files for building
+ software against GNU MPC.
+Name: GNU MPC (development files)
+
+Package: libmpc3
+Architecture: iphoneos-arm
+Version: 1.3.1-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 232
+Provides: libmpc, mpc
+Depends: libgmp10, libmpfr6
+Replaces: libmpc, mpc
+Filename: ./debs/libmpc3_1.3.1-2_iphoneos-arm.deb
+Size: 77774
+MD5sum: cbc50c2cdd8e783889177b88e5d39f6d
+SHA1: 025f45884b83f183bf9a2790c116336f8760d181
+SHA256: 4f9ea1793700303e36df4459d6e7aec0a798caa6996a7193b012436a91842405
+SHA512: 0c5e3a0d2154a30781e8ba031f1cf33823365c005ec1b76353ba30ea7005178640522b61482ae0c917211e8067831a324cf3cab5e387038830ba88663661d61a
+Homepage: https://www.gnu.org/software/mpc/
+Description: Multiple-precision complex arithmetic library
+ C library for complex floating-point arithmetic with exact rounding, built
+ on top of GNU MP and MPFR.
+Name: GNU MPC
+
+Package: libmpfr-dev
+Architecture: iphoneos-arm
+Version: 4.2.2-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 728
+Depends: libmpfr6
+Filename: ./debs/libmpfr-dev_4.2.2-2_iphoneos-arm.deb
+Size: 309208
+MD5sum: 2077b0e9e3a901ffe1ddef5b87d51f65
+SHA1: 3f6bc020567b5d42a56422702b7ed9abc0071c35
+SHA256: fb7cfae8c7af8bb2c34e5d9b11b321af28bda587bd10947012e86de63e5fb278
+SHA512: 99c23777652d210f0033605cd5c773b7116601291ce91f0d4991f2b82d930d1e90f65fe6e65a60312eebbf49ad7eb2f70bd7742ed90e0a562cd3dd11877f5bc2
+Homepage: https://www.mpfr.org/
+Description: Development files for GNU MPFR
+ Contains headers, static libraries, and development files for building
+ software against GNU MPFR.
+Name: GNU MPFR (development files)
+
+Package: libmpfr6
+Architecture: iphoneos-arm
+Version: 4.2.2-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 836
+Provides: libmpfr, mpfr
+Depends: libgmp10
+Replaces: libmpfr, mpfr
+Filename: ./debs/libmpfr6_4.2.2-2_iphoneos-arm.deb
+Size: 328148
+MD5sum: 4e2f7bddf78fd50df3e288fa1c126b22
+SHA1: 85fe0489ad90924a9f28ff246433686de4b5399b
+SHA256: c95ea4e125e526318ed67bb31bef35e4a0f118e79448c668c44e576b8f7cdd03
+SHA512: 938fa83934ab9a8d72bcef5d71e7a7d25b17fdfec99dddd7bd7e394ce5cb6b157dccd93125499f6ca19dd61bcdeb049f9eb35bc61dbabef88ae8e43929efbafb
+Homepage: https://www.mpfr.org/
+Description: Multiple-precision floating-point computation library
+ C library for multiple-precision binary floating-point computations with
+ correct rounding, built on GNU MP.
+Name: GNU MPFR
+
+Package: libneon-dev
+Architecture: iphoneos-arm
+Version: 0.37.1-1
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 1096
+Depends: libneon
+Filename: ./debs/libneon-dev_0.37.1-1_iphoneos-arm.deb
+Size: 166002
+MD5sum: 6be3c2cb4b1c7848e137c8a4fdb46d63
+SHA1: 4f99cf890daed0e7708ea11d2bb10cb7898266e7
+SHA256: 33ea0f1c4a9956f79c2f5a8b3fe5a6e1cfea7fd1777258e81672807da049e192
+SHA512: ffa506a9f4468967dabc8996612583e3476ce8e03d8a146bd5c68a196d11288a5d95ff0408a6e1c25801a8ebf3cf978b9c3ce32199ef186c5de0f1d25cd4cdf6
+Homepage: https://notroj.github.io/neon/
+Description: Development files for neon
+ Contains headers, static libraries, and development files for building
+ software against neon.
+Name: neon (development files)
+
+Package: libneon
+Architecture: iphoneos-arm
+Version: 0.37.1-1
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 492
+Provides: neon
+Depends: expat, libssl60
+Replaces: neon
+Filename: ./debs/libneon_0.37.1-1_iphoneos-arm.deb
+Size: 57588
+MD5sum: ee32943dd497ec172ebf26772997d617
+SHA1: 66e2ad739ed1ccf04e8ceb7a65342b3409248cdd
+SHA256: d68d980cc825048d45795600f239bb7126b23e725d7575923ffd7db0e51d2013
+SHA512: 9c1e10ac1da096459d790d2b73228f61c031c595a67815d45f4ccdbb5e8f110482aabe2d1d7d348bb136750e4c569b7b10d9ce0b31438389e69d873208d8f139
+Homepage: https://notroj.github.io/neon/
+Description: HTTP and WebDAV client library
+ HTTP/1.1 and WebDAV client library with C interfaces for XML parsing and
+ TLS via LibreSSL.
+Name: neon
+
+Package: libnettle9
+Architecture: iphoneos-arm
+Version: 4.0-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 544
+Provides: nettle-lib
+Depends: libgmp10
+Replaces: nettle-lib
+Filename: ./debs/libnettle9_4.0-2_iphoneos-arm.deb
+Size: 349242
+MD5sum: 51d2197ba0e3e3a984a3ec383de64b82
+SHA1: d37007046bfdffa744138b2d713ef0292f6dbfcd
+SHA256: 83129e1a60144fc47c428602d4b056cd190c780a3b0e02d9ce1961db0a598f0a
+SHA512: 7b1547e9d62f8cfc6cfd8d96ab975e7d2eac3cd866890714d347c5a1f73c3a8ef67e9bf8ff7dcc2542c3975c51e17677192765872a1a9d475c40823c565bcdf9
+Homepage: https://www.lysator.liu.se/~nisse/nettle/
+Description: Shared runtime library for GNU Nettle
+ Contains the shared runtime libraries for GNU Nettle.
+Name: GNU Nettle (runtime library)
+
+Package: libnghttp2-14
+Architecture: iphoneos-arm
+Version: 1.72.0-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 356
+Provides: libnghttp2, nghttp2
+Replaces: libnghttp2, nghttp2
+Filename: ./debs/libnghttp2-14_1.72.0-2_iphoneos-arm.deb
+Size: 116626
+MD5sum: 05c18954fb543205e6397b92e40eb5c5
+SHA1: 3311cde741035e9f905dfb7dbbe41e113516b933
+SHA256: 5c77247ba24b1d76a7847d94cdc2ab7e741cd4a7811a58a8270614e8524c6a07
+SHA512: 0069e49186516e89dd44fed46878e5c044c3fc431082d9f70872b4139b8ae2e03d84a2a6a74df7c4bb8f1f39e1f94e037f5323b4f410ab6a243e8fe46801d04a
+Homepage: https://nghttp2.org/
+Description: HTTP/2 C library
+ Implementation of the HTTP/2 framing layer in C, providing the shared
+ libnghttp2 library used by curl.
+Name: nghttp2
+
+Package: libnghttp2-dev
+Architecture: iphoneos-arm
+Version: 1.72.0-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 476
+Depends: libnghttp2-14
+Filename: ./debs/libnghttp2-dev_1.72.0-2_iphoneos-arm.deb
+Size: 137086
+MD5sum: 227983804207ff56bb53e84c94fde451
+SHA1: 9e375bca58d64730db222c7e2c70cdcb0f48eb12
+SHA256: 5b30d728dcac8d3428e5b0745c6007b2d0c87d01bafc81ce90442e669a9ce4ff
+SHA512: 6d416695145c334d45c4e841691990f511291524befc948cabb2908bb0d44faae7006c007282c1b145b1579eaac20e847012bd40062f497e62c375867ee19c17
+Homepage: https://nghttp2.org/
+Description: Development files for nghttp2
+ Contains headers, static libraries, and development files for building
+ software against nghttp2.
+Name: nghttp2 (development files)
+
+Package: libnpth-dev
+Architecture: iphoneos-arm
+Version: 1.8-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 56
+Depends: libnpth0
+Filename: ./debs/libnpth-dev_1.8-2_iphoneos-arm.deb
+Size: 7518
+MD5sum: 8501c133baf873b18cda8a40fdc9bf6c
+SHA1: f06ba66ecda214737f2dc21b87216f86468bb905
+SHA256: 51a0d7efc31bbed074b57922df82911336492d2e8aa1e4a0d73f522fbe8e075a
+SHA512: b4d76539b663191f9a177f8f3cf6ece896c10f74e1859126c639fadae6b026e6fcb7300fdbfdf79f8ab979ec6eb1ccdba6bf10f80399632c821ccbf00adfd911
+Homepage: https://www.gnupg.org/software/npth/
+Description: Development files for New GNU Portable Threads
+ Contains headers, static libraries, and development files for building
+ software against New GNU Portable Threads.
+Name: New GNU Portable Threads (development files)
+
+Package: libnpth0
+Architecture: iphoneos-arm
+Version: 1.8-2
+Priority: optional
+Section: Security
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 52
+Provides: libnpth, npth
+Replaces: libnpth, npth
+Filename: ./debs/libnpth0_1.8-2_iphoneos-arm.deb
+Size: 5972
+MD5sum: bb50d440efac48cb638b4ba7757defdc
+SHA1: eaa4a85d7710201b7f5e5b1272f016ad88c8574c
+SHA256: abf20025809c2b7ed513e854bd53be8fade1a480170890dbe65047c53204ec2d
+SHA512: 68d58bb22e6c2012cf16d7bbbb8c30c87a080ba211cd570dc3e9f360226171a63e1a08bfac9024ae1bb57efc8753f76429e12fc975065c4f8136029762d69d9f
+Homepage: https://www.gnupg.org/software/npth/
+Description: Non-preemptive threads library for GnuPG
+ New GNU Portable Threads library providing cooperative multithreading
+ synchronized cleanly with standard POSIX APIs for GnuPG.
+Name: New GNU Portable Threads
+
+Package: libopenpam-dev
+Architecture: iphoneos-arm
+Version: 20250531-6
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 292
+Depends: libpam2
+Filename: ./debs/libopenpam-dev_20250531-6_iphoneos-arm.deb
+Size: 23296
+MD5sum: 37444cda47bc1f89ae55877d8bfdf3fb
+SHA1: 0f0faccc2349f8710d5e6be48428f17d948b1928
+SHA256: d35f13ab651ecb7bf3e8450800b3cc9934048852f777a7720969b36976d71960
+SHA512: 2b1f36ad3006c1189693924330b5b3020f59e0bb768bdf2195423d925b95d82a0ce098bcbe25c493cf5860094dc4dde3dca51fff110d1f5fe60ed2dfca1b1429
+Homepage: https://www.openpam.org/
+Description: Development files for OpenPAM
+ Contains headers, static libraries, and development files for building
+ software against OpenPAM.
+Name: OpenPAM (development files)
+
+Package: libpam2
+Architecture: iphoneos-arm
+Version: 20250531-6
+Priority: required
+Section: Security
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 216
+Provides: openpam, libopenpam, pam (= 20250531-6), pam-modules (= 20250531-6), libpam-modules (= 20250531-6)
+Breaks: shell-cmds (<< 118-8), system-cmds (<< 433.8-15)
+Replaces: openpam, libopenpam, pam, pam-modules, libpam-modules
+Filename: ./debs/libpam2_20250531-6_iphoneos-arm.deb
+Size: 25172
+MD5sum: ea841151a4eae1bbca8f3210b800b84d
+SHA1: 29ad7c3b474f48f5dadd6849dc8cc52ebb5785f1
+SHA256: a274938ec07bbbf55e6f0f0b0eae1d26320ba8bf45b5bb2a4f6228cbc1e0e036
+SHA512: dd0dcc66cf8b3c7e6a9ace4d4fb9bdab4b60089e180b0edfd6e5cc77facb95bdd04b06cde8a9d92f5a8348488b1fd97e7146b3dcbd3f3d4a1e0586c6e5c514a3
+Homepage: https://www.openpam.org/
+Description: Open-source Pluggable Authentication Modules library
+ Open-source Pluggable Authentication Modules (PAM) library and standard
+ modules (pam_unix, pam_permit, pam_deny).
+Name: OpenPAM
+
+Package: libpcre2-8-0
+Architecture: iphoneos-arm
+Version: 10.50-2
+Priority: required
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 1072
+Provides: pcre2-lib
+Replaces: pcre2-lib
+Filename: ./debs/libpcre2-8-0_10.50-2_iphoneos-arm.deb
+Size: 428218
+MD5sum: d7cf4390e00e4095d899d5cec32c0868
+SHA1: b8e533898868074c1e18050af66376c7826c8eb8
+SHA256: 47b9ace64b118d195701d8ac68e403030d6d868089a81c74296ca78997d92a84
+SHA512: fca2bf92c07331d431bc1e3aeddebd875010ddaa477ffc7998d54e183e8e4c9ebf70288d8684cc91aef8cf25a52fdf677ee1e30e963934fe7f611c202ac3b039
+Homepage: https://www.pcre.org/
+Description: Shared runtime library for PCRE2
+ Contains the shared runtime libraries for PCRE2.
+Name: PCRE2 (runtime library)
+
+Package: libplist-2.0-12
+Architecture: iphoneos-arm
+Version: 2.9.0-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 424
+Provides: libplist
+Replaces: libplist
+Filename: ./debs/libplist-2.0-12_2.9.0-2_iphoneos-arm.deb
+Size: 152568
+MD5sum: 977cf482531f204bc90e45d3e1f12bee
+SHA1: 3616d3f6d1889c4edf8b3ec5193e7e2801f58317
+SHA256: 1f14e707e948bc0689f11f75beff005684dc467ade0f7aad1290611252f5f98d
+SHA512: 031e5a4df6e1ffc2e3e4a739043d267091eb498cd0be6e1ace3ef2fa2aa8601a7d5d6847ed44e442cefc66028ef2497f26ca32e8bcbf0e761ca494c2a5909e98
+Homepage: https://libimobiledevice.org/
+Description: Library for handling Apple binary and XML property lists
+ Small portable C library for reading and writing Apple binary and XML
+ property lists (.plist). Includes the plistutil converter.
+Name: libplist
+
+Package: libplist-dev
+Architecture: iphoneos-arm
+Version: 2.9.0-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 364
+Depends: libplist-2.0-12
+Filename: ./debs/libplist-dev_2.9.0-2_iphoneos-arm.deb
+Size: 106306
+MD5sum: fbddad7ec9849c2d7ae32730acfabdcf
+SHA1: 9bbf3cec61074cacb31b7169f5632f7baa1b235f
+SHA256: 86c3aff2fc0a04b7cf82e5a67cdec3578e5bbe46f8a3d40e7ca9317074d84aa3
+SHA512: 9a247071d2a9ae6d269fd6359b2c708c6b3aa8dea091a7ddfef647972b39685c5c4b1a90b534f77ad839f842d78fef1430edee95c72ca77c43f8d8f60c25b8f6
+Homepage: https://libimobiledevice.org/
+Description: Development files for libplist
+ Contains headers, static libraries, and development files for building
+ software against libplist.
+Name: libplist (development files)
+
+Package: libplot2
+Architecture: iphoneos-arm
+Version: 2.6-2
+Priority: optional
+Section: Utilities
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 2684
+Provides: plotutils-lib
+Replaces: plotutils-lib
+Filename: ./debs/libplot2_2.6-2_iphoneos-arm.deb
+Size: 1065492
+MD5sum: 45f882f57c30ddeedc125c02d7c81aa0
+SHA1: ca1a0d2c7b3f2ec3065b76903661265e0cb8ad1f
+SHA256: af34ebfbcc275025f667e49528b047c6429ca5e5e56e15b03a5fa60a9850b71d
+SHA512: dfa7de1c41faaa9001842e62f97a7634c910c4460335aa3db81e7c8075e612354138b2522c70a567d4dec4534f5514c44c7063e7cbaf3d4e5c44c9bc125af039
+Homepage: https://www.gnu.org/software/plotutils/
+Description: Shared runtime library for GNU Plotutils
+ Contains the shared runtime libraries for GNU Plotutils.
+Name: GNU Plotutils (runtime library)
+
+Package: libpython2.7
+Architecture: iphoneos-arm
+Version: 2.7.18-4
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 1220
+Provides: python2-lib
+Depends: libssl60, libreadline8, ncurses
+Replaces: python2-lib
+Filename: ./debs/libpython2.7_2.7.18-4_iphoneos-arm.deb
+Size: 602014
+MD5sum: 4d1d61362dc7d17a17f39cf6af56a4c4
+SHA1: 7be15e8c48918bfce4ea129d2597cb98f6757b7b
+SHA256: 1d8facc1645494f449328cd17f729b0a278d1536d34bb2ec0fa441267e691425
+SHA512: 14fa5fd3a3b9c990b3503d82216ba4d8a4def62b95e9cf6ddc11483053727ecfcaa39c8cae860b544dea23886adab4702076cefed6bc69c7ea0ee88bb3c43cea
+Homepage: https://www.python.org/
+Description: Shared runtime library for Python 2
+ Contains the shared runtime libraries for Python 2.
+Name: Python 2 (runtime library)
+
+Package: libpython3.15
+Architecture: iphoneos-arm
+Version: 3.15.3-3
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 6172
+Provides: python3-lib
+Depends: ncurses, libssl60, libreadline8, libuuid1, libffi8, libzstd1
+Replaces: python3-lib
+Filename: ./debs/libpython3.15_3.15.3-3_iphoneos-arm.deb
+Size: 2662676
+MD5sum: 8ee6e9acf45c7a601e1c88e4a82d2a78
+SHA1: e0740472732d420dc0c16f76d49b8278fcaaa653
+SHA256: 34ec92f7509ac2a1c976b19b14a6a7991a73c2d07d2fe67568f8632818cb72f5
+SHA512: e370a7f5e240b1502946a0f9247bd3936542289dffb9c5f126adc6de96b7a52606ae666747e6031f4c56bf8570a7f90ac5050f71feddc80269948de92ec38763
+Homepage: https://www.python.org/
+Description: Shared runtime library for Python 3
+ Contains the shared runtime libraries for Python 3.
+Name: Python 3 (runtime library)
+
+Package: libreadline-dev
+Architecture: iphoneos-arm
+Version: 8.3-3
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 700
+Depends: libreadline8
+Filename: ./debs/libreadline-dev_8.3-3_iphoneos-arm.deb
+Size: 285172
+MD5sum: c25f11f316b1e2b509619b8e6d738b78
+SHA1: e2b3b2d61ae1e9f2905e0b4e39fcb1ab31b66146
+SHA256: 6e044caac49a5c7362c5477d63853eacb510033501463516c80e3e6b822c178f
+SHA512: a9f9184875fdeb586f8f5c47312eaf9804c7449e42dbee3d217b73ef335eaf7cc27bcee1912f8fb4237349d44e8671de9aecf47c803264b45f0ac1c3640c6c17
+Homepage: https://tiswww.case.edu/php/chet/readline/rltop.html
+Description: Development files for GNU Readline
+ Contains headers, static libraries, and development files for building
+ software against GNU Readline.
+Name: GNU Readline (development files)
+
+Package: libreadline8
+Architecture: iphoneos-arm
+Version: 8.3-3
+Priority: important
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 516
+Provides: libreadline
+Replaces: libreadline
+Filename: ./debs/libreadline8_8.3-3_iphoneos-arm.deb
+Size: 222586
+MD5sum: 971fd9c2e1362227b8b8b54ebc13115a
+SHA1: e9da55f9b42437becca2b51c7140b837e70e61b3
+SHA256: deeef723e6ffc1483591ac65467bd63ae1277aba4a0faaab54397e6beeadd730
+SHA512: 75ee2f262751916ad0315030540178a92b545b2c6854025435e3610fd6167bd8371d2bd460800fced74ce76e505b968bd55daca86033d47420692ce6aef429eb
+Homepage: https://tiswww.case.edu/php/chet/readline/rltop.html
+Description: Library for interactive line editing and history
+ GNU Readline and History libraries providing Emacs and vi line editing
+ and command history for interactive programs.
+Name: GNU Readline
+
+Package: libressl-dev
+Architecture: iphoneos-arm
+Version: 4.4.1-5
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 8452
+Depends: libssl60
+Filename: ./debs/libressl-dev_4.4.1-5_iphoneos-arm.deb
+Size: 2030710
+MD5sum: a947bc7f6343a3320feb472c192ee7f4
+SHA1: c4e1bb71972f6a698ed8d9e19c3ba1e5045b9f93
+SHA256: f2311d78a7a75588fa0693d9b78096103894bc1d89baddfaef7bc4dbc03ac289
+SHA512: 92c748181dbbcba9d09f963f39be8d9e4aad51ce84dd7c885d22aec9f3e79b4128897063e23ec360684e48c44e07274af240d599e1c8e608b03ec1401a748837
+Homepage: https://www.libressl.org/
+Description: Development files for LibreSSL
+ Contains headers, static libraries, and development files for building
+ software against LibreSSL.
+Name: LibreSSL (development files)
+
+Package: libressl
+Architecture: iphoneos-arm
+Version: 4.4.1-5
+Priority: important
+Section: Security
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 4896
+Provides: openssl, netcat, netcat-openbsd
+Depends: ca-certificates, libssl60
+Replaces: openssl
+Filename: ./debs/libressl_4.4.1-5_iphoneos-arm.deb
+Size: 2652268
+MD5sum: 9bc51035df850fbe902ec4eb51319bab
+SHA1: b6858d7afc3e7e435d4b1b22f25fed122d59650e
+SHA256: 5d9971b9753ac7751929a2f4812787267bd4bbb21ebdf8b320dd972d7985feba
+SHA512: 4d93a04afe448814f74a5e4f460dc6eeb5075b55f557ec2cf5fd770397ad5724627b6425b9199ca79e4062d5db618275f750632b2af9452fe6a7af27be98e02d
+Homepage: https://www.libressl.org/
+Description: Open-source TLS and network tools (openssl, ocspcheck, nc)
+ Command-line utilities from LibreSSL, the OpenBSD fork of OpenSSL. The
+ shared runtime libraries live in libssl60.
+Name: LibreSSL
+
+Package: libserf-1-1
+Architecture: iphoneos-arm
+Version: 1.3.10-3
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 136
+Provides: libserf, serf
+Depends: libapr1, libaprutil1, expat, libssl60
+Replaces: libserf, serf
+Filename: ./debs/libserf-1-1_1.3.10-3_iphoneos-arm.deb
+Size: 56608
+MD5sum: 50dd50c1dff1a5872fc39684e7f85c21
+SHA1: 8ee6ab37762c015f9d88735f9091f9ae7ed15d6a
+SHA256: 59968fe008bb63e1b0f4f269ffbb50032bb61d44368079c1c6b68ab1da504fc3
+SHA512: 329000e325bf0b2c59d1e557e1b7132c57374387b91b67fccb264648b8b77db5bc6b09fc968325f8169fbadd396ec69c3f92441f34ef3242802f495c3afa22f2
+Homepage: https://serf.apache.org/
+Description: High-performance asynchronous HTTP client library
+ High-performance C HTTP client library built on APR and LibreSSL, used as
+ the HTTP/HTTPS transport backend for Subversion.
+Name: Apache Serf
+
+Package: libserf-dev
+Architecture: iphoneos-arm
+Version: 1.3.10-3
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 212
+Depends: libserf-1-1
+Filename: ./debs/libserf-dev_1.3.10-3_iphoneos-arm.deb
+Size: 65886
+MD5sum: 2ffe2f1980cb66c2e391325fd0b1a8ce
+SHA1: f30042abdc7808e95872b2877bc5bb93110af74c
+SHA256: 91c1adfce8c98bba88d7b3bf26cd103ac1b2e7976af95d108b5c84ef30f2d547
+SHA512: 1c8b062ef63d05cad3f8dcb6b070fad4b2f4bf258dc69567f3e05e80c15cc08e0e9c44cec5389960c65be982e0278547392124ac8bbaed16da8c7ba76bc4f190
+Homepage: https://serf.apache.org/
+Description: Development files for Apache Serf
+ Contains headers, static libraries, and development files for building
+ software against Apache Serf.
+Name: Apache Serf (development files)
+
+Package: libslang2
+Architecture: iphoneos-arm
+Version: 2.3.3-2
+Priority: optional
+Section: Utilities
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 1368
+Provides: slang-lib
+Depends: ncurses
+Replaces: slang-lib
+Filename: ./debs/libslang2_2.3.3-2_iphoneos-arm.deb
+Size: 540298
+MD5sum: ed79998f6a22114d1a6d0e50a31f646d
+SHA1: f11c3001cf91f2058cd801caf9dd212d9f2ca76e
+SHA256: 9d38fbd756582d6df7477b88a55c0051f18611d04ed5663d7b8d9095f2197319
+SHA512: 2ce284293388726ff42fd8aca9bfc6d44e70cd0fe6870f643158d31bbb4ee18b6a044866f6c2f2e18eab6c3de28c1028083144dc041ea1b2c7e1762a3ea60d72
+Homepage: https://www.jedsoft.org/slang/
+Description: Shared runtime library for S-Lang
+ Contains the shared runtime libraries for S-Lang.
+Name: S-Lang (runtime library)
+
+Package: libssh2-1
+Architecture: iphoneos-arm
+Version: 1.11.1-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 260
+Provides: libssh2
+Depends: libssl60
+Replaces: libssh2
+Filename: ./debs/libssh2-1_1.11.1-2_iphoneos-arm.deb
+Size: 136044
+MD5sum: 25cf2cb5d0daadb290156aaaf5608a96
+SHA1: 97cb6a024ad49bab8b6954e14b45b9c868afde0f
+SHA256: c4eeceb7e131f846b0396695a4ea0146f4b966712d2607364ea9b3cb157ffb73
+SHA512: 55c9e67ccfeea230fa1c0175c4f01b40a20c1775bbdbe1d9b2a9ab5ab1a89a2b76caddec2389411109533242d970e24233cdcc25302911d6cda2ff6da36f8b99
+Homepage: https://libssh2.org/
+Description: Client-side C library implementing the SSH2 protocol
+ Client-side C library implementing SSH2 transport, authentication, channels,
+ SCP, and SFTP for curl and libgit2-style tools.
+Name: libssh2
+
+Package: libssh2-dev
+Architecture: iphoneos-arm
+Version: 1.11.1-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 1164
+Depends: libssh2-1
+Filename: ./debs/libssh2-dev_1.11.1-2_iphoneos-arm.deb
+Size: 204452
+MD5sum: 1de8e36035f31590b0e8fc672302c96b
+SHA1: 99b352d6acb7b229913a1dfd5c2bc3f0b6070b9f
+SHA256: 486b2a6f48b98ee703f234cecc7e6e8fd53e129e8169eee2a4df0c1dd3aa513b
+SHA512: daed40f1e3a7416a5c3782e163105c562d1f56a5edc07a9ee0641a417a177a92ed822c14dd80d73d39d3ef2730423d96e2de7f1931c9472134417b0dc61fe691
+Homepage: https://libssh2.org/
+Description: Development files for libssh2
+ Contains headers, static libraries, and development files for building
+ software against libssh2.
+Name: libssh2 (development files)
+
+Package: libssl60
+Architecture: iphoneos-arm
+Version: 4.4.1-5
+Priority: important
+Section: Security
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 1516
+Provides: libressl-lib
+Depends: ca-certificates
+Replaces: libressl-lib
+Filename: ./debs/libssl60_4.4.1-5_iphoneos-arm.deb
+Size: 825398
+MD5sum: b3c5288598d8c38715880b4bcdc0b1aa
+SHA1: 9823807e22525d2d7c748f5bad27d4c68c96704c
+SHA256: 69ccb83c41fc8ebc10a440e756eff1ba35056b189de746d4bd06b039c73a1eb9
+SHA512: e2858234159d097e0bfc0f451e54738535016b304c9861439662dea1d33ac07f5d28dea576374b622c79f2ff19fe03bcdc1a49f6abf62460cfc4f84a276b641c
+Homepage: https://www.libressl.org/
+Description: Shared runtime library for LibreSSL
+ Contains the shared runtime libraries for LibreSSL.
+Name: LibreSSL (runtime library)
+
+Package: libsvn1
+Architecture: iphoneos-arm
+Version: 1.15.0-2
+Priority: optional
+Section: Data_Storage
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 3916
+Provides: subversion-lib
+Depends: libapr1, libaprutil1, expat, libserf-1-1, libssl60, liblz4-1, libmagic1
+Replaces: subversion-lib
+Filename: ./debs/libsvn1_1.15.0-2_iphoneos-arm.deb
+Size: 1982112
+MD5sum: b79bbb1659dcba1ef4d8bf4cd78dd35a
+SHA1: a6bf5689254c4ee081ea348fab932407dff922fd
+SHA256: 4f14dc4e45d18d941bef3564ff8669497cda1f13bb41af38cb6576bcb8cbe130
+SHA512: 01292de201d3c3dcfc3e1c18183d46f10f5b935cce23d06ca9d7880f1601a445012dc06178a7aee9c14b08366a19689a4d193b7241c1b3c4738747a8be32eb90
+Homepage: https://subversion.apache.org/
+Description: Shared runtime library for Apache Subversion
+ Contains the shared runtime libraries for Apache Subversion.
+Name: Apache Subversion (runtime library)
+
+Package: libtasn1-6
+Architecture: iphoneos-arm
+Version: 4.21.0-2
+Priority: optional
+Section: Security
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 252
+Provides: libtasn1
+Replaces: libtasn1
+Filename: ./debs/libtasn1-6_4.21.0-2_iphoneos-arm.deb
+Size: 61804
+MD5sum: 8b6bccf3f4c5b943e989473b0ba18743
+SHA1: 5ef534b4b29bba89d85464ef9e534c551d771aec
+SHA256: 41fe44ce0bfb079b767c570558abf53aff828eb46b61689a17d321c7b5c2b744
+SHA512: 212334e579c85a7a59559a5d0b305d885ce850ecd2f8192eb7f87204588d84fe2471d74bd6347c3e9845da50332c9737e8bcfd2458221f36916fdd1da51afc85
+Homepage: https://www.gnu.org/software/libtasn1/
+Description: ASN.1 library used by GnuTLS
+ Lightweight ASN.1 encoding and decoding library used by GnuTLS. Includes
+ asn1Parser, asn1Coding, and asn1Decoding utilities.
+Name: GNU Libtasn1
+
+Package: libtasn1-dev
+Architecture: iphoneos-arm
+Version: 4.21.0-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 120
+Depends: libtasn1-6
+Filename: ./debs/libtasn1-dev_4.21.0-2_iphoneos-arm.deb
+Size: 46724
+MD5sum: cc8a5f459f754af09e33349e8e8bb5ee
+SHA1: c14fc4b139db3517f46e6d576805a6951787a0fd
+SHA256: 5d6115d3a79cff8c4580afe7bfba5708b50cc00b221de49b1660c424d684d9fc
+SHA512: d4654f440b80c02add0dfd20b46dd02cf27a37c81c3bc491105ed48576603bfd5149e39a20a33d6a20cd29e197da0f670b0d9fbaba1ff52666fec8bc512eb2f5
+Homepage: https://www.gnu.org/software/libtasn1/
+Description: Development files for GNU Libtasn1
+ Contains headers, static libraries, and development files for building
+ software against GNU Libtasn1.
+Name: GNU Libtasn1 (development files)
+
+Package: libtool-dev
+Architecture: iphoneos-arm
+Version: 2.6.2-3
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 488
+Depends: libltdl7
+Filename: ./debs/libtool-dev_2.6.2-3_iphoneos-arm.deb
+Size: 114432
+MD5sum: 4cf8d5c18a6e1681f459b404fa906645
+SHA1: 471494bdc23814db7210ec0498152989cbc7fd09
+SHA256: 0c2aeaf4620ab271c72b013ff583758d92da69047508ae76559f9b0fbefce172
+SHA512: 1aa33f2e9829dbfbde43565120ac6dc6f23f88beb918c2d336c0a57c2da3336d3bdfc7de440d133ff2cd58b3db31315eeab333686095caa00ff74f46e33d9d82
+Homepage: https://www.gnu.org/software/libtool/
+Description: Development files for GNU Libtool
+ Contains headers, static libraries, and development files for building
+ software against GNU Libtool.
+Name: GNU Libtool (development files)
+
+Package: libtool
+Architecture: iphoneos-arm
+Version: 2.6.2-3
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 2368
+Provides: com.deltaman.libtool
+Depends: m4, libltdl7
+Filename: ./debs/libtool_2.6.2-3_iphoneos-arm.deb
+Size: 567490
+MD5sum: a9bd97e0fe341fd1fcd06f76a26b595f
+SHA1: a571142923350adf7ff6a46c6946d95bc1973f97
+SHA256: f5f3e4680d8f626b75fc93daa94247e5e8ece9b9b4ea1223a91f1945e7e2166f
+SHA512: 6f89f7310ee14ddab457c3f1098ebdb1ba175694943d367df0ae33523a58b4bfe44c7b30173dd0bf0d688fb1bc04c9e676f40196512bc9b278948276dc3c89d5
+Homepage: https://www.gnu.org/software/libtool/
+Description: Generic library support script and runtime loader
+ GNU Libtool script (libtool, libtoolize) for building portable shared and
+ static libraries. The libltdl runtime library lives in libltdl7.
+Name: GNU Libtool
+
+Package: libunistring-dev
+Architecture: iphoneos-arm
+Version: 1.5-3
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 2556
+Depends: libunistring5
+Filename: ./debs/libunistring-dev_1.5-3_iphoneos-arm.deb
+Size: 898720
+MD5sum: e96e8788ec93d994f64ed35f382597a7
+SHA1: 9e6dd6d220d15eade25efef20aee62d2287adce7
+SHA256: 09ac73a5b08d417924a3732d67207785d5bc97a6efd1b9994cecb258c7a503c2
+SHA512: 890fe16ac9a67bef8b7cdb5162650ddc9607ca411eddd26c8093dd15f6211a5ba055c464146b87bdf2f9c4b75ef3cb0ed94bd2aa0803507e43439fe951ed0e1e
+Homepage: https://www.gnu.org/software/libunistring/
+Description: Development files for GNU libunistring
+ Contains headers, static libraries, and development files for building
+ software against GNU libunistring.
+Name: GNU libunistring (development files)
+
+Package: libunistring5
+Architecture: iphoneos-arm
+Version: 1.5-3
+Priority: optional
+Section: System
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 4020
+Provides: libunistring
+Replaces: libunistring
+Filename: ./debs/libunistring5_1.5-3_iphoneos-arm.deb
+Size: 1724960
+MD5sum: 4da7e6a42468ce1a8600935f334a1bb6
+SHA1: 0e8c46d9895423c17f204393cb81dceb3dc5c76e
+SHA256: f5c7df1ed9ec4a7ede2d0782fdea7558d0ee24f77125962bb0850df01cec8978
+SHA512: 6737068cdec646b41c49fbc89c5e3b02be76b7b3b2e8a50565cb2d70d08d781b81f19e30e3c3af0977dbf477dcd0bbbbf6bd8171366e58d1246f09bdc71d6705
+Homepage: https://www.gnu.org/software/libunistring/
+Description: Library for manipulating Unicode strings in C
+ C library for Unicode string manipulation, normalization, casing, line
+ breaking, and encoding conversion.
+Name: GNU libunistring
+
+Package: libuuid-dev
+Architecture: iphoneos-arm
+Version: 2.40.4-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 128
+Depends: libuuid1
+Filename: ./debs/libuuid-dev_2.40.4-2_iphoneos-arm.deb
+Size: 20378
+MD5sum: c80da90a56ff89ffffa3c71f9b598c02
+SHA1: 67839c50362cae38c7ecdcc22c1cb4f01dc12dd3
+SHA256: a4a7c5209c4be8daffcad7ccf782639435aec68014a86d2a8481fd9981423108
+SHA512: 0b6f4c2a0876401d44606cb163f1189c43ad5edffec3c0fa1c90df5c647bc72bb8bb88a7c5e503dfcd4765b984f3ad1deb2ee89c9d98e7f92ceae01cfa88d21b
+Homepage: https://www.kernel.org/pub/linux/utils/util-linux/
+Description: Development files for libuuid
+ Contains headers, static libraries, and development files for building
+ software against libuuid.
+Name: libuuid (development files)
+
+Package: libuuid1
+Architecture: iphoneos-arm
+Version: 2.40.4-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 72
+Provides: libuuid, uuid
+Replaces: libuuid, uuid
+Filename: ./debs/libuuid1_2.40.4-2_iphoneos-arm.deb
+Size: 16204
+MD5sum: 2ae975960bc85acac14a580a572bc4bb
+SHA1: 96aad0aa68bfaf98a74c86fed73367492330a192
+SHA256: 8a5872bc60d03c64d1d7894ee5c8e9b2627f9352d896b898ccd959a50754487f
+SHA512: f38da1f10103b863d20c8a359c515a0f4a153e26087cf59dd3bad485cfa3dab3cc0d3d58612fc035d0e770f4e0e0eb0d5c45847daf7fca85cea944f54b375018
+Homepage: https://www.kernel.org/pub/linux/utils/util-linux/
+Description: Universally Unique Identifier (UUID) library
+ Portable library from util-linux for generating, parsing, and comparing
+ RFC 4122 universally unique identifiers.
+Name: libuuid
+
+Package: libxxhash0
+Architecture: iphoneos-arm
+Version: 0.8.4-2
+Priority: important
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 84
+Provides: xxhash-lib
+Replaces: xxhash-lib
+Filename: ./debs/libxxhash0_0.8.4-2_iphoneos-arm.deb
+Size: 33356
+MD5sum: 1ac1887b1983ee32f180cd0ff0365cec
+SHA1: 1a635820d582d68ca7eaa7cb446fd98b4d0e5088
+SHA256: f8cfda2b112276e3716611defc6a1034a37ff966f9fc94ec9a06b5192f2ca169
+SHA512: 1e8f78b3123016b2323277ac7c91c7fcdb03921939b283695fdd048cb73e98d8c0e4c17bc50c7c576f4323f4bd200d40d64ebb24ddee61d6ac9077cc2e3f6bed
+Homepage: https://xxhash.com/
+Description: Shared runtime library for xxHash
+ Contains the shared runtime libraries for xxHash.
+Name: xxHash (runtime library)
+
+Package: libzstd1
+Architecture: iphoneos-arm
+Version: 1.6.0-2
+Priority: important
+Section: Archiving
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 560
+Provides: zstd-lib
+Replaces: zstd-lib
+Filename: ./debs/libzstd1_1.6.0-2_iphoneos-arm.deb
+Size: 306812
+MD5sum: 499d5e5098077c30bc7fa6eb0a955e32
+SHA1: f0a45105c6ecf9f4815af03a550f139ff5040e5c
+SHA256: 99e9cb799ab05e5f25bc987e9a77fd5d591ed2ddf5e1a42742a349d00692551b
+SHA512: 76f2736d036bf6c7cada2d78e8fe8889355d079718c6068ea64e4c6d41ddbe822305394d08eb524fd83b4896157cfc45fc4a0160d0716b1467fcf4945f2abbe6
+Homepage: https://facebook.github.io/zstd/
+Description: Shared runtime library for Zstandard
+ Contains the shared runtime libraries for Zstandard.
+Name: Zstandard (runtime library)
+
+Package: lsof
+Architecture: iphoneos-arm
+Version: 4.99.7-2
+Priority: standard
+Section: System
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 292
+Depends: liblsof0
+Filename: ./debs/lsof_4.99.7-2_iphoneos-arm.deb
+Size: 98598
+MD5sum: b2f1aedddb0e6b7a647782a86cb8d848
+SHA1: 968fe6f701f09d37daa070cf5c2b238163231f1a
+SHA256: f058bc4546ec460851ebe6339c4007fc9abe64878dc73fffab6c33090d4804b5
+SHA512: fe5b30b8d958ba52c05d7a7216032ccaeaa3fc31ebd188e0225c806eddd3d68a3dc2b1329d9db571aca2e78e809336f70066458c091c533a7d44a1f2308a0eba
+Homepage: https://github.com/lsof-org/lsof
+Description: Utility to list open files
+ Lists information about files, sockets, pipes, and directories opened by
+ running processes using the Darwin libproc interface.
+Name: lsof
+
+Package: lua-dev
+Architecture: iphoneos-arm
+Version: 5.5.1-1
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 400
+Depends: lua
+Filename: ./debs/lua-dev_5.5.1-1_iphoneos-arm.deb
+Size: 184138
+MD5sum: b60869fe6fbd261dd2271ead947a7ddb
+SHA1: 62be0893a49953a5cfbd655305fe9a54b290df7d
+SHA256: 882f2cc383813713924c8472e8e2c2f7aa20b3f0345240239c270c29f9cf0a77
+SHA512: 87dca5ea3b82e635a3ee8df4fd40d8f768a4bdc00aa4cbd64e2153e29c88282e7ebbb079815aa2371b9f48478995ffe874bb9980ebfa7c8537e4c250efa5401c
+Homepage: https://www.lua.org/
+Description: Development files for Lua
+ Contains headers, static libraries, and development files for building
+ software against Lua.
+Name: Lua (development files)
+
+Package: lua
+Architecture: iphoneos-arm
+Version: 5.5.1-1
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 468
+Filename: ./debs/lua_5.5.1-1_iphoneos-arm.deb
+Size: 218056
+MD5sum: da5fc320b73030123e4fdae46704f485
+SHA1: d846ab1cd698b093456acdbbe997539848610c6b
+SHA256: becca63d4d1f88e2bfb299a5b739445d13e37980f3186b101d0d968c0a96808b
+SHA512: e2536e88980db927bc047a95d7f02f9925ab113fa68f2720b9263e2a02c2b521fac12594276d568f40e7909873ac7299c0a8af73ed622a0e782f93ebf1b687f8
+Homepage: https://www.lua.org/
+Description: Lightweight embeddable scripting language
+ Fast, lightweight, embeddable scripting language with a clean C API.
+ Includes the lua interpreter and luac bytecode compiler.
+Name: Lua
+
+Package: luajit-dev
+Architecture: iphoneos-arm
+Version: 2.1.1764341850-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 672
+Depends: libluajit-5.1-2
+Filename: ./debs/luajit-dev_2.1.1764341850-2_iphoneos-arm.deb
+Size: 358826
+MD5sum: 3528e41be7c8cb76af85b8470fab72d5
+SHA1: 53ddb5afe9318fa871b84ce12a4ec198d22bfe5d
+SHA256: 2a8c387f241c478c39b74845f1c7ad5882a02407da5fa98056d916bade96f168
+SHA512: cc08985eedb3fafb670e47ce6cac7e8aadd19d509a41989250e3499adc36404af03ab85ff3c6606b28104803e37e8b52cd5686567855bab4578dce61bd2cc8e5
+Homepage: https://luajit.org/
+Description: Development files for LuaJIT
+ Contains headers, static libraries, and development files for building
+ software against LuaJIT.
+Name: LuaJIT (development files)
+
+Package: luajit
+Architecture: iphoneos-arm
+Version: 2.1.1764341850-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 1352
+Depends: libluajit-5.1-2
+Filename: ./debs/luajit_2.1.1764341850-2_iphoneos-arm.deb
+Size: 687226
+MD5sum: 8712d534e531884984afb45856b4d803
+SHA1: 9281e11fa17ba66871f202ce4637805f209af21b
+SHA256: b2b50e8054c3b2dc5d90f8b132374938a5da0a283f7739d962cf9787b871c736
+SHA512: e9317fe8e75960cadb658087452b4096b19d164ff4cdd5e2e844b4ef0726757aea0909bebfe5c7e6749d5793f0cc02617fe54caa233dd6d2ee0cf771ee66da2f
+Homepage: https://luajit.org/
+Description: Just-In-Time compiler for Lua
+ Fast, Lua 5.1-compatible runtime featuring a tracing Just-In-Time (JIT)
+ compiler and foreign function interface (FFI).
+Name: LuaJIT
+
+Package: lz4-dev
+Architecture: iphoneos-arm
+Version: 1.12.0-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 304
+Depends: liblz4-1
+Filename: ./debs/lz4-dev_1.12.0-2_iphoneos-arm.deb
+Size: 127716
+MD5sum: 5383b162819dbf7478e9629773b3cd61
+SHA1: 6b1858106ed3751b4b8f17b5a4b4e44cee490ab2
+SHA256: 0e89d3a1dc6064e1f0e7c8beb2db870987655cb484d8e10580649d02b5dcc022
+SHA512: 22ffdfcff824d47ffd7a74bb8d4138c2e7609ca06978d8b73b9ef73c36693c496466c3e7e82a703ba5367f5d7e953c8dc25c6340a69f8a6b4db3a088ba60ec80
+Homepage: https://github.com/lz4/lz4
+Description: Development files for LZ4
+ Contains headers, static libraries, and development files for building
+ software against LZ4.
+Name: LZ4 (development files)
+
+Package: lz4
+Architecture: iphoneos-arm
+Version: 1.12.0-2
+Priority: optional
+Section: Archiving
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 304
+Depends: liblz4-1
+Filename: ./debs/lz4_1.12.0-2_iphoneos-arm.deb
+Size: 145846
+MD5sum: 8c5207c2ef648f044f6036dcb7252423
+SHA1: e132dd03976b38f6e72325a9a950478071f9f11d
+SHA256: 91efb99c9d8841025baaff7183563189bf423574d61fb4fd779b4ce4a5de1615
+SHA512: d0e1cfe78e0fde99875296c29b6078c805e818dec7cf534f157f6368d27983c4536d701672dd098123013495344cc4b7979963f67bea02c0672db7cd63df06c0
+Homepage: https://github.com/lz4/lz4
+Description: Fast lossless compression command-line tool
+ Extremely fast lossless compression algorithm focused on compression and
+ decompression speed. The shared library lives in liblz4-1.
+Name: LZ4
+
+Package: lzip
+Architecture: iphoneos-arm
+Version: 1.26-1
+Priority: optional
+Section: Archiving
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 372
+Filename: ./debs/lzip_1.26-1_iphoneos-arm.deb
+Size: 151716
+MD5sum: 9cc5f850669843cb132490f7abbaa523
+SHA1: f32796d9c39a027993c2f8d881dbd3751b9013ed
+SHA256: 9d137e71dc2e174c4b04f80edbc71ae9c914bba773adfaefae9dd3a5f2316638
+SHA512: 9cfb753b86d942c5d71be78da73e3e50829b8d5d5e48a60f564af9df0c4e4d5e379c751139266a0430b0f69f29a8dbfd42e3804ef0b82f5ebcf5d6c0e967797f
+Homepage: https://www.nongnu.org/lzip/
+Description: Lossless LZMA-based data compressor
+ Simple, lossless data compressor based on the LZMA algorithm with built-in
+ integrity checking for long-term archiving.
+Name: Lzip
+
+Package: m4
+Architecture: iphoneos-arm
+Version: 1.4.21-4
+Priority: optional
+Section: Scripting
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 1664
+Filename: ./debs/m4_1.4.21-4_iphoneos-arm.deb
+Size: 973618
+MD5sum: bd821f207170c75e3877f9e91fabdc88
+SHA1: 14d9a06c5bc687dac035b9f68c71d318e4b9f4d3
+SHA256: 1fb405e452eeb640b04ac9f48c10ee031812cd1268011d316a8980c0543f44bf
+SHA512: 6a80e9acf705363539053d79d7fe41964cd6b6e1034f489a3da7ee8e9e4d87f2ca52dedf599c06c217a9b3f840a9498499d87093f6c0763d18d01f13574a4163
+Homepage: https://www.gnu.org/software/m4/
+Description: Traditional Unix macro processor
+ GNU implementation of the Unix macro processor, used heavily by Autoconf,
+ Automake, Bison, and Flex.
+Name: GNU M4
+
+Package: make
+Architecture: iphoneos-arm
+Version: 4.4.1-1
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 912
+Filename: ./debs/make_4.4.1-1_iphoneos-arm.deb
+Size: 301436
+MD5sum: 631b34d372bfa8a1afc0bd65aac85d04
+SHA1: 5c28086f1e82b093caeeac7bbb138e3f844b8531
+SHA256: 4f86da8bd8788a440aa6b49680505abd7f2b286715f6410a139b0191c3be1fd8
+SHA512: c6c4e38b5f86d33793718577140c5312ba6bf2e3fe204f6d01235c2d94e67e45936f1965e124d624ab3f27df3cb7dea85f48efd07c5d21bff2af129215d251c6
+Homepage: https://www.gnu.org/software/make/
+Description: Tool for controlling generation of executables and targets
+ GNU Make determines which parts of a project need rebuilding and runs the
+ commands described in Makefiles.
+Name: GNU Make
+
+Package: mandoc
+Architecture: iphoneos-arm
+Version: 1.14.6-1
+Priority: important
+Section: Documentation
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 2720
+Provides: man, man-db
+Filename: ./debs/mandoc_1.14.6-1_iphoneos-arm.deb
+Size: 1339344
+MD5sum: b87bf6ede1a5b50ee0fc3a6e8188d5f8
+SHA1: 0554e8064400065ba96589c8d61d056f16c4d860
+SHA256: 1a04c925bc67f69f0aacd6c7224650a15476d848b03063f64df8fae36a600f7f
+SHA512: ab68881ab474ec8332b2125ab085ec2ce35f0fd5620fc33a3e8509357dc36eec5dd2e664d03da3816fe9a80502f59470b36c8bf5fc14a3e9e88a76e4c9fce87f
+Homepage: https://mandoc.bsd.lv/
+Description: BSD mandoc compiler and man page viewer
+ Suite of tools compiling mdoc, man, tbl, and eqn manual pages, including
+ man, apropos, whatis, and makewhatis for reading installed documentation.
+Name: mandoc
+
+Package: mc
+Architecture: iphoneos-arm
+Version: 4.8.33-1
+Priority: optional
+Section: Utilities
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 3120
+Depends: libslang2, libglib2.0-0, ncurses
+Filename: ./debs/mc_4.8.33-1_iphoneos-arm.deb
+Size: 832464
+MD5sum: 6c32ca6e8920c9b3c7ecc8c3178e2bc9
+SHA1: 61906be7fac3f26b5c76d2e209e3b58aea7d2229
+SHA256: ece57234df79e0541541c7300c62befe00d70f9f3f52c0c815b3ac91592d52c0
+SHA512: ed1eeac78b980b9ad8e6b0f1b3f828b5feead88155b5c1ef43de56a1e5af65e985eb09461e580f3ed14aa4e7affc5d355ef633a884ab0a5d124feb9c2f694725
+Homepage: https://midnight-commander.org/
+Description: Visual text-mode file manager for Unix-like systems
+ Dual-pane terminal file manager with built-in viewer, editor, archive
+ browsing, and virtual filesystem support.
+Name: Midnight Commander
+
+Package: nano
+Architecture: iphoneos-arm
+Version: 8.7.1-1
+Priority: optional
+Section: Text_Editors
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 1032
+Depends: ncurses
+Filename: ./debs/nano_8.7.1-1_iphoneos-arm.deb
+Size: 394912
+MD5sum: bcb2f0cdc055c181f74ddff2372ae993
+SHA1: 467c047ea506478ffbc68f3c528ee4b96d324a4b
+SHA256: 7d0c55872b48d729c9b1cd0da9c368e414bf62343f37c73b0f62a12ef1baff28
+SHA512: 8f15bd16030058eb1392968898ebceefe8e0aeb1eb763f4e3bd849aeaab7f9a93003ee2694982a4851a4d6372621288e0a3caf7ebd2f825be6cf1c9f81b9048b
+Homepage: https://www.nano-editor.org/
+Description: Simple and user-friendly terminal text editor
+ Lightweight, approachable terminal text editor with syntax highlighting,
+ search/replace, and interactive shortcut hints.
+Name: GNU nano
+
+Package: ncdu
+Architecture: iphoneos-arm
+Version: 1.22-1
+Priority: optional
+Section: System
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 256
+Depends: ncurses
+Filename: ./debs/ncdu_1.22-1_iphoneos-arm.deb
+Size: 117564
+MD5sum: acdf6dc5306ac0b87270a1de8bbcd8ef
+SHA1: d3626ada350f05abe798e916b1f69d61abb8f36b
+SHA256: 85ab4cafd4f8dd1fb49890f794fe056bc317baa2df19443cc6c7bcf24c029804
+SHA512: d81f2557b52c30717c40c74dc034e30e88e842dd71893b8fa765b4d3253214fdc0bc7999bdc458e07cf3e8bddb42ac742dad47427b1bf0f2e0b0aa6f9fdcafe4
+Homepage: https://dev.yorhel.nl/ncdu
+Description: NCurses-based disk usage analyzer
+ Fast terminal disk usage analyzer with an interactive ncurses interface
+ for inspecting and deleting large directories.
+Name: ncdu
+
+Package: ncurses-dev
+Architecture: iphoneos-arm
+Version: 6.6-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 852
+Depends: ncurses
+Filename: ./debs/ncurses-dev_6.6-2_iphoneos-arm.deb
+Size: 309442
+MD5sum: ca4b4485903e3bbd38ea54cba1b2a27c
+SHA1: 8abb838470d55fd39d5d4d3549b643e46c9eedff
+SHA256: ca8b44b86ed707893b75883f2c6226526a095898b450d33fdfab9336a60dbc6f
+SHA512: 7240b8783f4aa5391e230118cff33272390279d7c09073220d0199d94bd0d946c9170b373b81b879a80b43ce2eff6c3cb8233610078af6625d73486c8d5a1910
+Homepage: https://invisible-island.net/ncurses/
+Description: Development files for ncurses
+ Contains headers, static libraries, and development files for building
+ software against ncurses.
+Name: ncurses (development files)
+
+Package: ncurses
+Architecture: iphoneos-arm
+Version: 6.6-2
+Priority: required
+Section: System
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 8856
+Breaks: bash (<< 5.3)
+Filename: ./debs/ncurses_6.6-2_iphoneos-arm.deb
+Size: 881304
+MD5sum: e389580b4fa80d3581c38e733972b2d1
+SHA1: 710fe30506f0a58dfe5d58424b15bc7566410a62
+SHA256: 9f925c4f41cba71c40b51e61502568757bcba2d5f3ef8fc40c8b50b63053f540
+SHA512: b6bf278007de9c7fe04315d8a0a86d153b9f25860cdf54b4bb0708ddfbc7cfa44c66b53c52b91fb4b575dea3680a76766484d6fb6dc6c73658865541c5f555b4
+Homepage: https://invisible-island.net/ncurses/
+Description: Terminal handling library and terminfo database
+ Terminal capability database (terminfo) and C library for building
+ terminal-independent text user interfaces.
+Name: ncurses
+
+Package: nettle-dev
+Architecture: iphoneos-arm
+Version: 4.0-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 2472
+Depends: libnettle9
+Filename: ./debs/nettle-dev_4.0-2_iphoneos-arm.deb
+Size: 822914
+MD5sum: 525da7b4a76770e3e91dde47062046aa
+SHA1: 8797b904c8427b3664003f4062bc50a6fa9c3cef
+SHA256: 44e6242ad5deadde6f2861a7addaafaac658ba6fada38536661a5229518ffe8a
+SHA512: ddfe7eca46a59734402eadeb0bbea88613508226715718349b562a3bc6aa3a1274a02cfa0696535a916db71ae122adc33489372357ffbb5df80e3b4e3c089cf6
+Homepage: https://www.lysator.liu.se/~nisse/nettle/
+Description: Development files for GNU Nettle
+ Contains headers, static libraries, and development files for building
+ software against GNU Nettle.
+Name: GNU Nettle (development files)
+
+Package: nettle
+Architecture: iphoneos-arm
+Version: 4.0-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 280
+Depends: libgmp10, libnettle9
+Filename: ./debs/nettle_4.0-2_iphoneos-arm.deb
+Size: 34398
+MD5sum: 0ed748173dc1815c4535045383cedf3a
+SHA1: dff9c066775f70215965a9dd2fd1d13bb712c86b
+SHA256: 7e125a6c8202b596d887b996c833ee705d1d26ae79903b19160cfbd405a44adc
+SHA512: 716cd22a5fbb08d2ffc830ec9c4fbef40d104db7b7aafd68b69bb66abc1befe930650f9cb90eb47330fab3d735bbee2aacf2e46e24abf609854a4da573f85454
+Homepage: https://www.lysator.liu.se/~nisse/nettle/
+Description: Low-level cryptographic library
+ Low-level cryptographic library designed to fit easily into any context,
+ used as the crypto backend for GnuTLS.
+Name: GNU Nettle
+
+Package: network-cmds
+Architecture: iphoneos-arm
+Version: 396.6-1
+Priority: important
+Section: Networking
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 824
+Filename: ./debs/network-cmds_396.6-1_iphoneos-arm.deb
+Size: 188886
+MD5sum: 651407c772bcb6dec70db2e1f72dc9c0
+SHA1: 355f115252c0dfa8f8954964062069ffd8da34b1
+SHA256: 88036ed2c1e938781ecd4436b44168e139f8369927ac79775401aae6f28ddad0
+SHA512: a88beaff03a33bca74a668e6e266a808313365f7daff15f0ed71630c150fa50b93b9a97103a0be4383ff48555dd6ac24e04c0706bfb59db018ca9fe66fd4804a
+Homepage: https://github.com/apple-oss-distributions/network_cmds
+Description: Apple network tools (ifconfig, netstat, ping, route, traceroute)
+ Selected utilities from Apple's network_cmds distribution: arp, ifconfig,
+ ip6addrctl, ndp, netstat, ping, ping6, route, traceroute, and traceroute6.
+Name: Network Commands
+
+Package: ninja
+Architecture: iphoneos-arm
+Version: 1.13.2-1
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 588
+Filename: ./debs/ninja_1.13.2-1_iphoneos-arm.deb
+Size: 263516
+MD5sum: e7dc692907dc5897c8400af42571f89e
+SHA1: 2b89bfe380e806449844206805c44de551f0403b
+SHA256: 88bdacf7f5acb8a7c3f57beb01331c1afa965ea6c8cea0348daeeff06741783d
+SHA512: 196d771fd1b2eac4d98357010551b3885eb6db658e232d35349f082c9ac7d380f38a94e8d620a115b24dea017fc5998d32cef2eebd9a58204ac9e413c9ab5e3a
+Homepage: https://ninja-build.org/
+Description: Small build system focused on speed
+ Minimalist, fast build system designed to execute build graphs generated
+ by higher-level tools such as CMake or Meson.
+Name: Ninja
+
+Package: oksh
+Architecture: iphoneos-arm
+Version: 7.9-1
+Priority: optional
+Section: Terminal_Support
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 448
+Depends: ncurses
+Filename: ./debs/oksh_7.9-1_iphoneos-arm.deb
+Size: 203826
+MD5sum: 1900c66b10356093ad5be68427d261a1
+SHA1: 5cbd5c792fd3dc39661b9773f8c407d45d0807b9
+SHA256: 0f3a07eac79677ff7c08b2ab7364ebcd53c07f98a02b2dd5dd148b31965323e7
+SHA512: 6d4d423721e040e134cf6a127b93b8f9bb18708e45c750c46b742f6ed757f5cc8bbb5100a9b8bc71e41f9fbfa4ef922b32e640ac173b9419a55dea2aecf45f4e
+Homepage: https://github.com/ibara/oksh
+Description: Portable OpenBSD Korn shell
+ Portable version of the OpenBSD Korn shell (ksh) with POSIX compliance,
+ interactive editing, and minimal footprint.
+Name: oksh
+
+Package: openssh
+Architecture: iphoneos-arm
+Version: 10.6p2-5
+Priority: standard
+Section: Security
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 6208
+Provides: openssh-global-listener, openssh-server, openssh-client
+Depends: libssl60, libedit0, ncurses, libpam2
+Conflicts: openssh-global-listener, openssh-server, openssh-client
+Replaces: openssh-global-listener, openssh-server, openssh-client, pam (<= 32.1-4)
+Filename: ./debs/openssh_10.6p2-5_iphoneos-arm.deb
+Size: 2643100
+MD5sum: dbc0bd3ffa6d42628074c0203b15833c
+SHA1: c8093f0f5ae5dcd1b1361e94422c3808de1102e7
+SHA256: 02a8d472f20e1c3e17259f60be3af20b6dbf88a1abbf06557ed434f66655e4ef
+SHA512: 985800aa1117354aa1875cdd1655c01619121c8e83fa4f384c20ab2a02b40c2c44b8515d73b391ab0077daf5614d661357bd86f77e0850bb17eff9e6982c99e2
+Homepage: https://www.openssh.com/
+Description: Secure shell (SSH) client and server
+ Client and server tools for encrypted remote login and file transfer
+ (ssh, scp, sftp, sshd).
+Name: OpenSSH
+
+Package: patch
+Architecture: iphoneos-arm
+Version: 2.8.1-1
+Priority: standard
+Section: Utilities
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 248
+Filename: ./debs/patch_2.8.1-1_iphoneos-arm.deb
+Size: 107376
+MD5sum: 3dba3b30bfb572ed40ea23f2a66452ad
+SHA1: ce57f430ced98699921e43ff9c610e0377391a2f
+SHA256: 237e15c083cee44a882e3a79aecd50f96ae26e7bff4ef2aec1c88720e12b4104
+SHA512: df9b703a58952214565a747d3b1ea67eecf646b472afd7def585183af0f82c7394c4e4b04569f6139d60265c0ca1dd1d59512f37f97e4524e267d07dedaae575
+Homepage: https://www.gnu.org/software/patch/
+Description: Apply diff files to original files
+ Takes a patch file containing difference listings produced by diff and
+ applies those differences to one or more original files.
+Name: GNU Patch
+
+Package: pcre2-dev
+Architecture: iphoneos-arm
+Version: 10.50-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 2336
+Depends: libpcre2-8-0
+Filename: ./debs/pcre2-dev_10.50-2_iphoneos-arm.deb
+Size: 706690
+MD5sum: e053a72e3c32cd49e58828d23c1dc34d
+SHA1: 577dd71737b66397a39842f1ac1d47e0710d650b
+SHA256: 5271dade688caea4a7619fc35ff9fbf0a1973ec3f997102c6a93882f7bbf0ed3
+SHA512: 0450c3d53f333a68bb651fa5baf5e17b0a07c006ecb2a261c4009eeb2fcb2ae628c2ad72b67d75d2509db2faee804eeb1ffc8d60eaf569a5ede2b50ee84926c6
+Homepage: https://www.pcre.org/
+Description: Development files for PCRE2
+ Contains headers, static libraries, and development files for building
+ software against PCRE2.
+Name: PCRE2 (development files)
+
+Package: pcre2
+Architecture: iphoneos-arm
+Version: 10.50-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 4052
+Depends: libpcre2-8-0
+Filename: ./debs/pcre2_10.50-2_iphoneos-arm.deb
+Size: 899210
+MD5sum: c4c9df8f43844f6e1ca196fe88b67b43
+SHA1: 63dcae7f356ed6639ca98a558fb6650f31a357b3
+SHA256: 5b52ea83fbc9dee41967c1ebf791bd151e1ed383061b5fb14c7a7fb55318025a
+SHA512: 64623cb944490f979136bd5898e0e267b6cc0102f01cfe57390b814fd1dab515b5d3dd1045b11f243ee527af89140fc7420e1293b689057c4f228424f6b28230
+Homepage: https://www.pcre.org/
+Description: Perl-compatible regular expression utilities
+ Includes pcre2grep and pcre2test built against the revised PCRE2 engine.
+ The shared runtime libraries live in libpcre2-8-0.
+Name: PCRE2
+
+Package: perl-dev
+Architecture: iphoneos-arm
+Version: 5.44.0-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 8928
+Depends: perl
+Filename: ./debs/perl-dev_5.44.0-2_iphoneos-arm.deb
+Size: 1727178
+MD5sum: f6fa0fa33238e174508c4b180d0e5675
+SHA1: 54aa2801d918fad94ea00a0c02f5c48d805ad4eb
+SHA256: 5e0430fbe6d159428bcd4ee4be461319c40ab1f1480150a913871c4675c53251
+SHA512: 3041594756d6d0a9e6ea184c8bec2cea797663b6f22103f8da5b862e44005b2c9b438b8bdc5000e8e2701815328f3db4ae8a085e8f05b9f597c7bac1515cadab
+Homepage: https://www.perl.org/
+Description: Development files for Perl
+ Contains headers, static libraries, and development files for building
+ software against Perl.
+Name: Perl (development files)
+
+Package: perl
+Architecture: iphoneos-arm
+Version: 5.44.0-2
+Priority: standard
+Section: Scripting
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 69564
+Filename: ./debs/perl_5.44.0-2_iphoneos-arm.deb
+Size: 18551560
+MD5sum: 5ceb236cda88210946bef95fc334184a
+SHA1: 7135e4c2ba0b31400bdef7004fc058cc55391aba
+SHA256: db4e1811e7a8994e91431ca6dc60f0e256a350fda4ec19e7cdf95b739d6ef2e8
+SHA512: 6050fccaf4fc84be4f57f288fbdf50a1ee906fc6436913b5d835ac1161f138babd8ec51cde9975a13746310760f74b544ecd21a897a72d3103be8370773a6cd1
+Homepage: https://www.perl.org/
+Description: General-purpose scripting language
+ Practical Extraction and Report Language runtime and standard library,
+ required by dpkg scripts, autoconf, automake, and localedef.
+Name: Perl
+
+Package: pigz
+Architecture: iphoneos-arm
+Version: 2.8-1
+Priority: optional
+Section: Utilities
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 220
+Filename: ./debs/pigz_2.8-1_iphoneos-arm.deb
+Size: 89240
+MD5sum: 1049d2fbb4e059e090ed15ff736e6693
+SHA1: ff842a23492971cde1aca2a38c9d76f1c9674e4c
+SHA256: cc3f14ea1a4074f7f8e24db0e38ed30494ce2e4a2830e092ef718a7f8ee37609
+SHA512: 32899e4b25c53b911317711983bde4d28dbc9366ac643690bfb8af1f0a4905581964de81507981315e78eaa09cf75dc01ae4a40c5f993ab3c4944d70e44f0b09
+Homepage: https://zlib.net/pigz/
+Description: Parallel implementation of gzip
+ Multi-threaded implementation of gzip that uses multiple CPU cores when
+ compressing data into standard .gz archives.
+Name: pigz
+
+Package: pkg-config
+Architecture: iphoneos-arm
+Version: 0.29.2-1
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 1284
+Filename: ./debs/pkg-config_0.29.2-1_iphoneos-arm.deb
+Size: 824456
+MD5sum: 272586d08ee735a83b2362c427f62e2d
+SHA1: 10331d5cb841a7ac67b39450e4e320cf86de2d36
+SHA256: 231d8a676ef7f57c08533589ceac8190024d8f254e5cf91ed6bfcf3e67ed64d8
+SHA512: 06d35e470e7397dc769212ef1216f7ab9aa987fc43beb4b692c7992a860bd1dfd8df7be7ea6e50df191d43a8d13dbbad980014ebe106309ab994c679dbac7518
+Homepage: https://www.freedesktop.org/wiki/Software/pkg-config/
+Description: Helper tool for querying compiler and linker flags
+ Reads .pc metadata files to emit compiler include and linker flags for
+ installed development libraries.
+Name: pkg-config
+
+Package: plotutils-dev
+Architecture: iphoneos-arm
+Version: 2.6-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 2664
+Depends: libplot2
+Filename: ./debs/plotutils-dev_2.6-2_iphoneos-arm.deb
+Size: 997610
+MD5sum: 1149c551207abe77bc2cecbdec677a4d
+SHA1: 7256f997aac3cc3e5043ce1720e109908f76e29f
+SHA256: 36f3ddaf2409b171ca8651a60c84b45e00cd977cf06d25bdbfb4a252c7a75e34
+SHA512: 5b83f39218dc34446b3148c6a264d57f6c06593f609ee5487e2c2c24c0911e42e0a22344aae63cfecafd3eac1e80c9b0a3ce52fa8e5416ba58de2af5987dde53
+Homepage: https://www.gnu.org/software/plotutils/
+Description: Development files for GNU Plotutils
+ Contains headers, static libraries, and development files for building
+ software against GNU Plotutils.
+Name: GNU Plotutils (development files)
+
+Package: plotutils
+Architecture: iphoneos-arm
+Version: 2.6-2
+Priority: optional
+Section: Utilities
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 2312
+Depends: libplot2
+Filename: ./debs/plotutils_2.6-2_iphoneos-arm.deb
+Size: 713448
+MD5sum: 8b4e72a76ababf6edbdb0c743a1f78bf
+SHA1: 56675c36fcc7be49695710387c984ae993cc2dae
+SHA256: 0d4b223ed8696f4b69e666d90cfe8c2116e8cbbde1dcedef3b74874b82755353
+SHA512: cb319cf71d56b2711dc9498e7115babee621b3b5fdb014ce6924b81785c9419a138390c527bffc1cc60d55da3016b2b9bff8fe9a1fe7cc30093ac50f06ef8622
+Homepage: https://www.gnu.org/software/plotutils/
+Description: Tools and libraries for 2D plotting
+ GNU utilities (graph, plot, spline, tek2plot) for generating 2D scientific
+ plots and vector graphics. Shared libraries live in libplot2.
+Name: GNU Plotutils
+
+Package: power-management
+Architecture: iphoneos-arm
+Version: 321.24.1-1
+Priority: optional
+Section: Utilities
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 80
+Provides: caffeinate
+Filename: ./debs/power-management_321.24.1-1_iphoneos-arm.deb
+Size: 5102
+MD5sum: e852c935369779e96e2273b1d617da05
+SHA1: 1542bcf98974fc631ae79ff9e99c0111373ecbfb
+SHA256: b522aa30c2ae76153b9a927bc195cc9331266d2f2498e53ee4a68f90fb695dc5
+SHA512: 664338117d65b4122b65178f459084d64e13e82cde19c4d7b609e0683214e3f58b9d8c176f69858018b0969d14b665abd9e0586008d273599517d4900e4e9ca2
+Homepage: https://github.com/apple-oss-distributions/PowerManagement
+Description: Apple power management utilities (caffeinate)
+ Apple PowerManagement CLI toolset providing caffeinate to hold IOKit power
+ assertions and prevent system or display sleep during commands.
+Name: PowerManagement
+
+Package: profile.d
+Architecture: iphoneos-arm
+Version: 1-1
+Priority: required
+Section: System
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 20
+Filename: ./debs/profile.d_1-1_iphoneos-arm.deb
+Size: 950
+MD5sum: 89c905f4afdc97ddb0b7ace6e98e5bdb
+SHA1: 5b3e4622d7c9638de38a80db63b42a5b48e923b3
+SHA256: 7692f87c8799fe385e57215ce9da47c2260cff8e65d3dd7b4f0c9fa1d04e3312
+SHA512: 7d213c1b743b416dd17b6606aa8eae2b1e578ff4086a92d8f67f228316dc0d617bf609fe361cc0e0049099b110ce6797da6c29012d781f24f52b13de925e1a7d
+Description: System shell profile configuration and /etc/profile.d support
+ Installs /etc/profile, /etc/zprofile, and /etc/profile.d integration for
+ login shells on iOS.
+Name: Shell Profile Configuration
+
+Package: python2-dev
+Architecture: iphoneos-arm
+Version: 2.7.18-4
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 6648
+Depends: libpython2.7
+Filename: ./debs/python2-dev_2.7.18-4_iphoneos-arm.deb
+Size: 2863570
+MD5sum: 4dd3f819433b233e4aa7ee39a51cd79a
+SHA1: 6865cf19c0400e231febb4e9a4154ac3f21f57c4
+SHA256: 609029c3d40e4ba96b1450f4c45047365b1bca14f2c6a0db741dd9071da61540
+SHA512: da894c3c8e974f31e05ab7182d923271bd9e9a88f01ec1ee01dd234d1efac80ce097686fd94975a1d8e0e3cbff38a321d1d00c02872afbab593c28495b45aa1a
+Homepage: https://www.python.org/
+Description: Development files for Python 2
+ Contains headers, static libraries, and development files for building
+ software against Python 2.
+Name: Python 2 (development files)
+
+Package: python2
+Architecture: iphoneos-arm
+Version: 2.7.18-4
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 42688
+Provides: python
+Depends: libssl60, libreadline8, ncurses, libpython2.7
+Replaces: python
+Filename: ./debs/python2_2.7.18-4_iphoneos-arm.deb
+Size: 10121116
+MD5sum: 84cd2827047fab36dee666f404f37bfa
+SHA1: 59fe21d3139843bf4e7e5f35dbbe76cb50a5c92c
+SHA256: b096775d302e1a1e407cc51d519ebd21716c447b35f723dcfbd2e98009e5404c
+SHA512: 38bf5d6568228dce211815cc4c51af707121f8139246399fee156b152686bb97aa9f3637d5b9c3e0bf5a50d68cd22233163338cc96855b384562e7feedb1acd7
+Homepage: https://www.python.org/
+Description: Legacy Python 2.7 interpreter
+ End-of-life Python 2.7 runtime retained for compatibility with older scripts
+ and tools. Runtime shared library lives in libpython2.7.
+Name: Python 2
+
+Package: python3-dev
+Architecture: iphoneos-arm
+Version: 3.15.3-3
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 35316
+Depends: libpython3.15
+Filename: ./debs/python3-dev_3.15.3-3_iphoneos-arm.deb
+Size: 13843768
+MD5sum: e6befd0c3a72d9b5fc5d8d92b0b1a372
+SHA1: 0cdb2594342f33bc41a952caedfd3f9a36a1b8ba
+SHA256: f1d828f0e66b64b9f9e01e4783da4b6bf28feafe00febbd9673eddabce864873
+SHA512: bd84043fefade9bb04184377752953591590a872fde50b57419a7d6212fe9cd5213609295ed9de982561ea4a1fcb9f2e69b74b2440ad5b669ff1e7fde912da6e
+Homepage: https://www.python.org/
+Description: Development files for Python 3
+ Contains headers, static libraries, and development files for building
+ software against Python 3.
+Name: Python 3 (development files)
+
+Package: python3
+Architecture: iphoneos-arm
+Version: 3.15.3-3
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 64764
+Depends: ncurses, libssl60, libreadline8, libuuid1, libffi8, libzstd1, libpython3.15
+Filename: ./debs/python3_3.15.3-3_iphoneos-arm.deb
+Size: 19525402
+MD5sum: c029827e9073dc87a95f164b255e7729
+SHA1: 69c7289071e7a9e4be21e5767080434b91de7a31
+SHA256: 1847a715a4762208d180de4f76c4b65195f5594813e610d06ec39a0cd6f93348
+SHA512: 2e2a06c7b24512cc29bac43f633d0368c384ffed37b1586e329d1d5bc13f4f7ca9a8690f098d15d3c278d3be047278872ef1d747eeff447571323e6281a2a0aa
+Homepage: https://www.python.org/
+Description: Interpreted, interactive, object-oriented programming language
+ Python 3 interpreter and standard library for scripting and automation.
+ The shared runtime library lives in libpython3.15.
+Name: Python 3
+
+Package: rsync
+Architecture: iphoneos-arm
+Version: 3.5.2-1
+Priority: optional
+Section: Networking
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 1924
+Depends: libzstd1, liblz4-1, libxxhash0, libssl60
+Filename: ./debs/rsync_3.5.2-1_iphoneos-arm.deb
+Size: 1153202
+MD5sum: 7caa6fda69a32471183589b28cd3a464
+SHA1: 14c54ec9fc2214dd75e8e63d5380fe2d1791fa66
+SHA256: fc6a017159bdee0eb5637329d132303465a2b7577f2387871abc59cacd16f789
+SHA512: be33a8c8704a78fedab39d2f0dbff06dbd65cc48363c76000e0e97eb5b8ad2b653dd1ea2163da69d56ad5126621b341edc97214e773d3e387056f39c11c12124
+Homepage: https://rsync.samba.org/
+Description: Fast remote and local file-copying tool
+ Synchronizes files and directory trees locally or over SSH using a
+ delta-transfer algorithm with optional zstd, lz4, and xxhash support.
+Name: rsync
+
+Package: screen
+Architecture: iphoneos-arm
+Version: 5.0.4-2
+Priority: optional
+Section: Terminal_Support
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 956
+Depends: ncurses, libpam2
+Filename: ./debs/screen_5.0.4-2_iphoneos-arm.deb
+Size: 564178
+MD5sum: c1c366647b45224c234cd7eaeb808209
+SHA1: e8afc5aeaea5fcac65d225b1193a622d9ca64017
+SHA256: 9789c395aa15b88bdbe4100b30c8df8aac40dc784e4c120388c8c9304638ca18
+SHA512: 1e2f0ee67daffd6100f774c709fdfa47ec6687ff10368ab24c4ed6204089c27eea68e24074a684a3fc0d52ab673a21d24b98f8e31dd603adc44d2a9705456211
+Homepage: https://www.gnu.org/software/screen/
+Description: Full-screen terminal multiplexer
+ Terminal multiplexer allowing multiple persistent shell sessions inside a
+ single SSH connection with detach and reattach support.
+Name: GNU Screen
+
+Package: sed
+Architecture: iphoneos-arm
+Version: 4.10-2
+Priority: required
+Section: Utilities
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 448
+Filename: ./debs/sed_4.10-2_iphoneos-arm.deb
+Size: 160682
+MD5sum: 8fb379308f033e39fe715a3b09f01425
+SHA1: c117ddbe030a171bf0ac2904843464f2fc8165fd
+SHA256: 059559eb351300e98b30db51bfd0cad1f1ef47bf2bf12f19d4a1f0dfb490dfbe
+SHA512: 3bb228e11befa31024d406cda1e797e66d49d24a39a6b8d9204c807e887d0652cad32e2a3fc521b850bf04f27666a3a496afa7b880193f7633ad3994f55a974d
+Homepage: https://www.gnu.org/software/sed/
+Description: Stream editor for filtering and transforming text
+ GNU stream editor for filtering, substituting, and transforming text
+ streams non-interactively.
+Name: GNU Sed
+
+Package: shell-cmds
+Architecture: iphoneos-arm
+Version: 118-9
+Priority: required
+Section: Utilities
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 320
+Filename: ./debs/shell-cmds_118-9_iphoneos-arm.deb
+Size: 22868
+MD5sum: d92f21ff7d794f7e47ffb1d298d58fc5
+SHA1: 764ffd1652efb6d9c70ccc3d27c58bb2d21961f2
+SHA256: 13182a09a6936ad471e55a6bfdc16ef23b6ea85a8411841d3b9da3d716c4b446
+SHA512: d8581ec0ae0e6ce8f4672446eda503a2113face6dd7c8d0d4a4840585e7b209a803d9d2d3f8c299a51fb1b6f470af099faf215b673c39a7e1776aacf3eb7fa5e
+Homepage: https://github.com/apple-oss-distributions/shell_cmds
+Description: Apple shell utilities (killall, renice, script, time, which)
+ Selected utilities from Apple's shell_cmds distribution: killall, renice,
+ script, time, and which.
+Name: Shell Commands
+
+Package: slang-dev
+Architecture: iphoneos-arm
+Version: 2.3.3-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 132
+Depends: libslang2
+Filename: ./debs/slang-dev_2.3.3-2_iphoneos-arm.deb
+Size: 25688
+MD5sum: 613b3fb21c9740e281cfbc3ccebb0023
+SHA1: 687e9b1f6a7f6efd7e843d764d5741d632cc76c2
+SHA256: 19b45deff9808dadadf1a2c59f9e84fa5e2ea5146edb2ca7986e83622f390990
+SHA512: 92e3b531fb14ef4d64b17337a248b85b187fca183f3f730f82b20e34a889cb492ab34ab71c854576b8802144ff63c6aee25d87410c23805c8ee107a9cd29353e
+Homepage: https://www.jedsoft.org/slang/
+Description: Development files for S-Lang
+ Contains headers, static libraries, and development files for building
+ software against S-Lang.
+Name: S-Lang (development files)
+
+Package: slang
+Architecture: iphoneos-arm
+Version: 2.3.3-2
+Priority: optional
+Section: Utilities
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 2632
+Depends: ncurses, libslang2
+Filename: ./debs/slang_2.3.3-2_iphoneos-arm.deb
+Size: 536884
+MD5sum: 249d4f04e6ca03f2737ccc9b86c16eb1
+SHA1: daed1f838687fc6365745d09f83d19bf650fe3ca
+SHA256: 8a8bf293a6d0de57650a092a10a53c9434314cae6dc94d7d8c20608f6452a9a7
+SHA512: 07a65473860427a8471071e38f341f67754798b3dd0726656dba62741f1140813eb68b2545bc87386d5ee2a863312001edbc8894ec080472c19f2adbf82ad54e
+Homepage: https://www.jedsoft.org/slang/
+Description: Multi-platform programmer's scripting language and tools
+ Provides the slsh interpreter and slang runtime support for terminal apps
+ such as Midnight Commander. Shared library lives in libslang2.
+Name: S-Lang
+
+Package: sqlite3-dev
+Architecture: iphoneos-arm
+Version: 3.55.0-1
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 1988
+Depends: sqlite3
+Filename: ./debs/sqlite3-dev_3.55.0-1_iphoneos-arm.deb
+Size: 938868
+MD5sum: f949ba02167caab98c00317df065db51
+SHA1: ce5a5cac609d44fabfaf59b5aa440186b3dd441c
+SHA256: 7694d6c1e6b0b6d8da6e917722e4e860c173bef2b32ebe8ecb89dbc8debf4077
+SHA512: e076c116782407388de6a05cf71742d34b64936c774d82145287fdf1f779d3f116b3a65ea7109c1f6a4f85dc5b608d923075d79f6deb2146cbc9bc509ebf6ef0
+Homepage: https://www.sqlite.org/
+Description: Development files for SQLite
+ Contains headers, static libraries, and development files for building
+ software against SQLite.
+Name: SQLite (development files)
+
+Package: sqlite3
+Architecture: iphoneos-arm
+Version: 3.55.0-1
+Priority: optional
+Section: Data_Storage
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 1580
+Provides: sqlite3-lib
+Filename: ./debs/sqlite3_3.55.0-1_iphoneos-arm.deb
+Size: 995266
+MD5sum: 95aad5aa90653879f3b1a2dda22a01df
+SHA1: 1cd3c1dd250c19db8d70c3abd0f30ee8e3915cc9
+SHA256: 69aa7c03905baa815d92dce533ef003239a5e2a1b9f1110114973f5dc08b1f59
+SHA512: a3af939bb31555b664687d10a77f15d747486ace7e919768a4c8a6208d6e7acb401915752ab2dccdcb12544592e50af6d096dbbcb44159a14697ca492bf9bc8a
+Homepage: https://www.sqlite.org/
+Description: Embedded SQL database engine and command-line shell
+ Self-contained, serverless SQL database engine with the interactive sqlite3
+ command-line shell.
+Name: SQLite
+
+Package: subversion-dev
+Architecture: iphoneos-arm
+Version: 1.15.0-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 5780
+Depends: libsvn1
+Filename: ./debs/subversion-dev_1.15.0-2_iphoneos-arm.deb
+Size: 2179844
+MD5sum: 9733d361b6e2ac505be6d0757aff5e84
+SHA1: 90ccbfa8827f8f47cc759b7affb423e09378431e
+SHA256: 0f031d68697fa2e4fe1a3f4c7e27295a56145e1cdc62e7af6194cd8ac58058c8
+SHA512: 19668f7639d408ca4d7e5e7f495b1dd393591e0f2d36e63932887ddb418154cc95bd1a67aa0dadb8e67df7f74d1d552003b837730c0017bf85e5f99e54c85b99
+Homepage: https://subversion.apache.org/
+Description: Development files for Apache Subversion
+ Contains headers, static libraries, and development files for building
+ software against Apache Subversion.
+Name: Apache Subversion (development files)
+
+Package: subversion
+Architecture: iphoneos-arm
+Version: 1.15.0-2
+Priority: optional
+Section: Data_Storage
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 1184
+Depends: libapr1, libaprutil1, expat, libserf-1-1, libssl60, liblz4-1, libmagic1, libsvn1
+Filename: ./debs/subversion_1.15.0-2_iphoneos-arm.deb
+Size: 276318
+MD5sum: 2a0ae2ebbf12b3313230a61178d99f9a
+SHA1: ad4d24518135819cf7d1d392fa1d22f139cd73c6
+SHA256: ea217b6e28818808f54091a999888334a2632061b46aa6c127bed0185f68dd77
+SHA512: 2e90782bfc82f26b68f8482b61892585d322c1f50f516175e580d59a4aaa44b32d7987ba032ebf85e771c9a5ca947c759706d8aa6a0f3d191ad9acb5ba8c1c91
+Homepage: https://subversion.apache.org/
+Description: Centralized version control system
+ Centralized version control system (svn, svnadmin, svnlook, svnserve)
+ with HTTPS repository access via Serf and LibreSSL.
+Name: Apache Subversion
+
+Package: sudo-dev
+Architecture: iphoneos-arm
+Version: 1.9.17p2-4
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 24
+Depends: sudo
+Filename: ./debs/sudo-dev_1.9.17p2-4_iphoneos-arm.deb
+Size: 4086
+MD5sum: c541d0bf06a9ea68752eb392bf046755
+SHA1: 86c16101beb7d05faa165a0b54f8d9fc889573ba
+SHA256: b23df30c1023954e4cf3062bda7917bd92622b126835832e46d38ca9d0a59499
+SHA512: 7775fe3a4f3846a443f6e1a91808054131bb0b80f76f52f47b62f675433b40431a5024cda1ad5283fb36eb5de7f0b4cccdfdf9701653da26c0f07ecb9215d6ce
+Homepage: https://www.sudo.ws/
+Description: Development files for sudo
+ Contains headers, static libraries, and development files for building
+ software against sudo.
+Name: sudo (development files)
+
+Package: sudo
+Architecture: iphoneos-arm
+Version: 1.9.17p2-4
+Priority: optional
+Section: Administration
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 5696
+Depends: libpam2
+Replaces: pam (<= 32.1-4)
+Filename: ./debs/sudo_1.9.17p2-4_iphoneos-arm.deb
+Size: 1967548
+MD5sum: bafdd85bbf4a9ff153817417d5009f8c
+SHA1: facfa6eccaa5fd9ee4dc18aec1a504fdeaaf9a20
+SHA256: 9b6b78243a946cc4377cca6330410885c5e22eac5575808048f32216e27295c4
+SHA512: 3ca9e64d9e0a50a4bf9931a93cc06525e8977038b1fa7e8b3249ffda04767fd40149e6ba97381a6af4459624cb6e1b66600fbe922c0960cc76243365d4456c31
+Homepage: https://www.sudo.ws/
+Description: Execute commands as another user (typically root)
+ Allows permitted users to execute commands as root or another user with
+ configurable authentication.
+Name: sudo
+
+Package: swig
+Architecture: iphoneos-arm
+Version: 4.5.1-1
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 7916
+Filename: ./debs/swig_4.5.1-1_iphoneos-arm.deb
+Size: 1809936
+MD5sum: 443ad829251b06874e158d44edeb56c1
+SHA1: 857ffe3c6c08a94e651c5cccbddc6d8c96506fc6
+SHA256: 4d855a7967135b070629fb8fdd9d3ecbb1a169da285838dc0dac33d99fdfd1e4
+SHA512: 37b99ca004ea4051d1a3e480acd930c772d79c34d549762d47142de4201e3189cd0d41a68810bcea851d39c67411bf8397189a2b440e53be325800d8a78fe22f
+Homepage: https://www.swig.org/
+Description: Simplified Wrapper and Interface Generator
+ Connects C and C++ libraries with scripting languages by generating wrapper
+ code from interface specifications.
+Name: SWIG
+
+Package: system-cmds
+Architecture: iphoneos-arm
+Version: 433.8-15
+Priority: required
+Section: Administration
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 1420
+Depends: libpam2
+Replaces: pam (<= 32.1-4)
+Filename: ./debs/system-cmds_433.8-15_iphoneos-arm.deb
+Size: 166490
+MD5sum: e261707c1318ce446d749b9a7d6e5285
+SHA1: b3ceca5c01c3ea0d0593507b788d01ed62e90f2d
+SHA256: 05a26f3a111d6e4c48a12acabb05df36adcdb45e989a4304fc5f61014e0e0275
+SHA512: b7d7f3d4804d0c98cec231d37eac93378060d1b2436687d3e18b57c25e1f3f7816672e3888b48f8a27c15acd59d8cdfab749ef1f30f9b1ba929dc6974aeff1e4
+Homepage: https://github.com/apple-oss-distributions/system_cmds
+Description: Apple system administration utilities
+ Selected utilities from Apple's system_cmds distribution: arch, dmesg,
+ dynamic_pager, getconf, getty, hostinfo, login, passwd, reboot, sysctl.
+Name: System Commands
+
+Package: tar
+Architecture: iphoneos-arm
+Version: 1.35-2
+Priority: required
+Section: Archiving
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 2232
+Depends: gzip
+Suggests: bzip2, lzma, zstd
+Filename: ./debs/tar_1.35-2_iphoneos-arm.deb
+Size: 1207020
+MD5sum: ab5806541e131a03321191347421c7e7
+SHA1: cbca5631b03a05dee9d0289df376b76928ab9f24
+SHA256: 46d247dc534ff34aa962b4d899ef488a9d2b70a247ebb7383523b1c5f0faffa1
+SHA512: 71cec5dee346a9a322b9fb3bf00f2d5b8656003a1e7482dd692eb19b90f01cb01c5470c5b3aa443dbd11f71f59d38d6b7754cad77fd631fc7b684e62b8cc9edd
+Homepage: https://www.gnu.org/software/tar/
+Description: Utility for creating and extracting tar archives
+ GNU tar utility for creating, inspecting, and extracting tape and file
+ archives with gzip, bzip2, xz, and zstd support.
+Name: GNU Tar
+
+Package: texinfo
+Architecture: iphoneos-arm
+Version: 7.3-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 15984
+Depends: ncurses
+Filename: ./debs/texinfo_7.3-2_iphoneos-arm.deb
+Size: 4281104
+MD5sum: 9e2ec906336492debadb310c0057f7b9
+SHA1: 3e0823a9bbabaadbf5fbb2de422f513a6efd9566
+SHA256: c10883556fc057133f5bae3c6800d11a8a88454370614579462851239e497040
+SHA512: 5492c866bf84ae2461398ae4d44b798a4c63162919abb8791841d07f7039752113455233f67219cc034d94f162f712fac9540475086681e3c8851c845c4ffe7d
+Homepage: https://www.gnu.org/software/texinfo/
+Description: GNU documentation system and info reader
+ Official GNU documentation tools including makeinfo, info, and install-info.
+Name: GNU Texinfo
+
+Package: tmux
+Architecture: iphoneos-arm
+Version: 3.8a-1
+Priority: optional
+Section: Terminal_Support
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 1324
+Depends: libevent-2.1-7, ncurses
+Filename: ./debs/tmux_3.8a-1_iphoneos-arm.deb
+Size: 661978
+MD5sum: bbbda5f87c2f199ee84ed7db9a1c457c
+SHA1: 670e04f063f4fa2b97916bccb601d1152a531d01
+SHA256: 13e16a636fd906b0dc93ae8dfaec1d7ccc6d907b900a9ef4b8c0cdbfbd27d98f
+SHA512: 531e5674c5c6d8449bb7c259ea8590eef9454903326aa0963dbc7e2d21e426e5afbb8fe5af9f80cc4f9c60e95a4a18cbe67e50a8d36bed899026a3c7391bdf95
+Homepage: https://github.com/tmux/tmux
+Description: Terminal multiplexer
+ Enables multiple persistent terminal sessions to be created, accessed,
+ and controlled from a single SSH connection or terminal window.
+Name: tmux
+
+Package: tree
+Architecture: iphoneos-arm
+Version: 2.3.2-1
+Priority: optional
+Section: Utilities
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 116
+Filename: ./debs/tree_2.3.2-1_iphoneos-arm.deb
+Size: 33366
+MD5sum: 55afe3129e77094631ab576a3a83b404
+SHA1: a365824361f783ae8a770f008f7d407e33f1b9e3
+SHA256: 60a9eb203e2baf9541a53e24597f430f4e83db21d7e0f63aa1de5c07283bdead
+SHA512: 3a141537c79027b8619ff93fb0b9ce25bfb8a39ff9edb46fbe222196fff79d9730db2ccc64e5d647f87b481dff2f8143bf08219b960aba0db295359763e78179
+Homepage: https://gitlab.com/OldManProgrammer/unix-tree
+Description: Recursive directory listing utility
+ Displays directory contents recursively as an indented, optionally colored
+ tree listing.
+Name: tree
+
+Package: universal-ctags
+Architecture: iphoneos-arm
+Version: 6.2.1-1
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 3224
+Provides: ctags, exuberant-ctags
+Depends: libpcre2-8-0
+Filename: ./debs/universal-ctags_6.2.1-1_iphoneos-arm.deb
+Size: 1755468
+MD5sum: a192b68405375074c70b428249e6b29c
+SHA1: ae30a88536e9ca4bc48f5511afd2deedc0f3e32a
+SHA256: 2f3a60c59d88e1b0363f6582e6a3dc3e5eb79ce3f6d7da4f941834b7fc41c478
+SHA512: e1877441bfa7cedd272530057df47a1557b339342b4671d60e420601b34d6407de833c574e81fd3087cedf4397e80f72849e39a91fa79895303d83ab4009b3ff
+Homepage: https://ctags.io/
+Description: Build tag file indexes of source code definitions
+ Maintained ctags implementation generating index files of language objects
+ for editors such as Vim and Emacs, with PCRE2 regex parser support.
+Name: Universal Ctags
+
+Package: unzip
+Architecture: iphoneos-arm
+Version: 6.0-1
+Priority: optional
+Section: Archiving
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 588
+Filename: ./debs/unzip_6.0-1_iphoneos-arm.deb
+Size: 218780
+MD5sum: 79c7ecccb14a3a6e3c61f7b1769a81fa
+SHA1: 47213d8ea513341ba46a29d4229f75e102065df8
+SHA256: bbf3d24ec11ef8d9c2ff116393420d2f9f16d8150ca837b159ccfb5f64455787
+SHA512: 9bcde55add27c7de4124713461d2ec29b8153452ac40543805bf43813f71b388afe2a9bd63e89f131647a85b3555839c7c06bf8bbd932f0c9a6685b634ed0895
+Homepage: https://infozip.sourceforge.net/UnZip.html
+Description: Decompressor for .zip archives
+ Info-ZIP utility for listing, testing, and extracting files from .zip
+ archives with bzip2 and UTF-8 filename support.
+Name: UnZip
+
+Package: vim
+Architecture: iphoneos-arm
+Version: 9.2.1600-1
+Priority: optional
+Section: Text_Editors
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 39472
+Depends: ncurses
+Filename: ./debs/vim_9.2.1600-1_iphoneos-arm.deb
+Size: 11929752
+MD5sum: a487556c1f2f62a95b5202f67d0b8a17
+SHA1: c6b40e0f00e0b252f25f88edc1b8f18427471397
+SHA256: daf719f7a432b2dea15bca5ac78c069c55ea8a8c283dbebc8d905b3d8a1889d7
+SHA512: 5d9c707ccdd705f0ebb5258061d3c411b29c05573276e48989da179f57fe87871159d43cd96d4cfc25f76489637f2b8cc3e756556d9bd095afceaa774204f89c
+Homepage: https://www.vim.org/
+Description: Vi IMproved extensible text editor
+ Feature-rich modal text editor built with the huge feature set, syntax
+ highlighting, and terminal UI support.
+Name: Vim
+
+Package: wget
+Architecture: iphoneos-arm
+Version: 1.25.0-2
+Priority: optional
+Section: Networking
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 5172
+Depends: libunistring5, libpcre2-8-0, libnettle9, libgnutls30
+Filename: ./debs/wget_1.25.0-2_iphoneos-arm.deb
+Size: 2118638
+MD5sum: 143beeb57ebf3b4710f0cd81730e9ade
+SHA1: ac59633203ece7db9eed0abc51f59a897a328442
+SHA256: 60184bc65ea2eef128b49e20f612023caae5e0f2d9ff462be8fd0ca85cd76f53
+SHA512: 28df4edb794aacb137539285fe033da680745d5d7c5f1e4b204d92a1c45d6a14ffffd1e279737017a991dafca83c9e68c3d5174da5fe17a13a2536136626eea7
+Homepage: https://www.gnu.org/software/wget/
+Description: Non-interactive network file downloader
+ Command-line tool for downloading files over HTTP, HTTPS (via GnuTLS), and
+ FTP with recursive retrieval and resume support.
+Name: GNU Wget
+
+Package: xxhash-dev
+Architecture: iphoneos-arm
+Version: 0.8.4-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 356
+Depends: libxxhash0
+Filename: ./debs/xxhash-dev_0.8.4-2_iphoneos-arm.deb
+Size: 98694
+MD5sum: c4a3d8bfa4b3362a876a3a9977759c4d
+SHA1: a94a0f1a748a7f0d4e945a7af8aee75fd38c065c
+SHA256: 52d6b4e6b3aec71a553c8ef72cacf3da8aeb1d14f63110d42a4530f4a452b316
+SHA512: 32a81570a9ed838b892fa239040392b20cdc24ecdbd1fc1d1e172a9be33697cc67ff2c6ed9590d2232b34612ec992cadb635e7dffcdc28aff7a6f9ca87845a43
+Homepage: https://xxhash.com/
+Description: Development files for xxHash
+ Contains headers, static libraries, and development files for building
+ software against xxHash.
+Name: xxHash (development files)
+
+Package: xxhash
+Architecture: iphoneos-arm
+Version: 0.8.4-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 152
+Depends: libxxhash0
+Filename: ./debs/xxhash_0.8.4-2_iphoneos-arm.deb
+Size: 52664
+MD5sum: ef4c3f8ce388eecc7ca288ffeb27102f
+SHA1: b3df1d853f4eb8517e4db6583cd8d3ea11f34058
+SHA256: 86290b4f28de42bec6b3e737092f70d3ea6d908ff93b36d125389f84ce7791a6
+SHA512: 57e7e5f037d7a8ea20443a614f56d54067c3acf01de532476ac0874fbf0b7b0cadb0059cccd7aac36440d02f5f9b32cb34bad38eac1757f773d29b3fe75e89ee
+Homepage: https://xxhash.com/
+Description: Extremely fast non-cryptographic hash utility
+ Provides the xxhsum command-line checksum tool for XXH32, XXH64, and XXH3.
+ The shared library lives in libxxhash0.
+Name: xxHash
+
+Package: xz-dev
+Architecture: iphoneos-arm
+Version: 5.8.5-1
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 500
+Depends: xz
+Filename: ./debs/xz-dev_5.8.5-1_iphoneos-arm.deb
+Size: 167748
+MD5sum: ef9772ea5e5a8a99db01b4db093a564b
+SHA1: 3e28750f481bd5b75a7a11fdcfde307ec7f2ba3e
+SHA256: f91374a9abe3f4395d5f9afb62630e099efbcfc770f452b976659ae7f46facb3
+SHA512: d1966c4e53a14092d6c49043ed97ef519a2d1a7b7c22f74637c9628f18e70aae1d39aa7e05e882f55a70e1f15e7f199ed44a7b5ff0375b1e8bd791957ce8af72
+Homepage: https://tukaani.org/xz/
+Description: Development files for XZ Utils
+ Contains headers, static libraries, and development files for building
+ software against XZ Utils.
+Name: XZ Utils (development files)
+
+Package: xz
+Architecture: iphoneos-arm
+Version: 5.8.5-1
+Priority: standard
+Section: Archiving
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 620
+Provides: lzma, liblzma
+Filename: ./debs/xz_5.8.5-1_iphoneos-arm.deb
+Size: 244324
+MD5sum: 2934fecd5fe5e5092711fa2d77ddd11d
+SHA1: cb22731906060856e149a56725ea5882f0e98f36
+SHA256: bfd7d7ee5bccfb5d7cc02a559dcd4730a5aa99ac8a97a8733e0cd33376457246
+SHA512: ab877bec4f2bf0ce03dd916450ed4da0274511a2775e3683a43a3ca7db9ecc5b7aaed31e07b66916c6f53d4ad24e9102b84fdeb403c54a5551e5c305affcbc4b
+Homepage: https://tukaani.org/xz/
+Description: XZ/LZMA compression utilities
+ Lossless compression utilities (xz, unxz, xzcat, lzma) offering high
+ compression ratios.
+Name: XZ Utils
+
+Package: zip
+Architecture: iphoneos-arm
+Version: 3.0-1
+Priority: optional
+Section: Archiving
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 604
+Filename: ./debs/zip_3.0-1_iphoneos-arm.deb
+Size: 222110
+MD5sum: 1cead705abe98ca65ff91dfb12cd433a
+SHA1: f17ab261efe282066b947c2339eb63056b262897
+SHA256: 481abf566114b4286e54d6d10cc55db1d3acfa4babcd468f8b0bb3af9dcaf272
+SHA512: 603c471342b2fef1bc55fcc7b7f7eec500b83fbee4788f52ed8275939ba36b61c573ae93367bb3cda3ac01df6191c19939ab4b6590807c67b42180fe12067eb2
+Homepage: https://infozip.sourceforge.net/Zip.html
+Description: Archiver for .zip files
+ Info-ZIP compression and file packaging utility compatible with PKZIP
+ archives, with bzip2 and large-file support.
+Name: Zip
+
+Package: zlib1g
+Architecture: iphoneos-arm
+Version: 1.4-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 252
+Provides: libzlib, zlib
+Replaces: libzlib, zlib
+Filename: ./debs/zlib1g_1.4-2_iphoneos-arm.deb
+Size: 85778
+MD5sum: 5998e860765f5fdf2298e01d14a8f411
+SHA1: 5d54f5475f7794e4f60ee80735c28988a8a101d8
+SHA256: f1ac93eeb92bce464280e96402116f9e46694ee679906d5f31ca0d63a621441d
+SHA512: db39f9e1a6d35e23f410b4bd2904ed05e11958f1164a8039cf3bf9495b7cca2f7d89b33278670a4c633e1a0e82f16678c27b758fd77cc771abf046a6598b0fc9
+Homepage: https://zlib.net/
+Description: General-purpose lossless data compression library
+ Widely used DEFLATE lossless data compression library.
+Name: zlib
+Author: Jean-loup Gailly and Mark Adler
+
+Package: zsh
+Architecture: iphoneos-arm
+Version: 5.9.3-2
+Priority: optional
+Section: Terminal_Support
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 14192
+Depends: ncurses, libreadline8
+Filename: ./debs/zsh_5.9.3-2_iphoneos-arm.deb
+Size: 4818642
+MD5sum: 5e565005c3caac91cd4345d1272e97e5
+SHA1: 13425009703c7eac24874230714c7ad04e243efa
+SHA256: e8a5126ba12424e0d2babbdae176c6cb98a6da40fbc79cfa19d2953a92d68e44
+SHA512: ffeb213434fa9e26c4e9c783d70ec00462ed5fb915d3f1a6b1f54f23f8dc4334e2258726b103fd9e0056282b5b42e9f4340d90185d34861f93390b4f2bccaee6
+Homepage: https://www.zsh.org/
+Description: Interactive shell and powerful scripting language
+ Extensible Unix shell with powerful completion, globbing, themes, and
+ interactive line editing.
+Name: Zsh
+
+Package: zstd-dev
+Architecture: iphoneos-arm
+Version: 1.6.0-2
+Priority: optional
+Section: Development
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 872
+Depends: libzstd1
+Filename: ./debs/zstd-dev_1.6.0-2_iphoneos-arm.deb
+Size: 388892
+MD5sum: 3ac1fe28c49ba6fb2ddb16e9db54b15e
+SHA1: 7f2e09e5aabcd5f239c10fa3ed6242830a8e8a57
+SHA256: fcfe85f2f760ded127f47476a5bfeec2d23b37cf5a55a24ddc78b7bc3ff6fbcc
+SHA512: e276111b0f6464f45df9b1c50d667c18528f742a4683f9063218f20b83f90a763c36812fda69f4729d7c5d7544ce4db47ccfe60492edece9440bb439a6327fbc
+Homepage: https://facebook.github.io/zstd/
+Description: Development files for Zstandard
+ Contains headers, static libraries, and development files for building
+ software against Zstandard.
+Name: Zstandard (development files)
+
+Package: zstd
+Architecture: iphoneos-arm
+Version: 1.6.0-2
+Priority: optional
+Section: Archiving
+Maintainer: Polina Sireneva <aalx2176@gmail.com>
+Installed-Size: 752
+Depends: libzstd1
+Filename: ./debs/zstd_1.6.0-2_iphoneos-arm.deb
+Size: 393606
+MD5sum: f1b6f7a07cf7bc97e99ae526b20bea17
+SHA1: a80b2f4abe1b6071e60817ed340372be83b23a59
+SHA256: 6fdea921b6098a3f0c9f7a4202e0d76bcf26141ce30d1c140fb4824fe51c2520
+SHA512: 92de9d5f65d5898e8b69dea6568389afa97c7d2d610af91f3ca2729a3d6aac68f64b5f3666573c8916556765846542c85c100456888e66f970b212f038f3d666
+Homepage: https://facebook.github.io/zstd/
+Description: Fast lossless compression command-line tool
+ Provides the zstd, unzstd, and zstdcat tools offering high compression
+ ratios at fast speeds. The shared library lives in libzstd1.
+Name: Zstandard
+
