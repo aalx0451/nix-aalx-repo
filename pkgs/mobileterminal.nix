@@ -8,7 +8,7 @@
 
 mkPackage {
   inherit (sources.mobileterminal) pname src;
-  version = "2.0";
+  version = "2.2";
   revision = "1";
   dontConfigure = true;
   stripMachO = false;

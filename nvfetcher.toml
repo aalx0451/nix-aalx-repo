@@ -320,7 +320,7 @@ src.regex = 'mc-([0-9]+\.[0-9]+\.[0-9]+)\.tar\.xz'
 fetch.url = "https://ftp.osuosl.org/pub/midnightcommander/mc-$ver.tar.xz"
 
 [mobileterminal]
-src.manual = "6870fa6426bc6e1655adf657b9921bd1df7cedbd"
+src.manual = "bd9fcbe9d6e29f23336e0ef5392a5660fb320e51"
 fetch.url = "https://github.com/aalx0451/mobileterminal/archive/$ver.tar.gz"
 
 [mpc]
