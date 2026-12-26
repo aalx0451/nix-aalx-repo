@@ -6,7 +6,8 @@
 }:
 
 mkPackage (finalAttrs: {
-  inherit (sources.zip) pname version src;
+  inherit (sources.zip) pname src;
+  version = "3.0";
   revision = "1";
   dontConfigure = true;
 

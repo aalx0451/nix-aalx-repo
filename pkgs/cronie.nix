@@ -18,12 +18,12 @@ mkPackage (finalAttrs: {
   targetDeps = [ openpam ];
   runtimeDeps = [ openpam ];
 
-  cflags = [ "-std=gnu89" "-Wno-incompatible-function-pointer-types" ];
-
   postPatch = ''
-    substituteInPlace configure.ac \
-      --replace-fail 'AC_MSG_ERROR(Could not compile and run even a trivial ANSI C program - check CC.))' 'AC_MSG_RESULT(yes (cross)))' \
-      --replace-fail 'LIBPAM="-lpam -lpam_misc"' 'LIBPAM="-lpam"'
+    substituteInPlace src/env.c \
+      --replace-fail '#if defined(BSD)' '#if defined(BSD) || defined(__APPLE__)'
+    substituteInPlace src/popen.c \
+      --replace-fail 'if (execvpe(argv[0], argv, jobenv) < 0) {' \
+        'extern char **environ; environ = jobenv; if (execvp(argv[0], argv) < 0) {'
   '';
 
   configureFlags = [
@@ -72,6 +72,7 @@ mkPackage (finalAttrs: {
   debian = {
     control = {
       Name = "Cronie";
+      Version = "1:${sources.cronie.version}-1";
       Priority = "important";
       Section = "Administration";
       Provides = [ "cron" "cron-daemon" ];

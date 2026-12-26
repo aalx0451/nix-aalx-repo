@@ -75,8 +75,8 @@ fetch.url = "https://mirrors.kernel.org/gnu/coreutils/coreutils-$ver.tar.xz"
 
 [cronie]
 src.github = "cronie-crond/cronie"
-src.prefix = "v"
-fetch.url = "https://github.com/cronie-crond/cronie/archive/refs/tags/v$ver.tar.gz"
+src.prefix = "cronie-"
+fetch.url = "https://github.com/cronie-crond/cronie/archive/refs/tags/cronie-$ver.tar.gz"
 
 [curl]
 src.webpage = "https://curl.se/download/"
@@ -408,7 +408,7 @@ src.github = "arsv/perl-cross"
 fetch.url = "https://github.com/arsv/perl-cross/releases/download/$ver/perl-cross-$ver.tar.gz"
 
 [pigz]
-src.github = "madler/pigz"
+src.github_tag = "madler/pigz"
 src.prefix = "v"
 fetch.url = "https://github.com/madler/pigz/archive/refs/tags/v$ver.tar.gz"
 

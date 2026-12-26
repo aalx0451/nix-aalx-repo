@@ -120,18 +120,18 @@
   };
   coreutils = {
     pname = "coreutils";
-    version = "9.12";
+    version = "9.13";
     src = fetchurl {
-      url = "https://mirrors.kernel.org/gnu/coreutils/coreutils-9.12.tar.xz";
-      sha256 = "sha256-pIAZhVlzPps9qZnpBUOsb4iKLKpUTY1mTFofF+Uo4hA=";
+      url = "https://mirrors.kernel.org/gnu/coreutils/coreutils-9.13.tar.xz";
+      sha256 = "sha256-EO7NaeJIo8eMgQOsvtso6qQOjUEfDyvHebocAW2qePk=";
     };
   };
   cronie = {
     pname = "cronie";
-    version = "4.3";
+    version = "1.8.0";
     src = fetchurl {
-      url = "https://github.com/cronie-crond/cronie/archive/refs/tags/v4.3.tar.gz";
-      sha256 = "sha256-W2vkbg0ktO+1HS58ldLe05UsvfD0JXoflE3lDyYQshA=";
+      url = "https://github.com/cronie-crond/cronie/archive/refs/tags/cronie-1.8.0.tar.gz";
+      sha256 = "sha256-vphwJLvhvmkj3BN7U9C7uUzgR05SW+qp5Zs/VPY7uaw=";
     };
   };
   curl = {
@@ -216,10 +216,10 @@
   };
   flex = {
     pname = "flex";
-    version = "2.7.24";
+    version = "2.7.26";
     src = fetchurl {
-      url = "https://github.com/westes/flex/releases/download/v2.7.24/flex-2.7.24.tar.gz";
-      sha256 = "sha256-1oDr/qXZVWk8wKYQdpYsrFR0A9ecBBIIZ3xKmP/udJs=";
+      url = "https://github.com/westes/flex/releases/download/v2.7.26/flex-2.7.26.tar.gz";
+      sha256 = "sha256-QYt0WJusc8/t9JcwQiqOxrwg9o/1ZOnmWqmohz8Y8Lw=";
     };
   };
   gawk = {
@@ -481,10 +481,10 @@
   };
   lz4 = {
     pname = "lz4";
-    version = "1.11.1";
+    version = "1.12.0";
     src = fetchurl {
-      url = "https://github.com/lz4/lz4/archive/refs/tags/v1.11.1.tar.gz";
-      sha256 = "sha256-aD/tCKhErQEhljgeQLrfgMC75JYpWXYUFtQcnmfXfsc=";
+      url = "https://github.com/lz4/lz4/archive/refs/tags/v1.12.0.tar.gz";
+      sha256 = "sha256-kNpQnT8OXUxkV6sQRqMsmGqOB4WriZCG3xz/vMIiCVQ=";
     };
   };
   lzip = {
@@ -858,7 +858,7 @@
   };
   unzip = {
     pname = "unzip";
-    version = "6.0";
+    version = "60";
     src = fetchurl {
       url = "https://downloads.sourceforge.net/project/infozip/UnZip%206.x%20%28latest%29/UnZip%206.0/unzip60.tar.gz";
       sha256 = "sha256-A22WmRZG0ESe0KqVLk++IbR2zplKvCduSdMOaGcIvTc=";
@@ -866,10 +866,10 @@
   };
   vim = {
     pname = "vim";
-    version = "9.2.1569";
+    version = "9.2.1600";
     src = fetchurl {
-      url = "https://github.com/vim/vim/archive/refs/tags/v9.2.1569.tar.gz";
-      sha256 = "sha256-OmwOgyxoLBACOjg6zC7kjl84wIG+plLw6Qp3sdz9jtI=";
+      url = "https://github.com/vim/vim/archive/refs/tags/v9.2.1600.tar.gz";
+      sha256 = "sha256-Ojxh62MSVrLrIPGaT15bLPG4NamS5zykhzCQjFbVt9A=";
     };
   };
   wget = {
@@ -898,7 +898,7 @@
   };
   zip = {
     pname = "zip";
-    version = "3.0";
+    version = "30";
     src = fetchurl {
       url = "https://downloads.sourceforge.net/project/infozip/Zip%203.x%20%28latest%29/3.0/zip30.tar.gz";
       sha256 = "sha256-8Oi7H5t+sLAShUlaJpnfOkt2Z4TBdlqPGu7fY8CAY2k=";
