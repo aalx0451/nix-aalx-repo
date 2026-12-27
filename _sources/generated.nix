@@ -623,6 +623,14 @@
       sha256 = "sha256-i9JLTyOjBl1uWybpirqc54PqT9eBBpwbNdFJaU6Qyj4=";
     };
   };
+  nuloader = {
+    pname = "nuloader";
+    version = "49a0f496a52471e82e492a0e4959c17ecf339309";
+    src = fetchurl {
+      url = "https://github.com/aalx0451/nuloader/archive/49a0f496a52471e82e492a0e4959c17ecf339309.tar.gz";
+      sha256 = "sha256-8SjScnhzSWFbRGfdyPDd7D77SG8nOKW1exGpLtln2hY=";
+    };
+  };
   oksh = {
     pname = "oksh";
     version = "7.9";

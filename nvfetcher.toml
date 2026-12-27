@@ -377,6 +377,10 @@ src.webpage = "https://www.gnupg.org/ftp/gcrypt/npth/"
 src.regex = 'npth-([0-9]+\.[0-9]+(?:\.[0-9]+)?)\.tar\.bz2'
 fetch.url = "https://www.gnupg.org/ftp/gcrypt/npth/npth-$ver.tar.bz2"
 
+[nuloader]
+src.manual = "49a0f496a52471e82e492a0e4959c17ecf339309"
+fetch.url = "https://github.com/aalx0451/nuloader/archive/$ver.tar.gz"
+
 [oksh]
 src.github = "ibara/oksh"
 src.prefix = "oksh-"
