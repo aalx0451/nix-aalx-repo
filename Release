@@ -1,0 +1,21 @@
+Architectures: iphoneos-arm
+Codename: aalx-repo
+Components: main
+Date: Sun, 27 Dec 2026 03:25:10 +0000
+Description: iOS 6 development tools
+Label: aalx0451's repo
+Origin: aalx0451's repo
+Suite: stable
+Version: 1.4
+MD5Sum:
+ db9d022b99ac43d782779b9f4856a18b           159416 Packages
+ d5476f8813511752acdfc0c164395bcf            44844 Packages.bz2
+SHA1:
+ 2592626dbaf88ecc8797a78af40941b421072efa           159416 Packages
+ 384c5cebec24737b586465792c64d4984f9b5cf9            44844 Packages.bz2
+SHA256:
+ 131393e297b349af4a451d0bb8dba15ef69494fab30dd2b6fa286270815434b5           159416 Packages
+ f99ef7912444e22aaf0cc6afe148f7a631b2786f91d1f130a5dc3a866d76d703            44844 Packages.bz2
+SHA512:
+ b63941f1d99f35575412d380340b50b90c5cb20c8fce8bd8ae21dbfda78905ff403116225c73ee5f209e8ee66ef4fafeff7e376803b81f4b500c24d8f27e915d           159416 Packages
+ fe43cbfc2aa065b159e9c6a4dd8f29c4f280c4e39444e12e7eefe22052aa19dfb7f4351ae40a6fae0f6222b454719fe97c1da4351c1b882cca88d2d5289a4457            44844 Packages.bz2
