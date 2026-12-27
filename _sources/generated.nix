@@ -529,10 +529,10 @@
   };
   mobileterminal = {
     pname = "mobileterminal";
-    version = "bcde49de634377c9c7d2ce4a264a363316412303";
+    version = "cacc2863c3d11165282e9b6d8686a7ffed448046";
     src = fetchurl {
-      url = "https://github.com/aalx0451/mobileterminal/archive/bcde49de634377c9c7d2ce4a264a363316412303.tar.gz";
-      sha256 = "sha256-U+91ywHwlkviBbiYFOAsSDcdArVHSTaVmWJsx79hqxs=";
+      url = "https://github.com/aalx0451/mobileterminal/archive/cacc2863c3d11165282e9b6d8686a7ffed448046.tar.gz";
+      sha256 = "sha256-sjjyfMPM+BzSbv1wI2qz9UARVtaDrJiGFvFrCuvk/Is=";
     };
   };
   mpc = {
